@@ -1,0 +1,716 @@
+[
+  {
+    "id": "lam_dong",
+    "name": "Lâm Đồng",
+    "terrain_primary": "mountain",
+    "terrain_secondary": "forest",
+    "map_color": "#708090",
+    "center": [
+      11.692283,
+      107.98498
+    ],
+    "bbox": [
+      107.203486,
+      10.486296,
+      108.96677,
+      12.813424
+    ],
+    "puzzle_image": "picture/lamdong.webp",
+    "is_demo": true,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "tuyen_quang",
+    "name": "Tuyên Quang",
+    "terrain_primary": "mountain",
+    "terrain_secondary": "forest",
+    "map_color": "#708090",
+    "center": [
+      22.447863,
+      105.002145
+    ],
+    "bbox": [
+      104.334341,
+      21.502739,
+      105.59403,
+      23.393308
+    ],
+    "puzzle_image": "picture/tuyenquang.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "cao_bang",
+    "name": "Cao Bằng",
+    "terrain_primary": "mountain",
+    "terrain_secondary": "karst",
+    "map_color": "#708090",
+    "center": [
+      22.739211,
+      106.252968
+    ],
+    "bbox": [
+      105.264845,
+      22.358478,
+      106.834385,
+      23.119536
+    ],
+    "puzzle_image": "picture/caobang.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "lai_chau",
+    "name": "Lai Châu",
+    "terrain_primary": "mountain",
+    "terrain_secondary": "forest",
+    "map_color": "#708090",
+    "center": [
+      22.249678,
+      103.262968
+    ],
+    "bbox": [
+      102.318061,
+      21.687088,
+      103.983318,
+      22.812316
+    ],
+    "puzzle_image": "picture/laichau.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "lao_cai",
+    "name": "Lào Cai",
+    "terrain_primary": "mountain",
+    "terrain_secondary": "forest",
+    "map_color": "#708090",
+    "center": [
+      22.086714,
+      104.403725
+    ],
+    "bbox": [
+      103.526827,
+      21.328475,
+      105.099254,
+      22.845533
+    ],
+    "puzzle_image": "picture/laocai.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "thai_nguyen",
+    "name": "Thái Nguyên",
+    "terrain_primary": "forest",
+    "terrain_secondary": "mountain",
+    "map_color": "#056608",
+    "center": [
+      22.034645,
+      105.791406
+    ],
+    "bbox": [
+      105.429601,
+      21.326626,
+      106.244848,
+      22.741687
+    ],
+    "puzzle_image": "picture/thainguyen.webp",
+    "is_demo": true,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "dien_bien",
+    "name": "Điện Biên",
+    "terrain_primary": "mountain",
+    "terrain_secondary": "forest",
+    "map_color": "#708090",
+    "center": [
+      21.721577,
+      103.281436
+    ],
+    "bbox": [
+      102.141487,
+      20.894821,
+      103.595035,
+      22.54864
+    ],
+    "puzzle_image": "picture/dienbien.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "lang_son",
+    "name": "Lạng Sơn",
+    "terrain_primary": "mountain",
+    "terrain_secondary": "karst",
+    "map_color": "#708090",
+    "center": [
+      21.892381,
+      106.585265
+    ],
+    "bbox": [
+      106.093722,
+      21.324301,
+      107.362807,
+      22.460922
+    ],
+    "puzzle_image": "picture/langson.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "son_la",
+    "name": "Sơn La",
+    "terrain_primary": "mountain",
+    "terrain_secondary": "forest",
+    "map_color": "#708090",
+    "center": [
+      21.303711,
+      104.136735
+    ],
+    "bbox": [
+      103.213318,
+      20.574944,
+      105.021812,
+      22.030847
+    ],
+    "puzzle_image": "picture/sonla.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "phu_tho",
+    "name": "Phú Thọ",
+    "terrain_primary": "forest",
+    "terrain_secondary": "mountain",
+    "map_color": "#056608",
+    "center": [
+      21.013575,
+      105.101262
+    ],
+    "bbox": [
+      104.812105,
+      20.306507,
+      105.854744,
+      21.720641
+    ],
+    "puzzle_image": "picture/phutho.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "bac_ninh",
+    "name": "Bắc Ninh",
+    "terrain_primary": "delta",
+    "terrain_secondary": "urban",
+    "map_color": "#ffcc00",
+    "center": [
+      21.298043,
+      106.462514
+    ],
+    "bbox": [
+      105.879743,
+      20.970044,
+      107.030336,
+      21.627101
+    ],
+    "puzzle_image": "picture/bacninh.webp",
+    "is_demo": true,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "quang_ninh",
+    "name": "Quảng Ninh",
+    "terrain_primary": "coast",
+    "terrain_secondary": "island",
+    "map_color": "#0077BE",
+    "center": [
+      21.238846,
+      107.170419
+    ],
+    "bbox": [
+      106.43726,
+      20.717361,
+      108.085835,
+      21.664779
+    ],
+    "puzzle_image": "picture/quangninh.webp",
+    "is_demo": true,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "ha_noi",
+    "name": "Hà Nội",
+    "terrain_primary": "urban",
+    "terrain_secondary": "delta",
+    "map_color": "#ffa600",
+    "center": [
+      20.974098,
+      105.673651
+    ],
+    "bbox": [
+      105.28695,
+      20.564756,
+      106.018302,
+      21.384203
+    ],
+    "puzzle_image": "picture/hanoi.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "hai_phong",
+    "name": "Hải Phòng",
+    "terrain_primary": "coast",
+    "terrain_secondary": "urban",
+    "map_color": "#0077BE",
+    "center": [
+      20.916995,
+      106.459245
+    ],
+    "bbox": [
+      106.126171,
+      20.125148,
+      107.739616,
+      21.234481
+    ],
+    "puzzle_image": "picture/haiphong.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "hung_yen",
+    "name": "Hưng Yên",
+    "terrain_primary": "delta",
+    "terrain_secondary": "urban",
+    "map_color": "#ffcc00",
+    "center": [
+      20.626022,
+      106.244787
+    ],
+    "bbox": [
+      105.893333,
+      20.244262,
+      106.652675,
+      21.007844
+    ],
+    "puzzle_image": "picture/hungyen.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "ninh_binh",
+    "name": "Ninh Bình",
+    "terrain_primary": "karst",
+    "terrain_secondary": "delta",
+    "map_color": "#918E85",
+    "center": [
+      20.313423,
+      106.055302
+    ],
+    "bbox": [
+      105.541688,
+      19.922382,
+      106.58711,
+      20.704582
+    ],
+    "puzzle_image": "picture/ninhbinh.webp",
+    "is_demo": true,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "thanh_hoa",
+    "name": "Thanh Hóa",
+    "terrain_primary": "delta",
+    "terrain_secondary": "mountain",
+    "map_color": "#ffcc00",
+    "center": [
+      19.980458,
+      105.492733
+    ],
+    "bbox": [
+      104.373788,
+      19.288795,
+      106.073807,
+      20.670899
+    ],
+    "puzzle_image": "picture/thanhhoa.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "nghe_an",
+    "name": "Nghệ An",
+    "terrain_primary": "mountain",
+    "terrain_secondary": "forest",
+    "map_color": "#708090",
+    "center": [
+      19.275462,
+      104.858076
+    ],
+    "bbox": [
+      103.872845,
+      18.553563,
+      105.804233,
+      19.997322
+    ],
+    "puzzle_image": "picture/nghean.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "ha_tinh",
+    "name": "Hà Tĩnh",
+    "terrain_primary": "coast",
+    "terrain_secondary": "mountain",
+    "map_color": "#0077BE",
+    "center": [
+      18.342965,
+      105.606365
+    ],
+    "bbox": [
+      105.102024,
+      17.914372,
+      106.508304,
+      18.806728
+    ],
+    "puzzle_image": "picture/hatinh.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "quang_tri",
+    "name": "Quảng Trị",
+    "terrain_primary": "forest",
+    "terrain_secondary": "coast",
+    "map_color": "#056608",
+    "center": [
+      17.195925,
+      106.634059
+    ],
+    "bbox": [
+      105.606055,
+      16.300464,
+      107.385952,
+      18.090919
+    ],
+    "puzzle_image": "picture/quangtri.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "hue",
+    "name": "Huế",
+    "terrain_primary": "coast",
+    "terrain_secondary": "forest",
+    "map_color": "#0077BE",
+    "center": [
+      16.369455,
+      107.465323
+    ],
+    "bbox": [
+      107.03254,
+      15.996149,
+      108.192161,
+      16.743931
+    ],
+    "puzzle_image": "picture/hue.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "da_nang",
+    "name": "Đà Nẵng",
+    "terrain_primary": "coast",
+    "terrain_secondary": "mountain",
+    "map_color": "#0077BE",
+    "center": [
+      15.583883,
+      107.950319
+    ],
+    "bbox": [
+      107.208588,
+      14.953287,
+      112.736122,
+      17.120279
+    ],
+    "puzzle_image": "picture/danang.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "quang_ngai",
+    "name": "Quảng Ngãi",
+    "terrain_primary": "coast",
+    "terrain_secondary": "mountain",
+    "map_color": "#0077BE",
+    "center": [
+      14.674676,
+      108.155564
+    ],
+    "bbox": [
+      107.331266,
+      13.923521,
+      109.142641,
+      15.433333
+    ],
+    "puzzle_image": "picture/quangngai.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "gia_lai",
+    "name": "Gia Lai",
+    "terrain_primary": "mountain",
+    "terrain_secondary": "forest",
+    "map_color": "#708090",
+    "center": [
+      13.850479,
+      108.380304
+    ],
+    "bbox": [
+      107.448344,
+      12.997231,
+      109.29687,
+      14.703668
+    ],
+    "puzzle_image": "picture/gialai.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "dak_lak",
+    "name": "Đắk Lắk",
+    "terrain_primary": "mountain",
+    "terrain_secondary": "forest",
+    "map_color": "#708090",
+    "center": [
+      12.929072,
+      108.462327
+    ],
+    "bbox": [
+      107.482394,
+      12.161823,
+      109.457014,
+      13.695583
+    ],
+    "puzzle_image": "picture/daklak.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "khanh_hoa",
+    "name": "Khánh Hòa",
+    "terrain_primary": "coast",
+    "terrain_secondary": "mountain",
+    "map_color": "#0077BE",
+    "center": [
+      12.088463,
+      108.947429
+    ],
+    "bbox": [
+      108.549378,
+      7.183812,
+      117.827998,
+      12.869092
+    ],
+    "puzzle_image": "picture/khanhhoa.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "dong_nai",
+    "name": "Đồng Nai",
+    "terrain_primary": "forest",
+    "terrain_secondary": "urban",
+    "map_color": "#056608",
+    "center": [
+      11.439817,
+      107.110265
+    ],
+    "bbox": [
+      106.411796,
+      10.579703,
+      107.575787,
+      12.300009
+    ],
+    "puzzle_image": "picture/dongnai.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "tay_ninh",
+    "name": "Tây Ninh",
+    "terrain_primary": "forest",
+    "terrain_secondary": "delta",
+    "map_color": "#056608",
+    "center": [
+      11.089966,
+      106.29409
+    ],
+    "bbox": [
+      105.499718,
+      10.395975,
+      106.745673,
+      11.783892
+    ],
+    "puzzle_image": "picture/tayninh.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "ho_chi_minh_city",
+    "name": "Hồ Chí Minh City",
+    "terrain_primary": "urban",
+    "terrain_secondary": "coast",
+    "map_color": "#ffa600",
+    "center": [
+      10.911801,
+      106.66333
+    ],
+    "bbox": [
+      106.327727,
+      8.631498,
+      107.56973,
+      11.502677
+    ],
+    "puzzle_image": "picture/hochiminhcity.webp",
+    "is_demo": true,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "dong_thap",
+    "name": "Đồng Tháp",
+    "terrain_primary": "delta",
+    "terrain_secondary": "forest",
+    "map_color": "#ffcc00",
+    "center": [
+      10.554615,
+      105.670328
+    ],
+    "bbox": [
+      105.186424,
+      10.135172,
+      106.812184,
+      10.974078
+    ],
+    "puzzle_image": "picture/dongthap.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "an_giang",
+    "name": "An Giang",
+    "terrain_primary": "delta",
+    "terrain_secondary": "mountain",
+    "map_color": "#ffcc00",
+    "center": [
+      10.174398,
+      105.040028
+    ],
+    "bbox": [
+      102.877703,
+      9.286736,
+      105.573884,
+      10.963408
+    ],
+    "puzzle_image": "picture/angiang.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "vinh_long",
+    "name": "Vĩnh Long",
+    "terrain_primary": "delta",
+    "terrain_secondary": "coast",
+    "map_color": "#ffcc00",
+    "center": [
+      9.934846,
+      106.275936
+    ],
+    "bbox": [
+      105.68095,
+      9.528662,
+      106.848014,
+      10.341755
+    ],
+    "puzzle_image": "picture/vinhlong.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "can_tho",
+    "name": "Cần Thơ",
+    "terrain_primary": "delta",
+    "terrain_secondary": "urban",
+    "map_color": "#ffcc00",
+    "center": [
+      9.787749,
+      105.745013
+    ],
+    "bbox": [
+      105.223977,
+      9.246475,
+      106.301682,
+      10.326026
+    ],
+    "puzzle_image": "picture/cantho.webp",
+    "is_demo": true,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  },
+  {
+    "id": "ca_mau",
+    "name": "Cà Mau",
+    "terrain_primary": "coast",
+    "terrain_secondary": "delta",
+    "map_color": "#0077BE",
+    "center": [
+      9.100752,
+      105.157139
+    ],
+    "bbox": [
+      104.520498,
+      8.413653,
+      105.858648,
+      9.637633
+    ],
+    "puzzle_image": "picture/camau.webp",
+    "is_demo": false,
+    "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
+    "last_verified": "2026-10-18"
+  }
+]

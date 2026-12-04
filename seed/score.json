@@ -1,0 +1,52 @@
+{
+  "_note": "Score(p) settings (docs/spec.md, section 4). Edit values here; no code change needed. The six weights must sum to 1.",
+
+  "weights": { "wi": 0.30, "wg": 0.15, "ws": 0.15, "wr": 0.15, "wu": 0.15, "wc": 0.10 },
+
+  "landmarkMultiplier": { "yes": 1.5, "few": 1.0, "no": 0.5 },
+
+  "poisPerDay": { "relaxed": 2.5, "balanced": 3.5, "packed": 5.5 },
+
+  "neutral": { "group": 0.5, "season": 1.0, "popularity": 0.5 },
+
+  "stale": { "months": 12, "penalty": 0.1 },
+
+  "weather": {
+    "rainGoodMm": 100,
+    "rainBadMm": 350,
+    "rainMinFactor": 0.4,
+    "heatGoodC": 30,
+    "heatBadC": 37,
+    "heatMinFactor": 0.5,
+    "stormFactor": { "low": 1.0, "medium": 0.7, "high": 0.3 },
+    "crowdFactor": { "low": 1.0, "medium": 1.0, "high": 0.9 }
+  },
+
+  "interestTags": {
+    "nature": ["nature", "national-park", "forest", "wildlife", "bay", "mountain", "cave", "viewpoint", "lake-view", "ecological-tourism", "lake", "waterfall", "stream", "garden", "flower-garden"],
+    "culture": ["culture", "history", "heritage", "museum", "architecture", "pagoda", "temple", "ethnic-culture", "exhibition", "education"],
+    "food": ["local-food", "street-food", "seafood", "specialty", "vietnamese-food", "bbq", "grilled-food", "dining", "buffet", "hotpot", "thai-food", "korean-bbq", "korean-food", "fresh-rolls", "grilled-meat", "tteokbokki", "spicy-food"],
+    "beach": ["beach", "beachfront", "island", "bay", "swimming"],
+    "adventure": ["hiking", "trekking", "cave", "cable-car", "amusement-park", "boat-tour", "cruise", "water-park", "recreation", "swimming"],
+    "spiritual": ["spiritual", "pagoda", "temple"],
+    "photography": ["photography", "viewpoint"],
+    "wellness": ["wellness", "spa", "healthy-food", "eco-resort", "relaxation"],
+    "nightlife": ["nightlife", "walking-street"],
+    "shopping": ["shopping", "market", "shopping-mall"]
+  },
+
+  "interestTypes": {
+    "food": ["restaurant"],
+    "shopping": ["shop"]
+  },
+
+  "groupTags": {
+    "solo": ["social", "hostel", "walking-tour", "walking-street", "local-food"],
+    "couple": ["scenic", "quiet", "romantic", "viewpoint", "lake-view", "spa"],
+    "friends": ["adventure", "nightlife", "group-activity", "group-friendly", "team-building", "hiking", "boat-tour", "amusement-park", "entertainment", "recreation", "water-park"],
+    "family": ["family-friendly", "family-dining", "spacious", "easy", "group-friendly", "recreation", "park", "water-park", "lake", "garden", "flower-garden", "sightseeing"],
+    "children": ["park", "farm", "animal-farm", "aquarium", "interactive-museum", "amusement-park", "family-friendly", "puppy", "water-park", "swimming", "garden", "flower-garden"],
+    "seniors": ["culture", "heritage", "garden", "flower-garden", "cable-car", "museum", "relaxation", "lake-view", "lake", "sightseeing"],
+    "pets": ["outdoor", "park", "pet-friendly"]
+  }
+}

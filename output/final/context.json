@@ -1,0 +1,4082 @@
+[
+  {
+    "province_id": "lam_dong",
+    "month": 1,
+    "avg_temp_c": 15.5,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lam_dong",
+    "month": 2,
+    "avg_temp_c": 15.8,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lam_dong",
+    "month": 3,
+    "avg_temp_c": 16.8,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lam_dong",
+    "month": 4,
+    "avg_temp_c": 18,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lam_dong",
+    "month": 5,
+    "avg_temp_c": 19.3,
+    "rain_mm": 190,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lam_dong",
+    "month": 6,
+    "avg_temp_c": 20.2,
+    "rain_mm": 190,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lam_dong",
+    "month": 7,
+    "avg_temp_c": 20.5,
+    "rain_mm": 190,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lam_dong",
+    "month": 8,
+    "avg_temp_c": 20.2,
+    "rain_mm": 190,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lam_dong",
+    "month": 9,
+    "avg_temp_c": 19.3,
+    "rain_mm": 260,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lam_dong",
+    "month": 10,
+    "avg_temp_c": 18,
+    "rain_mm": 260,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lam_dong",
+    "month": 11,
+    "avg_temp_c": 16.8,
+    "rain_mm": 260,
+    "season": "dry",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lam_dong",
+    "month": 12,
+    "avg_temp_c": 15.8,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "tuyen_quang",
+    "month": 1,
+    "avg_temp_c": 15.8,
+    "rain_mm": 34,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "tuyen_quang",
+    "month": 2,
+    "avg_temp_c": 17,
+    "rain_mm": 81,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "tuyen_quang",
+    "month": 3,
+    "avg_temp_c": 21,
+    "rain_mm": 95,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "tuyen_quang",
+    "month": 4,
+    "avg_temp_c": 24.6,
+    "rain_mm": 119,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "tuyen_quang",
+    "month": 5,
+    "avg_temp_c": 26.3,
+    "rain_mm": 419,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "tuyen_quang",
+    "month": 6,
+    "avg_temp_c": 27.5,
+    "rain_mm": 605,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "tuyen_quang",
+    "month": 7,
+    "avg_temp_c": 28.3,
+    "rain_mm": 341,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "tuyen_quang",
+    "month": 8,
+    "avg_temp_c": 27.2,
+    "rain_mm": 452,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "tuyen_quang",
+    "month": 9,
+    "avg_temp_c": 26.7,
+    "rain_mm": 500,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "tuyen_quang",
+    "month": 10,
+    "avg_temp_c": 24.8,
+    "rain_mm": 240,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "tuyen_quang",
+    "month": 11,
+    "avg_temp_c": 19.7,
+    "rain_mm": 110,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "tuyen_quang",
+    "month": 12,
+    "avg_temp_c": 18.6,
+    "rain_mm": 76,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "cao_bang",
+    "month": 1,
+    "avg_temp_c": 13.6,
+    "rain_mm": 15,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "cao_bang",
+    "month": 2,
+    "avg_temp_c": 13.8,
+    "rain_mm": 54,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "cao_bang",
+    "month": 3,
+    "avg_temp_c": 18.7,
+    "rain_mm": 37,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "cao_bang",
+    "month": 4,
+    "avg_temp_c": 23.2,
+    "rain_mm": 59,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "cao_bang",
+    "month": 5,
+    "avg_temp_c": 24,
+    "rain_mm": 304,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "cao_bang",
+    "month": 6,
+    "avg_temp_c": 25.7,
+    "rain_mm": 307,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "cao_bang",
+    "month": 7,
+    "avg_temp_c": 26.5,
+    "rain_mm": 296,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "cao_bang",
+    "month": 8,
+    "avg_temp_c": 25.4,
+    "rain_mm": 462,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "cao_bang",
+    "month": 9,
+    "avg_temp_c": 25.1,
+    "rain_mm": 338,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "cao_bang",
+    "month": 10,
+    "avg_temp_c": 22.7,
+    "rain_mm": 158,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "cao_bang",
+    "month": 11,
+    "avg_temp_c": 17.3,
+    "rain_mm": 71,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "cao_bang",
+    "month": 12,
+    "avg_temp_c": 16.1,
+    "rain_mm": 50,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lai_chau",
+    "month": 1,
+    "avg_temp_c": 11.3,
+    "rain_mm": 21,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lai_chau",
+    "month": 2,
+    "avg_temp_c": 13.6,
+    "rain_mm": 73,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lai_chau",
+    "month": 3,
+    "avg_temp_c": 16.8,
+    "rain_mm": 61,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lai_chau",
+    "month": 4,
+    "avg_temp_c": 18.9,
+    "rain_mm": 242,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lai_chau",
+    "month": 5,
+    "avg_temp_c": 20.9,
+    "rain_mm": 312,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "lai_chau",
+    "month": 6,
+    "avg_temp_c": 21,
+    "rain_mm": 623,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lai_chau",
+    "month": 7,
+    "avg_temp_c": 21.6,
+    "rain_mm": 506,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lai_chau",
+    "month": 8,
+    "avg_temp_c": 20.9,
+    "rain_mm": 447,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "lai_chau",
+    "month": 9,
+    "avg_temp_c": 21.1,
+    "rain_mm": 268,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "lai_chau",
+    "month": 10,
+    "avg_temp_c": 19.3,
+    "rain_mm": 154,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lai_chau",
+    "month": 11,
+    "avg_temp_c": 15.1,
+    "rain_mm": 65,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lai_chau",
+    "month": 12,
+    "avg_temp_c": 13.1,
+    "rain_mm": 15,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lao_cai",
+    "month": 1,
+    "avg_temp_c": 15.5,
+    "rain_mm": 29,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lao_cai",
+    "month": 2,
+    "avg_temp_c": 16.1,
+    "rain_mm": 57,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lao_cai",
+    "month": 3,
+    "avg_temp_c": 20.1,
+    "rain_mm": 42,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lao_cai",
+    "month": 4,
+    "avg_temp_c": 23.6,
+    "rain_mm": 99,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lao_cai",
+    "month": 5,
+    "avg_temp_c": 26,
+    "rain_mm": 225,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "lao_cai",
+    "month": 6,
+    "avg_temp_c": 27.2,
+    "rain_mm": 308,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lao_cai",
+    "month": 7,
+    "avg_temp_c": 27.9,
+    "rain_mm": 311,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lao_cai",
+    "month": 8,
+    "avg_temp_c": 26.9,
+    "rain_mm": 266,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "lao_cai",
+    "month": 9,
+    "avg_temp_c": 26.2,
+    "rain_mm": 252,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "lao_cai",
+    "month": 10,
+    "avg_temp_c": 24.2,
+    "rain_mm": 139,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lao_cai",
+    "month": 11,
+    "avg_temp_c": 19.3,
+    "rain_mm": 76,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lao_cai",
+    "month": 12,
+    "avg_temp_c": 18,
+    "rain_mm": 23,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "thai_nguyen",
+    "month": 1,
+    "avg_temp_c": 15.8,
+    "rain_mm": 24,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "thai_nguyen",
+    "month": 2,
+    "avg_temp_c": 17.2,
+    "rain_mm": 30,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "thai_nguyen",
+    "month": 3,
+    "avg_temp_c": 20.1,
+    "rain_mm": 52,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "low"
+  },
+  {
+    "province_id": "thai_nguyen",
+    "month": 4,
+    "avg_temp_c": 23.8,
+    "rain_mm": 105,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "thai_nguyen",
+    "month": 5,
+    "avg_temp_c": 27.1,
+    "rain_mm": 195,
+    "season": "rainy",
+    "storm_flood_risk": "low",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "thai_nguyen",
+    "month": 6,
+    "avg_temp_c": 28.6,
+    "rain_mm": 270,
+    "season": "rainy",
+    "storm_flood_risk": "low",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "thai_nguyen",
+    "month": 7,
+    "avg_temp_c": 28.8,
+    "rain_mm": 320,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "thai_nguyen",
+    "month": 8,
+    "avg_temp_c": 28.3,
+    "rain_mm": 295,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "thai_nguyen",
+    "month": 9,
+    "avg_temp_c": 27,
+    "rain_mm": 185,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "thai_nguyen",
+    "month": 10,
+    "avg_temp_c": 24.4,
+    "rain_mm": 95,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "thai_nguyen",
+    "month": 11,
+    "avg_temp_c": 20.8,
+    "rain_mm": 42,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "low"
+  },
+  {
+    "province_id": "thai_nguyen",
+    "month": 12,
+    "avg_temp_c": 17.2,
+    "rain_mm": 20,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "low"
+  },
+  {
+    "province_id": "dien_bien",
+    "month": 1,
+    "avg_temp_c": 11.4,
+    "rain_mm": 17,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dien_bien",
+    "month": 2,
+    "avg_temp_c": 13.9,
+    "rain_mm": 54,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dien_bien",
+    "month": 3,
+    "avg_temp_c": 16.9,
+    "rain_mm": 40,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dien_bien",
+    "month": 4,
+    "avg_temp_c": 19.5,
+    "rain_mm": 167,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dien_bien",
+    "month": 5,
+    "avg_temp_c": 21.5,
+    "rain_mm": 284,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "dien_bien",
+    "month": 6,
+    "avg_temp_c": 21.8,
+    "rain_mm": 441,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dien_bien",
+    "month": 7,
+    "avg_temp_c": 21.9,
+    "rain_mm": 484,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dien_bien",
+    "month": 8,
+    "avg_temp_c": 21.5,
+    "rain_mm": 360,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "dien_bien",
+    "month": 9,
+    "avg_temp_c": 21.5,
+    "rain_mm": 206,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dien_bien",
+    "month": 10,
+    "avg_temp_c": 19.3,
+    "rain_mm": 139,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dien_bien",
+    "month": 11,
+    "avg_temp_c": 14.9,
+    "rain_mm": 55,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dien_bien",
+    "month": 12,
+    "avg_temp_c": 13.4,
+    "rain_mm": 20,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lang_son",
+    "month": 1,
+    "avg_temp_c": 14.9,
+    "rain_mm": 14,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lang_son",
+    "month": 2,
+    "avg_temp_c": 14.6,
+    "rain_mm": 58,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lang_son",
+    "month": 3,
+    "avg_temp_c": 18.6,
+    "rain_mm": 44,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lang_son",
+    "month": 4,
+    "avg_temp_c": 23.5,
+    "rain_mm": 84,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lang_son",
+    "month": 5,
+    "avg_temp_c": 25.1,
+    "rain_mm": 227,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "lang_son",
+    "month": 6,
+    "avg_temp_c": 27.2,
+    "rain_mm": 243,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lang_son",
+    "month": 7,
+    "avg_temp_c": 27.4,
+    "rain_mm": 274,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "lang_son",
+    "month": 8,
+    "avg_temp_c": 26.6,
+    "rain_mm": 225,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "lang_son",
+    "month": 9,
+    "avg_temp_c": 26.2,
+    "rain_mm": 242,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "lang_son",
+    "month": 10,
+    "avg_temp_c": 23.4,
+    "rain_mm": 170,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lang_son",
+    "month": 11,
+    "avg_temp_c": 18,
+    "rain_mm": 55,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "lang_son",
+    "month": 12,
+    "avg_temp_c": 17.6,
+    "rain_mm": 80,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "son_la",
+    "month": 1,
+    "avg_temp_c": 15.1,
+    "rain_mm": 2,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "son_la",
+    "month": 2,
+    "avg_temp_c": 16.9,
+    "rain_mm": 17,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "son_la",
+    "month": 3,
+    "avg_temp_c": 20.3,
+    "rain_mm": 18,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "son_la",
+    "month": 4,
+    "avg_temp_c": 22.9,
+    "rain_mm": 156,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "son_la",
+    "month": 5,
+    "avg_temp_c": 24.8,
+    "rain_mm": 211,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "son_la",
+    "month": 6,
+    "avg_temp_c": 24.7,
+    "rain_mm": 417,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "son_la",
+    "month": 7,
+    "avg_temp_c": 24.5,
+    "rain_mm": 378,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "son_la",
+    "month": 8,
+    "avg_temp_c": 24.1,
+    "rain_mm": 295,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "son_la",
+    "month": 9,
+    "avg_temp_c": 24.3,
+    "rain_mm": 233,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "son_la",
+    "month": 10,
+    "avg_temp_c": 22,
+    "rain_mm": 92,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "son_la",
+    "month": 11,
+    "avg_temp_c": 17.2,
+    "rain_mm": 59,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "son_la",
+    "month": 12,
+    "avg_temp_c": 16.5,
+    "rain_mm": 12,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "phu_tho",
+    "month": 1,
+    "avg_temp_c": 15.5,
+    "rain_mm": 17,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "phu_tho",
+    "month": 2,
+    "avg_temp_c": 16,
+    "rain_mm": 61,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "phu_tho",
+    "month": 3,
+    "avg_temp_c": 19.8,
+    "rain_mm": 29,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "phu_tho",
+    "month": 4,
+    "avg_temp_c": 23.7,
+    "rain_mm": 178,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "phu_tho",
+    "month": 5,
+    "avg_temp_c": 25.6,
+    "rain_mm": 319,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "phu_tho",
+    "month": 6,
+    "avg_temp_c": 27,
+    "rain_mm": 324,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "phu_tho",
+    "month": 7,
+    "avg_temp_c": 27,
+    "rain_mm": 406,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "phu_tho",
+    "month": 8,
+    "avg_temp_c": 26.3,
+    "rain_mm": 419,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "phu_tho",
+    "month": 9,
+    "avg_temp_c": 25.8,
+    "rain_mm": 357,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "phu_tho",
+    "month": 10,
+    "avg_temp_c": 23.4,
+    "rain_mm": 212,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "phu_tho",
+    "month": 11,
+    "avg_temp_c": 18.5,
+    "rain_mm": 91,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "phu_tho",
+    "month": 12,
+    "avg_temp_c": 17.9,
+    "rain_mm": 47,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "bac_ninh",
+    "month": 1,
+    "avg_temp_c": 16.4,
+    "rain_mm": 20,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "bac_ninh",
+    "month": 2,
+    "avg_temp_c": 17.6,
+    "rain_mm": 26,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "bac_ninh",
+    "month": 3,
+    "avg_temp_c": 20.4,
+    "rain_mm": 46,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "bac_ninh",
+    "month": 4,
+    "avg_temp_c": 24.1,
+    "rain_mm": 88,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "low"
+  },
+  {
+    "province_id": "bac_ninh",
+    "month": 5,
+    "avg_temp_c": 27.5,
+    "rain_mm": 178,
+    "season": "rainy",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "low"
+  },
+  {
+    "province_id": "bac_ninh",
+    "month": 6,
+    "avg_temp_c": 29.2,
+    "rain_mm": 238,
+    "season": "rainy",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "low"
+  },
+  {
+    "province_id": "bac_ninh",
+    "month": 7,
+    "avg_temp_c": 29.4,
+    "rain_mm": 275,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "low"
+  },
+  {
+    "province_id": "bac_ninh",
+    "month": 8,
+    "avg_temp_c": 28.7,
+    "rain_mm": 285,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "low"
+  },
+  {
+    "province_id": "bac_ninh",
+    "month": 9,
+    "avg_temp_c": 27.5,
+    "rain_mm": 190,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "low"
+  },
+  {
+    "province_id": "bac_ninh",
+    "month": 10,
+    "avg_temp_c": 24.9,
+    "rain_mm": 102,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "low"
+  },
+  {
+    "province_id": "bac_ninh",
+    "month": 11,
+    "avg_temp_c": 21.4,
+    "rain_mm": 40,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "low"
+  },
+  {
+    "province_id": "bac_ninh",
+    "month": 12,
+    "avg_temp_c": 17.8,
+    "rain_mm": 18,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "low"
+  },
+  {
+    "province_id": "quang_ninh",
+    "month": 1,
+    "avg_temp_c": 17,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "quang_ninh",
+    "month": 2,
+    "avg_temp_c": 17.8,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "quang_ninh",
+    "month": 3,
+    "avg_temp_c": 20,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_ninh",
+    "month": 4,
+    "avg_temp_c": 23,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_ninh",
+    "month": 5,
+    "avg_temp_c": 26,
+    "rain_mm": 190,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_ninh",
+    "month": 6,
+    "avg_temp_c": 28.2,
+    "rain_mm": 190,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "quang_ninh",
+    "month": 7,
+    "avg_temp_c": 29,
+    "rain_mm": 260,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "quang_ninh",
+    "month": 8,
+    "avg_temp_c": 28.2,
+    "rain_mm": 260,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_ninh",
+    "month": 9,
+    "avg_temp_c": 26,
+    "rain_mm": 260,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_ninh",
+    "month": 10,
+    "avg_temp_c": 23,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_ninh",
+    "month": 11,
+    "avg_temp_c": 20,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_ninh",
+    "month": 12,
+    "avg_temp_c": 17.8,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ha_noi",
+    "month": 1,
+    "avg_temp_c": 17.6,
+    "rain_mm": 21,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ha_noi",
+    "month": 2,
+    "avg_temp_c": 17.6,
+    "rain_mm": 58,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ha_noi",
+    "month": 3,
+    "avg_temp_c": 20.8,
+    "rain_mm": 34,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ha_noi",
+    "month": 4,
+    "avg_temp_c": 24.9,
+    "rain_mm": 118,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ha_noi",
+    "month": 5,
+    "avg_temp_c": 27.1,
+    "rain_mm": 252,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "ha_noi",
+    "month": 6,
+    "avg_temp_c": 28.9,
+    "rain_mm": 366,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ha_noi",
+    "month": 7,
+    "avg_temp_c": 28.7,
+    "rain_mm": 382,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ha_noi",
+    "month": 8,
+    "avg_temp_c": 28.2,
+    "rain_mm": 374,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "ha_noi",
+    "month": 9,
+    "avg_temp_c": 27.7,
+    "rain_mm": 362,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "ha_noi",
+    "month": 10,
+    "avg_temp_c": 25.3,
+    "rain_mm": 259,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ha_noi",
+    "month": 11,
+    "avg_temp_c": 20.3,
+    "rain_mm": 108,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ha_noi",
+    "month": 12,
+    "avg_temp_c": 20.1,
+    "rain_mm": 50,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hai_phong",
+    "month": 1,
+    "avg_temp_c": 17,
+    "rain_mm": 10,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "hai_phong",
+    "month": 2,
+    "avg_temp_c": 17.6,
+    "rain_mm": 41,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "hai_phong",
+    "month": 3,
+    "avg_temp_c": 19.9,
+    "rain_mm": 30,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hai_phong",
+    "month": 4,
+    "avg_temp_c": 24,
+    "rain_mm": 122,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hai_phong",
+    "month": 5,
+    "avg_temp_c": 26.8,
+    "rain_mm": 216,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hai_phong",
+    "month": 6,
+    "avg_temp_c": 29,
+    "rain_mm": 344,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "hai_phong",
+    "month": 7,
+    "avg_temp_c": 28.7,
+    "rain_mm": 320,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "hai_phong",
+    "month": 8,
+    "avg_temp_c": 28.2,
+    "rain_mm": 350,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "hai_phong",
+    "month": 9,
+    "avg_temp_c": 27.6,
+    "rain_mm": 353,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "hai_phong",
+    "month": 10,
+    "avg_temp_c": 25.3,
+    "rain_mm": 262,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hai_phong",
+    "month": 11,
+    "avg_temp_c": 20.4,
+    "rain_mm": 64,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hai_phong",
+    "month": 12,
+    "avg_temp_c": 20,
+    "rain_mm": 47,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hung_yen",
+    "month": 1,
+    "avg_temp_c": 17,
+    "rain_mm": 14,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "hung_yen",
+    "month": 2,
+    "avg_temp_c": 17.4,
+    "rain_mm": 54,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "hung_yen",
+    "month": 3,
+    "avg_temp_c": 19.9,
+    "rain_mm": 24,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hung_yen",
+    "month": 4,
+    "avg_temp_c": 23.9,
+    "rain_mm": 107,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hung_yen",
+    "month": 5,
+    "avg_temp_c": 26.8,
+    "rain_mm": 206,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hung_yen",
+    "month": 6,
+    "avg_temp_c": 29,
+    "rain_mm": 304,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "hung_yen",
+    "month": 7,
+    "avg_temp_c": 28.7,
+    "rain_mm": 368,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "hung_yen",
+    "month": 8,
+    "avg_temp_c": 28.1,
+    "rain_mm": 335,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "hung_yen",
+    "month": 9,
+    "avg_temp_c": 27.5,
+    "rain_mm": 377,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "hung_yen",
+    "month": 10,
+    "avg_temp_c": 25.3,
+    "rain_mm": 246,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hung_yen",
+    "month": 11,
+    "avg_temp_c": 20.4,
+    "rain_mm": 79,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hung_yen",
+    "month": 12,
+    "avg_temp_c": 20.1,
+    "rain_mm": 71,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ninh_binh",
+    "month": 1,
+    "avg_temp_c": 18,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ninh_binh",
+    "month": 2,
+    "avg_temp_c": 18.8,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ninh_binh",
+    "month": 3,
+    "avg_temp_c": 21,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ninh_binh",
+    "month": 4,
+    "avg_temp_c": 24,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ninh_binh",
+    "month": 5,
+    "avg_temp_c": 27,
+    "rain_mm": 190,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ninh_binh",
+    "month": 6,
+    "avg_temp_c": 29.2,
+    "rain_mm": 190,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ninh_binh",
+    "month": 7,
+    "avg_temp_c": 30,
+    "rain_mm": 190,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ninh_binh",
+    "month": 8,
+    "avg_temp_c": 29.2,
+    "rain_mm": 260,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ninh_binh",
+    "month": 9,
+    "avg_temp_c": 27,
+    "rain_mm": 260,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ninh_binh",
+    "month": 10,
+    "avg_temp_c": 24,
+    "rain_mm": 190,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ninh_binh",
+    "month": 11,
+    "avg_temp_c": 21,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ninh_binh",
+    "month": 12,
+    "avg_temp_c": 18.8,
+    "rain_mm": 35,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "thanh_hoa",
+    "month": 1,
+    "avg_temp_c": 17.4,
+    "rain_mm": 28,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "thanh_hoa",
+    "month": 2,
+    "avg_temp_c": 18.1,
+    "rain_mm": 76,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "thanh_hoa",
+    "month": 3,
+    "avg_temp_c": 20.7,
+    "rain_mm": 53,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "thanh_hoa",
+    "month": 4,
+    "avg_temp_c": 24.8,
+    "rain_mm": 155,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "thanh_hoa",
+    "month": 5,
+    "avg_temp_c": 27.2,
+    "rain_mm": 263,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "thanh_hoa",
+    "month": 6,
+    "avg_temp_c": 28.8,
+    "rain_mm": 328,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "thanh_hoa",
+    "month": 7,
+    "avg_temp_c": 28.3,
+    "rain_mm": 465,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "thanh_hoa",
+    "month": 8,
+    "avg_temp_c": 27.8,
+    "rain_mm": 578,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "thanh_hoa",
+    "month": 9,
+    "avg_temp_c": 27.1,
+    "rain_mm": 543,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "thanh_hoa",
+    "month": 10,
+    "avg_temp_c": 25,
+    "rain_mm": 275,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "thanh_hoa",
+    "month": 11,
+    "avg_temp_c": 20.3,
+    "rain_mm": 115,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "thanh_hoa",
+    "month": 12,
+    "avg_temp_c": 20.1,
+    "rain_mm": 59,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "nghe_an",
+    "month": 1,
+    "avg_temp_c": 16,
+    "rain_mm": 15,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "nghe_an",
+    "month": 2,
+    "avg_temp_c": 18,
+    "rain_mm": 53,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "nghe_an",
+    "month": 3,
+    "avg_temp_c": 21.1,
+    "rain_mm": 83,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "nghe_an",
+    "month": 4,
+    "avg_temp_c": 24.7,
+    "rain_mm": 77,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "nghe_an",
+    "month": 5,
+    "avg_temp_c": 26.5,
+    "rain_mm": 211,
+    "season": "dry",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "nghe_an",
+    "month": 6,
+    "avg_temp_c": 27.7,
+    "rain_mm": 131,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "nghe_an",
+    "month": 7,
+    "avg_temp_c": 27,
+    "rain_mm": 383,
+    "season": "dry",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "nghe_an",
+    "month": 8,
+    "avg_temp_c": 26.9,
+    "rain_mm": 415,
+    "season": "wet",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "nghe_an",
+    "month": 9,
+    "avg_temp_c": 26.2,
+    "rain_mm": 427,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "nghe_an",
+    "month": 10,
+    "avg_temp_c": 24.1,
+    "rain_mm": 164,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "nghe_an",
+    "month": 11,
+    "avg_temp_c": 19.7,
+    "rain_mm": 129,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "nghe_an",
+    "month": 12,
+    "avg_temp_c": 19.3,
+    "rain_mm": 28,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ha_tinh",
+    "month": 1,
+    "avg_temp_c": 17.4,
+    "rain_mm": 65,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ha_tinh",
+    "month": 2,
+    "avg_temp_c": 19.1,
+    "rain_mm": 111,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ha_tinh",
+    "month": 3,
+    "avg_temp_c": 21.3,
+    "rain_mm": 93,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ha_tinh",
+    "month": 4,
+    "avg_temp_c": 25.3,
+    "rain_mm": 112,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ha_tinh",
+    "month": 5,
+    "avg_temp_c": 27.5,
+    "rain_mm": 260,
+    "season": "dry",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ha_tinh",
+    "month": 6,
+    "avg_temp_c": 29,
+    "rain_mm": 139,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ha_tinh",
+    "month": 7,
+    "avg_temp_c": 28.3,
+    "rain_mm": 248,
+    "season": "dry",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ha_tinh",
+    "month": 8,
+    "avg_temp_c": 28.3,
+    "rain_mm": 536,
+    "season": "wet",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "ha_tinh",
+    "month": 9,
+    "avg_temp_c": 27.2,
+    "rain_mm": 425,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "ha_tinh",
+    "month": 10,
+    "avg_temp_c": 24.9,
+    "rain_mm": 342,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "ha_tinh",
+    "month": 11,
+    "avg_temp_c": 20.9,
+    "rain_mm": 250,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "ha_tinh",
+    "month": 12,
+    "avg_temp_c": 20.6,
+    "rain_mm": 137,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_tri",
+    "month": 1,
+    "avg_temp_c": 18.5,
+    "rain_mm": 142,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "quang_tri",
+    "month": 2,
+    "avg_temp_c": 20.3,
+    "rain_mm": 151,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "quang_tri",
+    "month": 3,
+    "avg_temp_c": 22.3,
+    "rain_mm": 96,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_tri",
+    "month": 4,
+    "avg_temp_c": 25.6,
+    "rain_mm": 83,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_tri",
+    "month": 5,
+    "avg_temp_c": 27.5,
+    "rain_mm": 250,
+    "season": "dry",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_tri",
+    "month": 6,
+    "avg_temp_c": 28.7,
+    "rain_mm": 377,
+    "season": "dry",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "quang_tri",
+    "month": 7,
+    "avg_temp_c": 28.4,
+    "rain_mm": 132,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "quang_tri",
+    "month": 8,
+    "avg_temp_c": 28.2,
+    "rain_mm": 301,
+    "season": "wet",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "quang_tri",
+    "month": 9,
+    "avg_temp_c": 26.7,
+    "rain_mm": 399,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "quang_tri",
+    "month": 10,
+    "avg_temp_c": 24.8,
+    "rain_mm": 586,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "quang_tri",
+    "month": 11,
+    "avg_temp_c": 22.2,
+    "rain_mm": 458,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "quang_tri",
+    "month": 12,
+    "avg_temp_c": 21.3,
+    "rain_mm": 207,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hue",
+    "month": 1,
+    "avg_temp_c": 18.9,
+    "rain_mm": 132,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "hue",
+    "month": 2,
+    "avg_temp_c": 20.5,
+    "rain_mm": 159,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "hue",
+    "month": 3,
+    "avg_temp_c": 22.7,
+    "rain_mm": 123,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hue",
+    "month": 4,
+    "avg_temp_c": 25.4,
+    "rain_mm": 68,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hue",
+    "month": 5,
+    "avg_temp_c": 26.9,
+    "rain_mm": 190,
+    "season": "dry",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "hue",
+    "month": 6,
+    "avg_temp_c": 27.5,
+    "rain_mm": 409,
+    "season": "dry",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "hue",
+    "month": 7,
+    "avg_temp_c": 27.9,
+    "rain_mm": 125,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "hue",
+    "month": 8,
+    "avg_temp_c": 27.3,
+    "rain_mm": 325,
+    "season": "wet",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "hue",
+    "month": 9,
+    "avg_temp_c": 25.8,
+    "rain_mm": 378,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "hue",
+    "month": 10,
+    "avg_temp_c": 24.4,
+    "rain_mm": 982,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "hue",
+    "month": 11,
+    "avg_temp_c": 22.1,
+    "rain_mm": 571,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "hue",
+    "month": 12,
+    "avg_temp_c": 21.4,
+    "rain_mm": 240,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "da_nang",
+    "month": 1,
+    "avg_temp_c": 19.4,
+    "rain_mm": 79,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "da_nang",
+    "month": 2,
+    "avg_temp_c": 21.2,
+    "rain_mm": 168,
+    "season": "dry",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "da_nang",
+    "month": 3,
+    "avg_temp_c": 23.7,
+    "rain_mm": 82,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "da_nang",
+    "month": 4,
+    "avg_temp_c": 26,
+    "rain_mm": 76,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "da_nang",
+    "month": 5,
+    "avg_temp_c": 27.1,
+    "rain_mm": 166,
+    "season": "dry",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "da_nang",
+    "month": 6,
+    "avg_temp_c": 27.5,
+    "rain_mm": 336,
+    "season": "dry",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "da_nang",
+    "month": 7,
+    "avg_temp_c": 28.4,
+    "rain_mm": 157,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "da_nang",
+    "month": 8,
+    "avg_temp_c": 27.8,
+    "rain_mm": 275,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "da_nang",
+    "month": 9,
+    "avg_temp_c": 25.9,
+    "rain_mm": 445,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "da_nang",
+    "month": 10,
+    "avg_temp_c": 24.8,
+    "rain_mm": 701,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "da_nang",
+    "month": 11,
+    "avg_temp_c": 22.7,
+    "rain_mm": 529,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "da_nang",
+    "month": 12,
+    "avg_temp_c": 21.8,
+    "rain_mm": 295,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "quang_ngai",
+    "month": 1,
+    "avg_temp_c": 15.1,
+    "rain_mm": 4,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "quang_ngai",
+    "month": 2,
+    "avg_temp_c": 17.4,
+    "rain_mm": 13,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "quang_ngai",
+    "month": 3,
+    "avg_temp_c": 19.8,
+    "rain_mm": 16,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_ngai",
+    "month": 4,
+    "avg_temp_c": 21.1,
+    "rain_mm": 84,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_ngai",
+    "month": 5,
+    "avg_temp_c": 21,
+    "rain_mm": 251,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "quang_ngai",
+    "month": 6,
+    "avg_temp_c": 20.4,
+    "rain_mm": 433,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "quang_ngai",
+    "month": 7,
+    "avg_temp_c": 20,
+    "rain_mm": 406,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "quang_ngai",
+    "month": 8,
+    "avg_temp_c": 20.3,
+    "rain_mm": 247,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "quang_ngai",
+    "month": 9,
+    "avg_temp_c": 19.9,
+    "rain_mm": 323,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "quang_ngai",
+    "month": 10,
+    "avg_temp_c": 19.7,
+    "rain_mm": 236,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "quang_ngai",
+    "month": 11,
+    "avg_temp_c": 18,
+    "rain_mm": 218,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "quang_ngai",
+    "month": 12,
+    "avg_temp_c": 17.4,
+    "rain_mm": 25,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "gia_lai",
+    "month": 1,
+    "avg_temp_c": 17.7,
+    "rain_mm": 1,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "gia_lai",
+    "month": 2,
+    "avg_temp_c": 19.7,
+    "rain_mm": 16,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "gia_lai",
+    "month": 3,
+    "avg_temp_c": 22.2,
+    "rain_mm": 13,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "gia_lai",
+    "month": 4,
+    "avg_temp_c": 24.3,
+    "rain_mm": 39,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "gia_lai",
+    "month": 5,
+    "avg_temp_c": 23.9,
+    "rain_mm": 200,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "gia_lai",
+    "month": 6,
+    "avg_temp_c": 23.3,
+    "rain_mm": 265,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "gia_lai",
+    "month": 7,
+    "avg_temp_c": 23.1,
+    "rain_mm": 182,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "gia_lai",
+    "month": 8,
+    "avg_temp_c": 23.2,
+    "rain_mm": 184,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "gia_lai",
+    "month": 9,
+    "avg_temp_c": 22.5,
+    "rain_mm": 308,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "gia_lai",
+    "month": 10,
+    "avg_temp_c": 22.3,
+    "rain_mm": 133,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "gia_lai",
+    "month": 11,
+    "avg_temp_c": 20.7,
+    "rain_mm": 284,
+    "season": "wet",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "gia_lai",
+    "month": 12,
+    "avg_temp_c": 19.8,
+    "rain_mm": 45,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dak_lak",
+    "month": 1,
+    "avg_temp_c": 19.2,
+    "rain_mm": 9,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dak_lak",
+    "month": 2,
+    "avg_temp_c": 21.1,
+    "rain_mm": 42,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dak_lak",
+    "month": 3,
+    "avg_temp_c": 23.3,
+    "rain_mm": 21,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dak_lak",
+    "month": 4,
+    "avg_temp_c": 25.7,
+    "rain_mm": 22,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dak_lak",
+    "month": 5,
+    "avg_temp_c": 25.8,
+    "rain_mm": 182,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dak_lak",
+    "month": 6,
+    "avg_temp_c": 25.6,
+    "rain_mm": 141,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dak_lak",
+    "month": 7,
+    "avg_temp_c": 26.2,
+    "rain_mm": 96,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dak_lak",
+    "month": 8,
+    "avg_temp_c": 25.8,
+    "rain_mm": 156,
+    "season": "wet",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dak_lak",
+    "month": 9,
+    "avg_temp_c": 24.5,
+    "rain_mm": 306,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "dak_lak",
+    "month": 10,
+    "avg_temp_c": 23.8,
+    "rain_mm": 191,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dak_lak",
+    "month": 11,
+    "avg_temp_c": 22.2,
+    "rain_mm": 277,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dak_lak",
+    "month": 12,
+    "avg_temp_c": 21.3,
+    "rain_mm": 104,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "khanh_hoa",
+    "month": 1,
+    "avg_temp_c": 15.1,
+    "rain_mm": 68,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "khanh_hoa",
+    "month": 2,
+    "avg_temp_c": 16.5,
+    "rain_mm": 164,
+    "season": "dry",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "khanh_hoa",
+    "month": 3,
+    "avg_temp_c": 18.2,
+    "rain_mm": 98,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "khanh_hoa",
+    "month": 4,
+    "avg_temp_c": 19.6,
+    "rain_mm": 66,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "khanh_hoa",
+    "month": 5,
+    "avg_temp_c": 20.2,
+    "rain_mm": 258,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "khanh_hoa",
+    "month": 6,
+    "avg_temp_c": 20.7,
+    "rain_mm": 226,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "khanh_hoa",
+    "month": 7,
+    "avg_temp_c": 21.1,
+    "rain_mm": 178,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "khanh_hoa",
+    "month": 8,
+    "avg_temp_c": 20.4,
+    "rain_mm": 204,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "khanh_hoa",
+    "month": 9,
+    "avg_temp_c": 19.8,
+    "rain_mm": 361,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "khanh_hoa",
+    "month": 10,
+    "avg_temp_c": 19,
+    "rain_mm": 302,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "khanh_hoa",
+    "month": 11,
+    "avg_temp_c": 18,
+    "rain_mm": 681,
+    "season": "wet",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "khanh_hoa",
+    "month": 12,
+    "avg_temp_c": 16.9,
+    "rain_mm": 199,
+    "season": "dry",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dong_nai",
+    "month": 1,
+    "avg_temp_c": 24.8,
+    "rain_mm": 17,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dong_nai",
+    "month": 2,
+    "avg_temp_c": 25.6,
+    "rain_mm": 96,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dong_nai",
+    "month": 3,
+    "avg_temp_c": 26.5,
+    "rain_mm": 65,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dong_nai",
+    "month": 4,
+    "avg_temp_c": 27.2,
+    "rain_mm": 98,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dong_nai",
+    "month": 5,
+    "avg_temp_c": 26.5,
+    "rain_mm": 311,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "dong_nai",
+    "month": 6,
+    "avg_temp_c": 25.6,
+    "rain_mm": 405,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dong_nai",
+    "month": 7,
+    "avg_temp_c": 25.5,
+    "rain_mm": 505,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dong_nai",
+    "month": 8,
+    "avg_temp_c": 25.4,
+    "rain_mm": 459,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "dong_nai",
+    "month": 9,
+    "avg_temp_c": 24.9,
+    "rain_mm": 573,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "dong_nai",
+    "month": 10,
+    "avg_temp_c": 25.5,
+    "rain_mm": 332,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "dong_nai",
+    "month": 11,
+    "avg_temp_c": 25,
+    "rain_mm": 289,
+    "season": "wet",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "dong_nai",
+    "month": 12,
+    "avg_temp_c": 25.3,
+    "rain_mm": 93,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "tay_ninh",
+    "month": 1,
+    "avg_temp_c": 25.7,
+    "rain_mm": 14,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "tay_ninh",
+    "month": 2,
+    "avg_temp_c": 26.6,
+    "rain_mm": 64,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "tay_ninh",
+    "month": 3,
+    "avg_temp_c": 28.2,
+    "rain_mm": 28,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "tay_ninh",
+    "month": 4,
+    "avg_temp_c": 29.1,
+    "rain_mm": 112,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "tay_ninh",
+    "month": 5,
+    "avg_temp_c": 28.1,
+    "rain_mm": 293,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "tay_ninh",
+    "month": 6,
+    "avg_temp_c": 27.1,
+    "rain_mm": 334,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "tay_ninh",
+    "month": 7,
+    "avg_temp_c": 27.5,
+    "rain_mm": 283,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "tay_ninh",
+    "month": 8,
+    "avg_temp_c": 27,
+    "rain_mm": 411,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "tay_ninh",
+    "month": 9,
+    "avg_temp_c": 26.5,
+    "rain_mm": 403,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "tay_ninh",
+    "month": 10,
+    "avg_temp_c": 26.8,
+    "rain_mm": 300,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "tay_ninh",
+    "month": 11,
+    "avg_temp_c": 26.2,
+    "rain_mm": 200,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "tay_ninh",
+    "month": 12,
+    "avg_temp_c": 26.6,
+    "rain_mm": 83,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ho_chi_minh_city",
+    "month": 1,
+    "avg_temp_c": 26.8,
+    "rain_mm": 14,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ho_chi_minh_city",
+    "month": 2,
+    "avg_temp_c": 27.5,
+    "rain_mm": 5,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ho_chi_minh_city",
+    "month": 3,
+    "avg_temp_c": 28.8,
+    "rain_mm": 12,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ho_chi_minh_city",
+    "month": 4,
+    "avg_temp_c": 29.9,
+    "rain_mm": 50,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ho_chi_minh_city",
+    "month": 5,
+    "avg_temp_c": 29.2,
+    "rain_mm": 215,
+    "season": "rainy",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ho_chi_minh_city",
+    "month": 6,
+    "avg_temp_c": 28.2,
+    "rain_mm": 310,
+    "season": "rainy",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ho_chi_minh_city",
+    "month": 7,
+    "avg_temp_c": 27.8,
+    "rain_mm": 295,
+    "season": "rainy",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ho_chi_minh_city",
+    "month": 8,
+    "avg_temp_c": 27.8,
+    "rain_mm": 270,
+    "season": "rainy",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ho_chi_minh_city",
+    "month": 9,
+    "avg_temp_c": 27.6,
+    "rain_mm": 325,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ho_chi_minh_city",
+    "month": 10,
+    "avg_temp_c": 27.5,
+    "rain_mm": 265,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ho_chi_minh_city",
+    "month": 11,
+    "avg_temp_c": 27.4,
+    "rain_mm": 115,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ho_chi_minh_city",
+    "month": 12,
+    "avg_temp_c": 26.7,
+    "rain_mm": 45,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dong_thap",
+    "month": 1,
+    "avg_temp_c": 25,
+    "rain_mm": 23,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dong_thap",
+    "month": 2,
+    "avg_temp_c": 26.2,
+    "rain_mm": 42,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dong_thap",
+    "month": 3,
+    "avg_temp_c": 28.1,
+    "rain_mm": 12,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dong_thap",
+    "month": 4,
+    "avg_temp_c": 28.6,
+    "rain_mm": 114,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dong_thap",
+    "month": 5,
+    "avg_temp_c": 27.4,
+    "rain_mm": 318,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "dong_thap",
+    "month": 6,
+    "avg_temp_c": 26.8,
+    "rain_mm": 308,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dong_thap",
+    "month": 7,
+    "avg_temp_c": 27.6,
+    "rain_mm": 264,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "dong_thap",
+    "month": 8,
+    "avg_temp_c": 27.3,
+    "rain_mm": 312,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "dong_thap",
+    "month": 9,
+    "avg_temp_c": 27,
+    "rain_mm": 311,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "dong_thap",
+    "month": 10,
+    "avg_temp_c": 27.2,
+    "rain_mm": 349,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "dong_thap",
+    "month": 11,
+    "avg_temp_c": 26,
+    "rain_mm": 200,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "dong_thap",
+    "month": 12,
+    "avg_temp_c": 26.1,
+    "rain_mm": 58,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "an_giang",
+    "month": 1,
+    "avg_temp_c": 24.7,
+    "rain_mm": 23,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "an_giang",
+    "month": 2,
+    "avg_temp_c": 26.1,
+    "rain_mm": 58,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "an_giang",
+    "month": 3,
+    "avg_temp_c": 28.1,
+    "rain_mm": 32,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "an_giang",
+    "month": 4,
+    "avg_temp_c": 28.5,
+    "rain_mm": 108,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "an_giang",
+    "month": 5,
+    "avg_temp_c": 27.7,
+    "rain_mm": 331,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "an_giang",
+    "month": 6,
+    "avg_temp_c": 27.4,
+    "rain_mm": 339,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "an_giang",
+    "month": 7,
+    "avg_temp_c": 27.7,
+    "rain_mm": 228,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "an_giang",
+    "month": 8,
+    "avg_temp_c": 27.3,
+    "rain_mm": 302,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "an_giang",
+    "month": 9,
+    "avg_temp_c": 27.3,
+    "rain_mm": 322,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "an_giang",
+    "month": 10,
+    "avg_temp_c": 27.4,
+    "rain_mm": 401,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "an_giang",
+    "month": 11,
+    "avg_temp_c": 26.6,
+    "rain_mm": 189,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "an_giang",
+    "month": 12,
+    "avg_temp_c": 26.2,
+    "rain_mm": 84,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "vinh_long",
+    "month": 1,
+    "avg_temp_c": 25.5,
+    "rain_mm": 58,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "vinh_long",
+    "month": 2,
+    "avg_temp_c": 26.6,
+    "rain_mm": 33,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "vinh_long",
+    "month": 3,
+    "avg_temp_c": 28,
+    "rain_mm": 12,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "vinh_long",
+    "month": 4,
+    "avg_temp_c": 28.8,
+    "rain_mm": 54,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "vinh_long",
+    "month": 5,
+    "avg_temp_c": 27.9,
+    "rain_mm": 325,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "vinh_long",
+    "month": 6,
+    "avg_temp_c": 26.8,
+    "rain_mm": 327,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "vinh_long",
+    "month": 7,
+    "avg_temp_c": 27.2,
+    "rain_mm": 335,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "vinh_long",
+    "month": 8,
+    "avg_temp_c": 26.6,
+    "rain_mm": 332,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "vinh_long",
+    "month": 9,
+    "avg_temp_c": 26.4,
+    "rain_mm": 419,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "vinh_long",
+    "month": 10,
+    "avg_temp_c": 26.6,
+    "rain_mm": 379,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "vinh_long",
+    "month": 11,
+    "avg_temp_c": 25.8,
+    "rain_mm": 288,
+    "season": "wet",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "vinh_long",
+    "month": 12,
+    "avg_temp_c": 26.1,
+    "rain_mm": 73,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "can_tho",
+    "month": 1,
+    "avg_temp_c": 25.8,
+    "rain_mm": 12,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "can_tho",
+    "month": 2,
+    "avg_temp_c": 26.5,
+    "rain_mm": 4,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "can_tho",
+    "month": 3,
+    "avg_temp_c": 27.7,
+    "rain_mm": 15,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "can_tho",
+    "month": 4,
+    "avg_temp_c": 28.8,
+    "rain_mm": 48,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "can_tho",
+    "month": 5,
+    "avg_temp_c": 28.4,
+    "rain_mm": 175,
+    "season": "rainy",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "can_tho",
+    "month": 6,
+    "avg_temp_c": 27.8,
+    "rain_mm": 210,
+    "season": "rainy",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "can_tho",
+    "month": 7,
+    "avg_temp_c": 27.5,
+    "rain_mm": 230,
+    "season": "rainy",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "can_tho",
+    "month": 8,
+    "avg_temp_c": 27.4,
+    "rain_mm": 225,
+    "season": "rainy",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "can_tho",
+    "month": 9,
+    "avg_temp_c": 27.3,
+    "rain_mm": 255,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "can_tho",
+    "month": 10,
+    "avg_temp_c": 27.2,
+    "rain_mm": 270,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "can_tho",
+    "month": 11,
+    "avg_temp_c": 27,
+    "rain_mm": 145,
+    "season": "rainy",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "can_tho",
+    "month": 12,
+    "avg_temp_c": 26,
+    "rain_mm": 40,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ca_mau",
+    "month": 1,
+    "avg_temp_c": 25.9,
+    "rain_mm": 25,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ca_mau",
+    "month": 2,
+    "avg_temp_c": 26.7,
+    "rain_mm": 37,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ca_mau",
+    "month": 3,
+    "avg_temp_c": 27.8,
+    "rain_mm": 33,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ca_mau",
+    "month": 4,
+    "avg_temp_c": 28.3,
+    "rain_mm": 128,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ca_mau",
+    "month": 5,
+    "avg_temp_c": 28.2,
+    "rain_mm": 290,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "ca_mau",
+    "month": 6,
+    "avg_temp_c": 27.6,
+    "rain_mm": 230,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ca_mau",
+    "month": 7,
+    "avg_temp_c": 27.8,
+    "rain_mm": 224,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "high",
+    "price_level": "peak"
+  },
+  {
+    "province_id": "ca_mau",
+    "month": 8,
+    "avg_temp_c": 27.3,
+    "rain_mm": 264,
+    "season": "rainy",
+    "storm_flood_risk": "medium",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "ca_mau",
+    "month": 9,
+    "avg_temp_c": 26.9,
+    "rain_mm": 375,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "ca_mau",
+    "month": 10,
+    "avg_temp_c": 27,
+    "rain_mm": 323,
+    "season": "rainy",
+    "storm_flood_risk": "high",
+    "crowd_level": "low",
+    "price_level": "low"
+  },
+  {
+    "province_id": "ca_mau",
+    "month": 11,
+    "avg_temp_c": 26.2,
+    "rain_mm": 255,
+    "season": "wet",
+    "storm_flood_risk": "medium",
+    "crowd_level": "medium",
+    "price_level": "normal"
+  },
+  {
+    "province_id": "ca_mau",
+    "month": 12,
+    "avg_temp_c": 26.5,
+    "rain_mm": 112,
+    "season": "dry",
+    "storm_flood_risk": "low",
+    "crowd_level": "high",
+    "price_level": "peak"
+  }
+]

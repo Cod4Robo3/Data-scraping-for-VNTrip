@@ -1,0 +1,2606 @@
+[
+  {
+    "from": "puppy_farm",
+    "to": "vuon_hoa_da_lat",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "puppy_farm",
+    "to": "langbiang",
+    "minutes": 30,
+    "km": 14,
+    "cost_vnd": 0
+  },
+  {
+    "from": "puppy_farm",
+    "to": "nam_nuong",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "puppy_farm",
+    "to": "bina_bina",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "puppy_farm",
+    "to": "peach_valley_hotel",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "puppy_farm",
+    "to": "ngoc_phat_hotel",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "puppy_farm",
+    "to": "huyen_179_hotel",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "puppy_farm",
+    "to": "hoan_my_hospital",
+    "minutes": 19,
+    "km": 9,
+    "cost_vnd": 0
+  },
+  {
+    "from": "puppy_farm",
+    "to": "lam_dong_general_hospital",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "puppy_farm",
+    "to": "dinh_bao_dai",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "puppy_farm",
+    "to": "thac_datanla",
+    "minutes": 24,
+    "km": 11,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vuon_hoa_da_lat",
+    "to": "langbiang",
+    "minutes": 30,
+    "km": 14,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vuon_hoa_da_lat",
+    "to": "nam_nuong",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vuon_hoa_da_lat",
+    "to": "bina_bina",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vuon_hoa_da_lat",
+    "to": "peach_valley_hotel",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vuon_hoa_da_lat",
+    "to": "ngoc_phat_hotel",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vuon_hoa_da_lat",
+    "to": "huyen_179_hotel",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vuon_hoa_da_lat",
+    "to": "hoan_my_hospital",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vuon_hoa_da_lat",
+    "to": "lam_dong_general_hospital",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vuon_hoa_da_lat",
+    "to": "dinh_bao_dai",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vuon_hoa_da_lat",
+    "to": "thac_datanla",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "langbiang",
+    "to": "nam_nuong",
+    "minutes": 32,
+    "km": 15,
+    "cost_vnd": 180000
+  },
+  {
+    "from": "langbiang",
+    "to": "bina_bina",
+    "minutes": 32,
+    "km": 15,
+    "cost_vnd": 180000
+  },
+  {
+    "from": "langbiang",
+    "to": "peach_valley_hotel",
+    "minutes": 28,
+    "km": 13,
+    "cost_vnd": 0
+  },
+  {
+    "from": "langbiang",
+    "to": "ngoc_phat_hotel",
+    "minutes": 34,
+    "km": 16,
+    "cost_vnd": 192000
+  },
+  {
+    "from": "langbiang",
+    "to": "huyen_179_hotel",
+    "minutes": 30,
+    "km": 14,
+    "cost_vnd": 0
+  },
+  {
+    "from": "langbiang",
+    "to": "hoan_my_hospital",
+    "minutes": 36,
+    "km": 17,
+    "cost_vnd": 204000
+  },
+  {
+    "from": "langbiang",
+    "to": "lam_dong_general_hospital",
+    "minutes": 30,
+    "km": 14,
+    "cost_vnd": 0
+  },
+  {
+    "from": "langbiang",
+    "to": "dinh_bao_dai",
+    "minutes": 34,
+    "km": 16,
+    "cost_vnd": 192000
+  },
+  {
+    "from": "langbiang",
+    "to": "thac_datanla",
+    "minutes": 45,
+    "km": 21,
+    "cost_vnd": 252000
+  },
+  {
+    "from": "nam_nuong",
+    "to": "bina_bina",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nam_nuong",
+    "to": "peach_valley_hotel",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nam_nuong",
+    "to": "ngoc_phat_hotel",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nam_nuong",
+    "to": "huyen_179_hotel",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nam_nuong",
+    "to": "hoan_my_hospital",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nam_nuong",
+    "to": "lam_dong_general_hospital",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nam_nuong",
+    "to": "dinh_bao_dai",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nam_nuong",
+    "to": "thac_datanla",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bina_bina",
+    "to": "peach_valley_hotel",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bina_bina",
+    "to": "ngoc_phat_hotel",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bina_bina",
+    "to": "huyen_179_hotel",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bina_bina",
+    "to": "hoan_my_hospital",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bina_bina",
+    "to": "lam_dong_general_hospital",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bina_bina",
+    "to": "dinh_bao_dai",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bina_bina",
+    "to": "thac_datanla",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "peach_valley_hotel",
+    "to": "ngoc_phat_hotel",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "peach_valley_hotel",
+    "to": "huyen_179_hotel",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "peach_valley_hotel",
+    "to": "hoan_my_hospital",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "peach_valley_hotel",
+    "to": "lam_dong_general_hospital",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "peach_valley_hotel",
+    "to": "dinh_bao_dai",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "peach_valley_hotel",
+    "to": "thac_datanla",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ngoc_phat_hotel",
+    "to": "huyen_179_hotel",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ngoc_phat_hotel",
+    "to": "hoan_my_hospital",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ngoc_phat_hotel",
+    "to": "lam_dong_general_hospital",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ngoc_phat_hotel",
+    "to": "dinh_bao_dai",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ngoc_phat_hotel",
+    "to": "thac_datanla",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "huyen_179_hotel",
+    "to": "hoan_my_hospital",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "huyen_179_hotel",
+    "to": "lam_dong_general_hospital",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "huyen_179_hotel",
+    "to": "dinh_bao_dai",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "huyen_179_hotel",
+    "to": "thac_datanla",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "hoan_my_hospital",
+    "to": "lam_dong_general_hospital",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "hoan_my_hospital",
+    "to": "dinh_bao_dai",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "hoan_my_hospital",
+    "to": "thac_datanla",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "lam_dong_general_hospital",
+    "to": "dinh_bao_dai",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "lam_dong_general_hospital",
+    "to": "thac_datanla",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dinh_bao_dai",
+    "to": "thac_datanla",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vinh_ha_long",
+    "to": "bao_tang_quang_ninh",
+    "minutes": 28,
+    "km": 13,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vinh_ha_long",
+    "to": "sun_world_ha_long",
+    "minutes": 41,
+    "km": 19,
+    "cost_vnd": 228000
+  },
+  {
+    "from": "vinh_ha_long",
+    "to": "dao_tuan_chau",
+    "minutes": 56,
+    "km": 26,
+    "cost_vnd": 312000
+  },
+  {
+    "from": "vinh_ha_long",
+    "to": "pho_co_ha_long",
+    "minutes": 39,
+    "km": 18,
+    "cost_vnd": 216000
+  },
+  {
+    "from": "vinh_ha_long",
+    "to": "dao_co_to",
+    "minutes": 169,
+    "km": 79,
+    "cost_vnd": 948000
+  },
+  {
+    "from": "vinh_ha_long",
+    "to": "bv_da_khoa_tinh_quang_ninh",
+    "minutes": 32,
+    "km": 15,
+    "cost_vnd": 180000
+  },
+  {
+    "from": "vinh_ha_long",
+    "to": "vinpearl_resort_ha_long",
+    "minutes": 43,
+    "km": 20,
+    "cost_vnd": 240000
+  },
+  {
+    "from": "vinh_ha_long",
+    "to": "legacy_yen_tu_mgallery",
+    "minutes": 154,
+    "km": 72,
+    "cost_vnd": 864000
+  },
+  {
+    "from": "vinh_ha_long",
+    "to": "nha_hang_linh_dan",
+    "minutes": 39,
+    "km": 18,
+    "cost_vnd": 216000
+  },
+  {
+    "from": "vinh_ha_long",
+    "to": "vinh_seafood_restaurant",
+    "minutes": 36,
+    "km": 17,
+    "cost_vnd": 204000
+  },
+  {
+    "from": "vinh_ha_long",
+    "to": "nha_hang_canh_gia_quan",
+    "minutes": 36,
+    "km": 17,
+    "cost_vnd": 204000
+  },
+  {
+    "from": "bao_tang_quang_ninh",
+    "to": "sun_world_ha_long",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_quang_ninh",
+    "to": "dao_tuan_chau",
+    "minutes": 30,
+    "km": 14,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_quang_ninh",
+    "to": "pho_co_ha_long",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_quang_ninh",
+    "to": "dao_co_to",
+    "minutes": 195,
+    "km": 91,
+    "cost_vnd": 1092000
+  },
+  {
+    "from": "bao_tang_quang_ninh",
+    "to": "bv_da_khoa_tinh_quang_ninh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_quang_ninh",
+    "to": "vinpearl_resort_ha_long",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_quang_ninh",
+    "to": "legacy_yen_tu_mgallery",
+    "minutes": 126,
+    "km": 59,
+    "cost_vnd": 708000
+  },
+  {
+    "from": "bao_tang_quang_ninh",
+    "to": "nha_hang_linh_dan",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_quang_ninh",
+    "to": "vinh_seafood_restaurant",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_quang_ninh",
+    "to": "nha_hang_canh_gia_quan",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "sun_world_ha_long",
+    "to": "dao_tuan_chau",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "sun_world_ha_long",
+    "to": "pho_co_ha_long",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "sun_world_ha_long",
+    "to": "dao_co_to",
+    "minutes": 206,
+    "km": 96,
+    "cost_vnd": 1152000
+  },
+  {
+    "from": "sun_world_ha_long",
+    "to": "bv_da_khoa_tinh_quang_ninh",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "sun_world_ha_long",
+    "to": "vinpearl_resort_ha_long",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "sun_world_ha_long",
+    "to": "legacy_yen_tu_mgallery",
+    "minutes": 116,
+    "km": 54,
+    "cost_vnd": 648000
+  },
+  {
+    "from": "sun_world_ha_long",
+    "to": "nha_hang_linh_dan",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "sun_world_ha_long",
+    "to": "vinh_seafood_restaurant",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "sun_world_ha_long",
+    "to": "nha_hang_canh_gia_quan",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dao_tuan_chau",
+    "to": "pho_co_ha_long",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dao_tuan_chau",
+    "to": "dao_co_to",
+    "minutes": 225,
+    "km": 105,
+    "cost_vnd": 1260000
+  },
+  {
+    "from": "dao_tuan_chau",
+    "to": "bv_da_khoa_tinh_quang_ninh",
+    "minutes": 28,
+    "km": 13,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dao_tuan_chau",
+    "to": "vinpearl_resort_ha_long",
+    "minutes": 17,
+    "km": 8,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dao_tuan_chau",
+    "to": "legacy_yen_tu_mgallery",
+    "minutes": 105,
+    "km": 49,
+    "cost_vnd": 588000
+  },
+  {
+    "from": "dao_tuan_chau",
+    "to": "nha_hang_linh_dan",
+    "minutes": 24,
+    "km": 11,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dao_tuan_chau",
+    "to": "vinh_seafood_restaurant",
+    "minutes": 24,
+    "km": 11,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dao_tuan_chau",
+    "to": "nha_hang_canh_gia_quan",
+    "minutes": 26,
+    "km": 12,
+    "cost_vnd": 0
+  },
+  {
+    "from": "pho_co_ha_long",
+    "to": "dao_co_to",
+    "minutes": 204,
+    "km": 95,
+    "cost_vnd": 1140000
+  },
+  {
+    "from": "pho_co_ha_long",
+    "to": "bv_da_khoa_tinh_quang_ninh",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "pho_co_ha_long",
+    "to": "vinpearl_resort_ha_long",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "pho_co_ha_long",
+    "to": "legacy_yen_tu_mgallery",
+    "minutes": 116,
+    "km": 54,
+    "cost_vnd": 648000
+  },
+  {
+    "from": "pho_co_ha_long",
+    "to": "nha_hang_linh_dan",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "pho_co_ha_long",
+    "to": "vinh_seafood_restaurant",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "pho_co_ha_long",
+    "to": "nha_hang_canh_gia_quan",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dao_co_to",
+    "to": "bv_da_khoa_tinh_quang_ninh",
+    "minutes": 197,
+    "km": 92,
+    "cost_vnd": 1104000
+  },
+  {
+    "from": "dao_co_to",
+    "to": "vinpearl_resort_ha_long",
+    "minutes": 210,
+    "km": 98,
+    "cost_vnd": 1176000
+  },
+  {
+    "from": "dao_co_to",
+    "to": "legacy_yen_tu_mgallery",
+    "minutes": 306,
+    "km": 143,
+    "cost_vnd": 1716000
+  },
+  {
+    "from": "dao_co_to",
+    "to": "nha_hang_linh_dan",
+    "minutes": 204,
+    "km": 95,
+    "cost_vnd": 1140000
+  },
+  {
+    "from": "dao_co_to",
+    "to": "vinh_seafood_restaurant",
+    "minutes": 201,
+    "km": 94,
+    "cost_vnd": 1128000
+  },
+  {
+    "from": "dao_co_to",
+    "to": "nha_hang_canh_gia_quan",
+    "minutes": 199,
+    "km": 93,
+    "cost_vnd": 1116000
+  },
+  {
+    "from": "bv_da_khoa_tinh_quang_ninh",
+    "to": "vinpearl_resort_ha_long",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_da_khoa_tinh_quang_ninh",
+    "to": "legacy_yen_tu_mgallery",
+    "minutes": 124,
+    "km": 58,
+    "cost_vnd": 696000
+  },
+  {
+    "from": "bv_da_khoa_tinh_quang_ninh",
+    "to": "nha_hang_linh_dan",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_da_khoa_tinh_quang_ninh",
+    "to": "vinh_seafood_restaurant",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_da_khoa_tinh_quang_ninh",
+    "to": "nha_hang_canh_gia_quan",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vinpearl_resort_ha_long",
+    "to": "legacy_yen_tu_mgallery",
+    "minutes": 114,
+    "km": 53,
+    "cost_vnd": 636000
+  },
+  {
+    "from": "vinpearl_resort_ha_long",
+    "to": "nha_hang_linh_dan",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vinpearl_resort_ha_long",
+    "to": "vinh_seafood_restaurant",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vinpearl_resort_ha_long",
+    "to": "nha_hang_canh_gia_quan",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "legacy_yen_tu_mgallery",
+    "to": "nha_hang_linh_dan",
+    "minutes": 118,
+    "km": 55,
+    "cost_vnd": 660000
+  },
+  {
+    "from": "legacy_yen_tu_mgallery",
+    "to": "vinh_seafood_restaurant",
+    "minutes": 120,
+    "km": 56,
+    "cost_vnd": 672000
+  },
+  {
+    "from": "legacy_yen_tu_mgallery",
+    "to": "nha_hang_canh_gia_quan",
+    "minutes": 120,
+    "km": 56,
+    "cost_vnd": 672000
+  },
+  {
+    "from": "nha_hang_linh_dan",
+    "to": "vinh_seafood_restaurant",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_linh_dan",
+    "to": "nha_hang_canh_gia_quan",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vinh_seafood_restaurant",
+    "to": "nha_hang_canh_gia_quan",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "the_reed_hotel",
+    "to": "tam_coc_garden_resort",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "the_reed_hotel",
+    "to": "nha_hang_duc_xuong",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "the_reed_hotel",
+    "to": "nha_hang_chinh_thu",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "the_reed_hotel",
+    "to": "nha_hang_de_nui_hoang_san",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "the_reed_hotel",
+    "to": "trang_an",
+    "minutes": 24,
+    "km": 11,
+    "cost_vnd": 0
+  },
+  {
+    "from": "the_reed_hotel",
+    "to": "tam_coc_bich_dong",
+    "minutes": 17,
+    "km": 8,
+    "cost_vnd": 0
+  },
+  {
+    "from": "the_reed_hotel",
+    "to": "chua_bai_dinh",
+    "minutes": 34,
+    "km": 16,
+    "cost_vnd": 192000
+  },
+  {
+    "from": "the_reed_hotel",
+    "to": "hang_mua",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "the_reed_hotel",
+    "to": "co_do_hoa_lu",
+    "minutes": 24,
+    "km": 11,
+    "cost_vnd": 0
+  },
+  {
+    "from": "the_reed_hotel",
+    "to": "pho_co_hoa_lu",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "the_reed_hotel",
+    "to": "vuon_quoc_gia_cuc_phuong",
+    "minutes": 109,
+    "km": 51,
+    "cost_vnd": 612000
+  },
+  {
+    "from": "the_reed_hotel",
+    "to": "bv_da_khoa_tinh_ninh_binh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_garden_resort",
+    "to": "nha_hang_duc_xuong",
+    "minutes": 19,
+    "km": 9,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_garden_resort",
+    "to": "nha_hang_chinh_thu",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_garden_resort",
+    "to": "nha_hang_de_nui_hoang_san",
+    "minutes": 19,
+    "km": 9,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_garden_resort",
+    "to": "trang_an",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_garden_resort",
+    "to": "tam_coc_bich_dong",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_garden_resort",
+    "to": "chua_bai_dinh",
+    "minutes": 28,
+    "km": 13,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_garden_resort",
+    "to": "hang_mua",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_garden_resort",
+    "to": "co_do_hoa_lu",
+    "minutes": 26,
+    "km": 12,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_garden_resort",
+    "to": "pho_co_hoa_lu",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_garden_resort",
+    "to": "vuon_quoc_gia_cuc_phuong",
+    "minutes": 99,
+    "km": 46,
+    "cost_vnd": 552000
+  },
+  {
+    "from": "tam_coc_garden_resort",
+    "to": "bv_da_khoa_tinh_ninh_binh",
+    "minutes": 19,
+    "km": 9,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_duc_xuong",
+    "to": "nha_hang_chinh_thu",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_duc_xuong",
+    "to": "nha_hang_de_nui_hoang_san",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_duc_xuong",
+    "to": "trang_an",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_duc_xuong",
+    "to": "tam_coc_bich_dong",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_duc_xuong",
+    "to": "chua_bai_dinh",
+    "minutes": 32,
+    "km": 15,
+    "cost_vnd": 180000
+  },
+  {
+    "from": "nha_hang_duc_xuong",
+    "to": "hang_mua",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_duc_xuong",
+    "to": "co_do_hoa_lu",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_duc_xuong",
+    "to": "pho_co_hoa_lu",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_duc_xuong",
+    "to": "vuon_quoc_gia_cuc_phuong",
+    "minutes": 107,
+    "km": 50,
+    "cost_vnd": 600000
+  },
+  {
+    "from": "nha_hang_duc_xuong",
+    "to": "bv_da_khoa_tinh_ninh_binh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_chinh_thu",
+    "to": "nha_hang_de_nui_hoang_san",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_chinh_thu",
+    "to": "trang_an",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_chinh_thu",
+    "to": "tam_coc_bich_dong",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_chinh_thu",
+    "to": "chua_bai_dinh",
+    "minutes": 28,
+    "km": 13,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_chinh_thu",
+    "to": "hang_mua",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_chinh_thu",
+    "to": "co_do_hoa_lu",
+    "minutes": 24,
+    "km": 11,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_chinh_thu",
+    "to": "pho_co_hoa_lu",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_chinh_thu",
+    "to": "vuon_quoc_gia_cuc_phuong",
+    "minutes": 101,
+    "km": 47,
+    "cost_vnd": 564000
+  },
+  {
+    "from": "nha_hang_chinh_thu",
+    "to": "bv_da_khoa_tinh_ninh_binh",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_de_nui_hoang_san",
+    "to": "trang_an",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_de_nui_hoang_san",
+    "to": "tam_coc_bich_dong",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_de_nui_hoang_san",
+    "to": "chua_bai_dinh",
+    "minutes": 26,
+    "km": 12,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_de_nui_hoang_san",
+    "to": "hang_mua",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_de_nui_hoang_san",
+    "to": "co_do_hoa_lu",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_de_nui_hoang_san",
+    "to": "pho_co_hoa_lu",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_de_nui_hoang_san",
+    "to": "vuon_quoc_gia_cuc_phuong",
+    "minutes": 101,
+    "km": 47,
+    "cost_vnd": 564000
+  },
+  {
+    "from": "nha_hang_de_nui_hoang_san",
+    "to": "bv_da_khoa_tinh_ninh_binh",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "trang_an",
+    "to": "tam_coc_bich_dong",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "trang_an",
+    "to": "chua_bai_dinh",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "trang_an",
+    "to": "hang_mua",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "trang_an",
+    "to": "co_do_hoa_lu",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "trang_an",
+    "to": "pho_co_hoa_lu",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "trang_an",
+    "to": "vuon_quoc_gia_cuc_phuong",
+    "minutes": 86,
+    "km": 40,
+    "cost_vnd": 480000
+  },
+  {
+    "from": "trang_an",
+    "to": "bv_da_khoa_tinh_ninh_binh",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_bich_dong",
+    "to": "chua_bai_dinh",
+    "minutes": 26,
+    "km": 12,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_bich_dong",
+    "to": "hang_mua",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_bich_dong",
+    "to": "co_do_hoa_lu",
+    "minutes": 24,
+    "km": 11,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_bich_dong",
+    "to": "pho_co_hoa_lu",
+    "minutes": 17,
+    "km": 8,
+    "cost_vnd": 0
+  },
+  {
+    "from": "tam_coc_bich_dong",
+    "to": "vuon_quoc_gia_cuc_phuong",
+    "minutes": 99,
+    "km": 46,
+    "cost_vnd": 552000
+  },
+  {
+    "from": "tam_coc_bich_dong",
+    "to": "bv_da_khoa_tinh_ninh_binh",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "chua_bai_dinh",
+    "to": "hang_mua",
+    "minutes": 26,
+    "km": 12,
+    "cost_vnd": 0
+  },
+  {
+    "from": "chua_bai_dinh",
+    "to": "co_do_hoa_lu",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "chua_bai_dinh",
+    "to": "pho_co_hoa_lu",
+    "minutes": 32,
+    "km": 15,
+    "cost_vnd": 180000
+  },
+  {
+    "from": "chua_bai_dinh",
+    "to": "vuon_quoc_gia_cuc_phuong",
+    "minutes": 75,
+    "km": 35,
+    "cost_vnd": 420000
+  },
+  {
+    "from": "chua_bai_dinh",
+    "to": "bv_da_khoa_tinh_ninh_binh",
+    "minutes": 32,
+    "km": 15,
+    "cost_vnd": 180000
+  },
+  {
+    "from": "hang_mua",
+    "to": "co_do_hoa_lu",
+    "minutes": 19,
+    "km": 9,
+    "cost_vnd": 0
+  },
+  {
+    "from": "hang_mua",
+    "to": "pho_co_hoa_lu",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "hang_mua",
+    "to": "vuon_quoc_gia_cuc_phuong",
+    "minutes": 99,
+    "km": 46,
+    "cost_vnd": 552000
+  },
+  {
+    "from": "hang_mua",
+    "to": "bv_da_khoa_tinh_ninh_binh",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "co_do_hoa_lu",
+    "to": "pho_co_hoa_lu",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "co_do_hoa_lu",
+    "to": "vuon_quoc_gia_cuc_phuong",
+    "minutes": 88,
+    "km": 41,
+    "cost_vnd": 492000
+  },
+  {
+    "from": "co_do_hoa_lu",
+    "to": "bv_da_khoa_tinh_ninh_binh",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "pho_co_hoa_lu",
+    "to": "vuon_quoc_gia_cuc_phuong",
+    "minutes": 107,
+    "km": 50,
+    "cost_vnd": 600000
+  },
+  {
+    "from": "pho_co_hoa_lu",
+    "to": "bv_da_khoa_tinh_ninh_binh",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vuon_quoc_gia_cuc_phuong",
+    "to": "bv_da_khoa_tinh_ninh_binh",
+    "minutes": 107,
+    "km": 50,
+    "cost_vnd": 600000
+  },
+  {
+    "from": "bv_quoc_te_thai_nguyen",
+    "to": "bv_trung_uong_thai_nguyen",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_quoc_te_thai_nguyen",
+    "to": "bao_tang_van_hoa_cac_dan_toc_viet_nam",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_quoc_te_thai_nguyen",
+    "to": "ho_nui_coc",
+    "minutes": 41,
+    "km": 19,
+    "cost_vnd": 228000
+  },
+  {
+    "from": "bv_quoc_te_thai_nguyen",
+    "to": "khu_sinh_thai_nha_toi",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_quoc_te_thai_nguyen",
+    "to": "x_hotel_thai_nguyen",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_quoc_te_thai_nguyen",
+    "to": "may_plaza_hotel",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_quoc_te_thai_nguyen",
+    "to": "seoul_boss_thai_nguyen",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_quoc_te_thai_nguyen",
+    "to": "nhiep_cuon_minh_cau",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_quoc_te_thai_nguyen",
+    "to": "dookki_vincom_thai_nguyen",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_trung_uong_thai_nguyen",
+    "to": "bao_tang_van_hoa_cac_dan_toc_viet_nam",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_trung_uong_thai_nguyen",
+    "to": "ho_nui_coc",
+    "minutes": 41,
+    "km": 19,
+    "cost_vnd": 228000
+  },
+  {
+    "from": "bv_trung_uong_thai_nguyen",
+    "to": "khu_sinh_thai_nha_toi",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_trung_uong_thai_nguyen",
+    "to": "x_hotel_thai_nguyen",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_trung_uong_thai_nguyen",
+    "to": "may_plaza_hotel",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_trung_uong_thai_nguyen",
+    "to": "seoul_boss_thai_nguyen",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_trung_uong_thai_nguyen",
+    "to": "nhiep_cuon_minh_cau",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_trung_uong_thai_nguyen",
+    "to": "dookki_vincom_thai_nguyen",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_van_hoa_cac_dan_toc_viet_nam",
+    "to": "ho_nui_coc",
+    "minutes": 43,
+    "km": 20,
+    "cost_vnd": 240000
+  },
+  {
+    "from": "bao_tang_van_hoa_cac_dan_toc_viet_nam",
+    "to": "khu_sinh_thai_nha_toi",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_van_hoa_cac_dan_toc_viet_nam",
+    "to": "x_hotel_thai_nguyen",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_van_hoa_cac_dan_toc_viet_nam",
+    "to": "may_plaza_hotel",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_van_hoa_cac_dan_toc_viet_nam",
+    "to": "seoul_boss_thai_nguyen",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_van_hoa_cac_dan_toc_viet_nam",
+    "to": "nhiep_cuon_minh_cau",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_van_hoa_cac_dan_toc_viet_nam",
+    "to": "dookki_vincom_thai_nguyen",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ho_nui_coc",
+    "to": "khu_sinh_thai_nha_toi",
+    "minutes": 30,
+    "km": 14,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ho_nui_coc",
+    "to": "x_hotel_thai_nguyen",
+    "minutes": 41,
+    "km": 19,
+    "cost_vnd": 228000
+  },
+  {
+    "from": "ho_nui_coc",
+    "to": "may_plaza_hotel",
+    "minutes": 43,
+    "km": 20,
+    "cost_vnd": 240000
+  },
+  {
+    "from": "ho_nui_coc",
+    "to": "seoul_boss_thai_nguyen",
+    "minutes": 41,
+    "km": 19,
+    "cost_vnd": 228000
+  },
+  {
+    "from": "ho_nui_coc",
+    "to": "nhiep_cuon_minh_cau",
+    "minutes": 43,
+    "km": 20,
+    "cost_vnd": 240000
+  },
+  {
+    "from": "ho_nui_coc",
+    "to": "dookki_vincom_thai_nguyen",
+    "minutes": 41,
+    "km": 19,
+    "cost_vnd": 228000
+  },
+  {
+    "from": "khu_sinh_thai_nha_toi",
+    "to": "x_hotel_thai_nguyen",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "khu_sinh_thai_nha_toi",
+    "to": "may_plaza_hotel",
+    "minutes": 24,
+    "km": 11,
+    "cost_vnd": 0
+  },
+  {
+    "from": "khu_sinh_thai_nha_toi",
+    "to": "seoul_boss_thai_nguyen",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "khu_sinh_thai_nha_toi",
+    "to": "nhiep_cuon_minh_cau",
+    "minutes": 24,
+    "km": 11,
+    "cost_vnd": 0
+  },
+  {
+    "from": "khu_sinh_thai_nha_toi",
+    "to": "dookki_vincom_thai_nguyen",
+    "minutes": 19,
+    "km": 9,
+    "cost_vnd": 0
+  },
+  {
+    "from": "x_hotel_thai_nguyen",
+    "to": "may_plaza_hotel",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "x_hotel_thai_nguyen",
+    "to": "seoul_boss_thai_nguyen",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "x_hotel_thai_nguyen",
+    "to": "nhiep_cuon_minh_cau",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "x_hotel_thai_nguyen",
+    "to": "dookki_vincom_thai_nguyen",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "may_plaza_hotel",
+    "to": "seoul_boss_thai_nguyen",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "may_plaza_hotel",
+    "to": "nhiep_cuon_minh_cau",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "may_plaza_hotel",
+    "to": "dookki_vincom_thai_nguyen",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "seoul_boss_thai_nguyen",
+    "to": "nhiep_cuon_minh_cau",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "seoul_boss_thai_nguyen",
+    "to": "dookki_vincom_thai_nguyen",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nhiep_cuon_minh_cau",
+    "to": "dookki_vincom_thai_nguyen",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_da_khoa_bac_ninh_so_2",
+    "to": "bv_quan_y_110",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_da_khoa_bac_ninh_so_2",
+    "to": "cong_vien_ho_dieu_hoa_van_mieu",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_da_khoa_bac_ninh_so_2",
+    "to": "thu_thuy_ecolodge",
+    "minutes": 36,
+    "km": 17,
+    "cost_vnd": 204000
+  },
+  {
+    "from": "bv_da_khoa_bac_ninh_so_2",
+    "to": "khu_du_lich_sinh_thai_suoi_mo",
+    "minutes": 124,
+    "km": 58,
+    "cost_vnd": 696000
+  },
+  {
+    "from": "bv_da_khoa_bac_ninh_so_2",
+    "to": "vinpearl_hotel_bac_ninh",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_da_khoa_bac_ninh_so_2",
+    "to": "muong_thanh_luxury_bac_ninh",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_da_khoa_bac_ninh_so_2",
+    "to": "jinro_bbq_bac_ninh",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_da_khoa_bac_ninh_so_2",
+    "to": "joythai_bac_ninh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_da_khoa_bac_ninh_so_2",
+    "to": "nuong_vu_gia_kinh_bac_1",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_quan_y_110",
+    "to": "cong_vien_ho_dieu_hoa_van_mieu",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_quan_y_110",
+    "to": "thu_thuy_ecolodge",
+    "minutes": 49,
+    "km": 23,
+    "cost_vnd": 276000
+  },
+  {
+    "from": "bv_quan_y_110",
+    "to": "khu_du_lich_sinh_thai_suoi_mo",
+    "minutes": 116,
+    "km": 54,
+    "cost_vnd": 648000
+  },
+  {
+    "from": "bv_quan_y_110",
+    "to": "vinpearl_hotel_bac_ninh",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_quan_y_110",
+    "to": "muong_thanh_luxury_bac_ninh",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_quan_y_110",
+    "to": "jinro_bbq_bac_ninh",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_quan_y_110",
+    "to": "joythai_bac_ninh",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bv_quan_y_110",
+    "to": "nuong_vu_gia_kinh_bac_1",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cong_vien_ho_dieu_hoa_van_mieu",
+    "to": "thu_thuy_ecolodge",
+    "minutes": 36,
+    "km": 17,
+    "cost_vnd": 204000
+  },
+  {
+    "from": "cong_vien_ho_dieu_hoa_van_mieu",
+    "to": "khu_du_lich_sinh_thai_suoi_mo",
+    "minutes": 124,
+    "km": 58,
+    "cost_vnd": 696000
+  },
+  {
+    "from": "cong_vien_ho_dieu_hoa_van_mieu",
+    "to": "vinpearl_hotel_bac_ninh",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cong_vien_ho_dieu_hoa_van_mieu",
+    "to": "muong_thanh_luxury_bac_ninh",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cong_vien_ho_dieu_hoa_van_mieu",
+    "to": "jinro_bbq_bac_ninh",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cong_vien_ho_dieu_hoa_van_mieu",
+    "to": "joythai_bac_ninh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cong_vien_ho_dieu_hoa_van_mieu",
+    "to": "nuong_vu_gia_kinh_bac_1",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "thu_thuy_ecolodge",
+    "to": "khu_du_lich_sinh_thai_suoi_mo",
+    "minutes": 161,
+    "km": 75,
+    "cost_vnd": 900000
+  },
+  {
+    "from": "thu_thuy_ecolodge",
+    "to": "vinpearl_hotel_bac_ninh",
+    "minutes": 41,
+    "km": 19,
+    "cost_vnd": 228000
+  },
+  {
+    "from": "thu_thuy_ecolodge",
+    "to": "muong_thanh_luxury_bac_ninh",
+    "minutes": 41,
+    "km": 19,
+    "cost_vnd": 228000
+  },
+  {
+    "from": "thu_thuy_ecolodge",
+    "to": "jinro_bbq_bac_ninh",
+    "minutes": 41,
+    "km": 19,
+    "cost_vnd": 228000
+  },
+  {
+    "from": "thu_thuy_ecolodge",
+    "to": "joythai_bac_ninh",
+    "minutes": 39,
+    "km": 18,
+    "cost_vnd": 216000
+  },
+  {
+    "from": "thu_thuy_ecolodge",
+    "to": "nuong_vu_gia_kinh_bac_1",
+    "minutes": 43,
+    "km": 20,
+    "cost_vnd": 240000
+  },
+  {
+    "from": "khu_du_lich_sinh_thai_suoi_mo",
+    "to": "vinpearl_hotel_bac_ninh",
+    "minutes": 122,
+    "km": 57,
+    "cost_vnd": 684000
+  },
+  {
+    "from": "khu_du_lich_sinh_thai_suoi_mo",
+    "to": "muong_thanh_luxury_bac_ninh",
+    "minutes": 124,
+    "km": 58,
+    "cost_vnd": 696000
+  },
+  {
+    "from": "khu_du_lich_sinh_thai_suoi_mo",
+    "to": "jinro_bbq_bac_ninh",
+    "minutes": 122,
+    "km": 57,
+    "cost_vnd": 684000
+  },
+  {
+    "from": "khu_du_lich_sinh_thai_suoi_mo",
+    "to": "joythai_bac_ninh",
+    "minutes": 124,
+    "km": 58,
+    "cost_vnd": 696000
+  },
+  {
+    "from": "khu_du_lich_sinh_thai_suoi_mo",
+    "to": "nuong_vu_gia_kinh_bac_1",
+    "minutes": 120,
+    "km": 56,
+    "cost_vnd": 672000
+  },
+  {
+    "from": "vinpearl_hotel_bac_ninh",
+    "to": "muong_thanh_luxury_bac_ninh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vinpearl_hotel_bac_ninh",
+    "to": "jinro_bbq_bac_ninh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vinpearl_hotel_bac_ninh",
+    "to": "joythai_bac_ninh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "vinpearl_hotel_bac_ninh",
+    "to": "nuong_vu_gia_kinh_bac_1",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "muong_thanh_luxury_bac_ninh",
+    "to": "jinro_bbq_bac_ninh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "muong_thanh_luxury_bac_ninh",
+    "to": "joythai_bac_ninh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "muong_thanh_luxury_bac_ninh",
+    "to": "nuong_vu_gia_kinh_bac_1",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "jinro_bbq_bac_ninh",
+    "to": "joythai_bac_ninh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "jinro_bbq_bac_ninh",
+    "to": "nuong_vu_gia_kinh_bac_1",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "joythai_bac_ninh",
+    "to": "nuong_vu_gia_kinh_bac_1",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dinh_doc_lap",
+    "to": "nha_tho_duc_ba_sai_gon",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dinh_doc_lap",
+    "to": "cho_ben_thanh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dinh_doc_lap",
+    "to": "bao_tang_chung_tich_chien_tranh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dinh_doc_lap",
+    "to": "pho_di_bo_nguyen_hue",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dinh_doc_lap",
+    "to": "nha_hang_cuc_gach_quan",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dinh_doc_lap",
+    "to": "quan_an_ngon_sai_gon",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dinh_doc_lap",
+    "to": "hotel_majestic_saigon",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "dinh_doc_lap",
+    "to": "bv_cho_ray",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_tho_duc_ba_sai_gon",
+    "to": "cho_ben_thanh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_tho_duc_ba_sai_gon",
+    "to": "bao_tang_chung_tich_chien_tranh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_tho_duc_ba_sai_gon",
+    "to": "pho_di_bo_nguyen_hue",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_tho_duc_ba_sai_gon",
+    "to": "nha_hang_cuc_gach_quan",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_tho_duc_ba_sai_gon",
+    "to": "quan_an_ngon_sai_gon",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_tho_duc_ba_sai_gon",
+    "to": "hotel_majestic_saigon",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_tho_duc_ba_sai_gon",
+    "to": "bv_cho_ray",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_ben_thanh",
+    "to": "bao_tang_chung_tich_chien_tranh",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_ben_thanh",
+    "to": "pho_di_bo_nguyen_hue",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_ben_thanh",
+    "to": "nha_hang_cuc_gach_quan",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_ben_thanh",
+    "to": "quan_an_ngon_sai_gon",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_ben_thanh",
+    "to": "hotel_majestic_saigon",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_ben_thanh",
+    "to": "bv_cho_ray",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_chung_tich_chien_tranh",
+    "to": "pho_di_bo_nguyen_hue",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_chung_tich_chien_tranh",
+    "to": "nha_hang_cuc_gach_quan",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_chung_tich_chien_tranh",
+    "to": "quan_an_ngon_sai_gon",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_chung_tich_chien_tranh",
+    "to": "hotel_majestic_saigon",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "bao_tang_chung_tich_chien_tranh",
+    "to": "bv_cho_ray",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "pho_di_bo_nguyen_hue",
+    "to": "nha_hang_cuc_gach_quan",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "pho_di_bo_nguyen_hue",
+    "to": "quan_an_ngon_sai_gon",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "pho_di_bo_nguyen_hue",
+    "to": "hotel_majestic_saigon",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "pho_di_bo_nguyen_hue",
+    "to": "bv_cho_ray",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_cuc_gach_quan",
+    "to": "quan_an_ngon_sai_gon",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_cuc_gach_quan",
+    "to": "hotel_majestic_saigon",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_cuc_gach_quan",
+    "to": "bv_cho_ray",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "quan_an_ngon_sai_gon",
+    "to": "hotel_majestic_saigon",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "quan_an_ngon_sai_gon",
+    "to": "bv_cho_ray",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "hotel_majestic_saigon",
+    "to": "bv_cho_ray",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_noi_cai_rang",
+    "to": "ben_ninh_kieu",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_noi_cai_rang",
+    "to": "nha_co_binh_thuy",
+    "minutes": 19,
+    "km": 9,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_noi_cai_rang",
+    "to": "thien_vien_truc_lam_phuong_nam",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_noi_cai_rang",
+    "to": "con_son_can_tho",
+    "minutes": 26,
+    "km": 12,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_noi_cai_rang",
+    "to": "nha_hang_lua_nep",
+    "minutes": 17,
+    "km": 8,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_noi_cai_rang",
+    "to": "quan_nem_nuong_thanh_van",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_noi_cai_rang",
+    "to": "victoria_can_tho_resort",
+    "minutes": 17,
+    "km": 8,
+    "cost_vnd": 0
+  },
+  {
+    "from": "cho_noi_cai_rang",
+    "to": "bv_da_khoa_trung_uong_can_tho",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ben_ninh_kieu",
+    "to": "nha_co_binh_thuy",
+    "minutes": 17,
+    "km": 8,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ben_ninh_kieu",
+    "to": "thien_vien_truc_lam_phuong_nam",
+    "minutes": 30,
+    "km": 14,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ben_ninh_kieu",
+    "to": "con_son_can_tho",
+    "minutes": 19,
+    "km": 9,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ben_ninh_kieu",
+    "to": "nha_hang_lua_nep",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ben_ninh_kieu",
+    "to": "quan_nem_nuong_thanh_van",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ben_ninh_kieu",
+    "to": "victoria_can_tho_resort",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "ben_ninh_kieu",
+    "to": "bv_da_khoa_trung_uong_can_tho",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_co_binh_thuy",
+    "to": "thien_vien_truc_lam_phuong_nam",
+    "minutes": 28,
+    "km": 13,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_co_binh_thuy",
+    "to": "con_son_can_tho",
+    "minutes": 6,
+    "km": 3,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_co_binh_thuy",
+    "to": "nha_hang_lua_nep",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_co_binh_thuy",
+    "to": "quan_nem_nuong_thanh_van",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_co_binh_thuy",
+    "to": "victoria_can_tho_resort",
+    "minutes": 15,
+    "km": 7,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_co_binh_thuy",
+    "to": "bv_da_khoa_trung_uong_can_tho",
+    "minutes": 13,
+    "km": 6,
+    "cost_vnd": 0
+  },
+  {
+    "from": "thien_vien_truc_lam_phuong_nam",
+    "to": "con_son_can_tho",
+    "minutes": 34,
+    "km": 16,
+    "cost_vnd": 192000
+  },
+  {
+    "from": "thien_vien_truc_lam_phuong_nam",
+    "to": "nha_hang_lua_nep",
+    "minutes": 32,
+    "km": 15,
+    "cost_vnd": 180000
+  },
+  {
+    "from": "thien_vien_truc_lam_phuong_nam",
+    "to": "quan_nem_nuong_thanh_van",
+    "minutes": 30,
+    "km": 14,
+    "cost_vnd": 0
+  },
+  {
+    "from": "thien_vien_truc_lam_phuong_nam",
+    "to": "victoria_can_tho_resort",
+    "minutes": 32,
+    "km": 15,
+    "cost_vnd": 180000
+  },
+  {
+    "from": "thien_vien_truc_lam_phuong_nam",
+    "to": "bv_da_khoa_trung_uong_can_tho",
+    "minutes": 21,
+    "km": 10,
+    "cost_vnd": 0
+  },
+  {
+    "from": "con_son_can_tho",
+    "to": "nha_hang_lua_nep",
+    "minutes": 17,
+    "km": 8,
+    "cost_vnd": 0
+  },
+  {
+    "from": "con_son_can_tho",
+    "to": "quan_nem_nuong_thanh_van",
+    "minutes": 19,
+    "km": 9,
+    "cost_vnd": 0
+  },
+  {
+    "from": "con_son_can_tho",
+    "to": "victoria_can_tho_resort",
+    "minutes": 17,
+    "km": 8,
+    "cost_vnd": 0
+  },
+  {
+    "from": "con_son_can_tho",
+    "to": "bv_da_khoa_trung_uong_can_tho",
+    "minutes": 17,
+    "km": 8,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_lua_nep",
+    "to": "quan_nem_nuong_thanh_van",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_lua_nep",
+    "to": "victoria_can_tho_resort",
+    "minutes": 5,
+    "km": 1,
+    "cost_vnd": 0
+  },
+  {
+    "from": "nha_hang_lua_nep",
+    "to": "bv_da_khoa_trung_uong_can_tho",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  },
+  {
+    "from": "quan_nem_nuong_thanh_van",
+    "to": "victoria_can_tho_resort",
+    "minutes": 5,
+    "km": 2,
+    "cost_vnd": 0
+  },
+  {
+    "from": "quan_nem_nuong_thanh_van",
+    "to": "bv_da_khoa_trung_uong_can_tho",
+    "minutes": 9,
+    "km": 4,
+    "cost_vnd": 0
+  },
+  {
+    "from": "victoria_can_tho_resort",
+    "to": "bv_da_khoa_trung_uong_can_tho",
+    "minutes": 11,
+    "km": 5,
+    "cost_vnd": 0
+  }
+]

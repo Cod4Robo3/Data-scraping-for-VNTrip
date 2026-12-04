@@ -1,4 +1,5 @@
 node_modules/
 logs/
-output/
+output/provinces/
+output/*.poi.json
 .env

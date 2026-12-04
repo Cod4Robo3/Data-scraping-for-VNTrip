@@ -1,0 +1,596 @@
+{
+  "ok": true,
+  "summary": {
+    "provincesTotal": 34,
+    "poisTotal": 982,
+    "edgesTotal": 13842,
+    "contextTotal": 408,
+    "errorsCount": 0,
+    "warningsCount": 6
+  },
+  "provinceStats": {
+    "lam_dong": {
+      "total": 33,
+      "byType": {
+        "attraction": 11,
+        "restaurant": 6,
+        "lodging": 4,
+        "hospital": 3,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 6,
+      "breakfastRestaurants": 3,
+      "hospitals24h": 1,
+      "budgetLodging": 1
+    },
+    "tuyen_quang": {
+      "total": 34,
+      "byType": {
+        "hospital": 2,
+        "attraction": 13,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 5,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 3
+    },
+    "cao_bang": {
+      "total": 27,
+      "byType": {
+        "hospital": 2,
+        "attraction": 8,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 1,
+        "shop": 1,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 3,
+      "hospitals24h": 2,
+      "budgetLodging": 3
+    },
+    "lai_chau": {
+      "total": 25,
+      "byType": {
+        "hospital": 2,
+        "attraction": 13,
+        "restaurant": 3,
+        "experience": 3,
+        "pharmacy": 1,
+        "shop": 1,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 0
+    },
+    "lao_cai": {
+      "total": 29,
+      "byType": {
+        "hospital": 2,
+        "attraction": 8,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 3
+    },
+    "thai_nguyen": {
+      "total": 32,
+      "byType": {
+        "hospital": 2,
+        "attraction": 13,
+        "lodging": 4,
+        "restaurant": 6,
+        "experience": 3,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 2
+    },
+    "dien_bien": {
+      "total": 33,
+      "byType": {
+        "hospital": 2,
+        "attraction": 13,
+        "experience": 3,
+        "restaurant": 6,
+        "lodging": 4,
+        "pharmacy": 2,
+        "shop": 1,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 2
+    },
+    "lang_son": {
+      "total": 32,
+      "byType": {
+        "hospital": 2,
+        "attraction": 13,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 2,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 2
+    },
+    "son_la": {
+      "total": 31,
+      "byType": {
+        "hospital": 2,
+        "attraction": 13,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 2,
+        "pharmacy": 1,
+        "shop": 1,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 2,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 3
+    },
+    "phu_tho": {
+      "total": 27,
+      "byType": {
+        "hospital": 2,
+        "attraction": 13,
+        "restaurant": 2,
+        "lodging": 3,
+        "experience": 3,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 7,
+      "breakfastRestaurants": 1,
+      "hospitals24h": 2,
+      "budgetLodging": 3
+    },
+    "bac_ninh": {
+      "total": 31,
+      "byType": {
+        "hospital": 2,
+        "attraction": 10,
+        "lodging": 4,
+        "restaurant": 6,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 1
+    },
+    "quang_ninh": {
+      "total": 31,
+      "byType": {
+        "attraction": 11,
+        "hospital": 2,
+        "lodging": 4,
+        "restaurant": 6,
+        "experience": 3,
+        "pharmacy": 1,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 4,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 1,
+      "budgetLodging": 2
+    },
+    "ha_noi": {
+      "total": 27,
+      "byType": {
+        "hospital": 2,
+        "attraction": 6,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 2
+    },
+    "hai_phong": {
+      "total": 28,
+      "byType": {
+        "hospital": 2,
+        "attraction": 7,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 3,
+      "hospitals24h": 2,
+      "budgetLodging": 3
+    },
+    "hung_yen": {
+      "total": 25,
+      "byType": {
+        "hospital": 2,
+        "attraction": 4,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 4,
+      "breakfastRestaurants": 3,
+      "hospitals24h": 2,
+      "budgetLodging": 4
+    },
+    "ninh_binh": {
+      "total": 34,
+      "byType": {
+        "lodging": 4,
+        "restaurant": 6,
+        "attraction": 13,
+        "hospital": 2,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 6,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 1,
+      "budgetLodging": 2
+    },
+    "thanh_hoa": {
+      "total": 25,
+      "byType": {
+        "hospital": 2,
+        "attraction": 4,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 5,
+      "hospitals24h": 2,
+      "budgetLodging": 2
+    },
+    "nghe_an": {
+      "total": 27,
+      "byType": {
+        "hospital": 2,
+        "attraction": 7,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 1,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 3
+    },
+    "ha_tinh": {
+      "total": 25,
+      "byType": {
+        "hospital": 2,
+        "attraction": 5,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 1,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 3
+    },
+    "quang_tri": {
+      "total": 25,
+      "byType": {
+        "hospital": 2,
+        "attraction": 4,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 3,
+      "hospitals24h": 2,
+      "budgetLodging": 4
+    },
+    "hue": {
+      "total": 34,
+      "byType": {
+        "hospital": 2,
+        "attraction": 13,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 6,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 3
+    },
+    "da_nang": {
+      "total": 27,
+      "byType": {
+        "hospital": 2,
+        "attraction": 6,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 4,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 2
+    },
+    "quang_ngai": {
+      "total": 30,
+      "byType": {
+        "hospital": 2,
+        "attraction": 9,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 2
+    },
+    "gia_lai": {
+      "total": 26,
+      "byType": {
+        "hospital": 2,
+        "attraction": 5,
+        "experience": 3,
+        "restaurant": 6,
+        "lodging": 4,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 4,
+      "breakfastRestaurants": 4,
+      "hospitals24h": 2,
+      "budgetLodging": 3
+    },
+    "dak_lak": {
+      "total": 29,
+      "byType": {
+        "hospital": 2,
+        "attraction": 8,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 3,
+      "hospitals24h": 2,
+      "budgetLodging": 3
+    },
+    "khanh_hoa": {
+      "total": 32,
+      "byType": {
+        "hospital": 2,
+        "attraction": 11,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 5,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 1,
+      "budgetLodging": 2
+    },
+    "dong_nai": {
+      "total": 26,
+      "byType": {
+        "hospital": 2,
+        "attraction": 13,
+        "restaurant": 1,
+        "lodging": 3,
+        "experience": 1,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 4,
+      "breakfastRestaurants": 1,
+      "hospitals24h": 2,
+      "budgetLodging": 3
+    },
+    "tay_ninh": {
+      "total": 26,
+      "byType": {
+        "hospital": 2,
+        "attraction": 6,
+        "restaurant": 6,
+        "lodging": 3,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 2
+    },
+    "ho_chi_minh_city": {
+      "total": 30,
+      "byType": {
+        "attraction": 9,
+        "experience": 3,
+        "restaurant": 6,
+        "lodging": 4,
+        "hospital": 2,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 4,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 2
+    },
+    "dong_thap": {
+      "total": 32,
+      "byType": {
+        "hospital": 2,
+        "attraction": 12,
+        "restaurant": 5,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 1,
+      "hospitals24h": 2,
+      "budgetLodging": 3
+    },
+    "an_giang": {
+      "total": 26,
+      "byType": {
+        "hospital": 2,
+        "attraction": 5,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 4
+    },
+    "vinh_long": {
+      "total": 28,
+      "byType": {
+        "hospital": 2,
+        "attraction": 7,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 2
+    },
+    "can_tho": {
+      "total": 29,
+      "byType": {
+        "experience": 3,
+        "attraction": 8,
+        "restaurant": 6,
+        "hospital": 2,
+        "lodging": 4,
+        "pharmacy": 2,
+        "shop": 2,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 2,
+      "hospitals24h": 2,
+      "budgetLodging": 2
+    },
+    "ca_mau": {
+      "total": 26,
+      "byType": {
+        "hospital": 2,
+        "attraction": 6,
+        "restaurant": 6,
+        "lodging": 4,
+        "experience": 3,
+        "pharmacy": 2,
+        "shop": 1,
+        "transport_hub": 2
+      },
+      "indoorSelectable": 3,
+      "breakfastRestaurants": 4,
+      "hospitals24h": 2,
+      "budgetLodging": 1
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "pois[931] (con_son_can_tho): (10.0872, 105.7524) outside polygon of can_tho",
+    "MISSING_BUDGET_LODGING (lai_chau)",
+    "MISSING_TYPE_LODGING (lai_chau)",
+    "MISSING_TYPE_PHARMACY (thai_nguyen)",
+    "MISSING_TYPE_PHARMACY (lang_son)",
+    "MISSING_TYPE_PHARMACY (phu_tho)"
+  ]
+}
