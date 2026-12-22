@@ -604,7 +604,7 @@
       11.502677
     ],
     "puzzle_image": "picture/hochiminhcity.webp",
-    "is_demo": true,
+    "is_demo": false,
     "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
     "last_verified": "2026-10-18"
   },
@@ -688,7 +688,7 @@
       10.326026
     ],
     "puzzle_image": "picture/cantho.webp",
-    "is_demo": true,
+    "is_demo": false,
     "source": "https://github.com/thanglequoc/vietnamese-provinces-database.git",
     "last_verified": "2026-10-18"
   },

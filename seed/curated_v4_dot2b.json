@@ -1,0 +1,7832 @@
+[
+  {
+    "id": "buu_dien_trung_tam_sai_gon",
+    "name": "Bưu điện Trung tâm Sài Gòn",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.77988,
+    "lon": 106.70065,
+    "opening_hours": {
+      "mon": "07:30-18:00",
+      "tue": "07:30-18:00",
+      "wed": "07:30-18:00",
+      "thu": "07:30-18:00",
+      "fri": "07:30-18:00",
+      "sat": "08:00-17:00",
+      "sun": "08:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 45,
+      "long": 75
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "architecture",
+      "heritage",
+      "photography",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/B%C6%B0u_%C4%91i%E1%BB%87n_S%C3%A0i_G%C3%B2n",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Bưu điện Sài Gòn"
+  },
+  {
+    "id": "dia_dao_cu_chi",
+    "name": "Địa đạo Củ Chi",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 11.1427,
+    "lon": 106.4622,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 150,
+      "long": 240
+    },
+    "price_vnd": 110000,
+    "tags": [
+      "outdoor",
+      "history",
+      "forest",
+      "education",
+      "adventure"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%8Ba_%C4%91%E1%BA%A1o_C%E1%BB%A7_Chi",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Địa đạo Củ Chi"
+  },
+  {
+    "id": "chua_ba_thien_hau_cho_lon",
+    "name": "Chùa Bà Thiên Hậu Chợ Lớn",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.7534,
+    "lon": 106.6612,
+    "opening_hours": {
+      "mon": "06:30-16:30",
+      "tue": "06:30-16:30",
+      "wed": "06:30-16:30",
+      "thu": "06:30-16:30",
+      "fri": "06:30-16:30",
+      "sat": "06:30-16:30",
+      "sun": "06:30-16:30"
+    },
+    "visit_minutes": {
+      "short": 45,
+      "long": 75
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "temple",
+      "heritage",
+      "culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://visithcmc.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "chua_ngoc_hoang",
+    "name": "Chùa Ngọc Hoàng",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.79167,
+    "lon": 106.69778,
+    "opening_hours": {
+      "mon": "07:00-18:00",
+      "tue": "07:00-18:00",
+      "wed": "07:00-18:00",
+      "thu": "07:00-18:00",
+      "fri": "07:00-18:00",
+      "sat": "07:00-18:00",
+      "sun": "07:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 80
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "pagoda",
+      "quiet",
+      "architecture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Ng%E1%BB%8Dc_Ho%C3%A0ng",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Ngọc Hoàng"
+  },
+  {
+    "id": "chua_vinh_nghiem_hcm",
+    "name": "Chùa Vĩnh Nghiêm TP.HCM",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.7904,
+    "lon": 106.682,
+    "opening_hours": {
+      "mon": "07:00-19:00",
+      "tue": "07:00-19:00",
+      "wed": "07:00-19:00",
+      "thu": "07:00-19:00",
+      "fri": "07:00-19:00",
+      "sat": "07:00-19:00",
+      "sun": "07:00-19:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "spiritual",
+      "pagoda",
+      "garden",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_V%C4%A9nh_Nghi%C3%AAm_(Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh)",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Vĩnh Nghiêm (Thành phố Hồ Chí Minh)"
+  },
+  {
+    "id": "landmark_81_skyview",
+    "name": "Đài quan sát Landmark 81 SkyView",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.795,
+    "lon": 106.72194,
+    "opening_hours": {
+      "mon": "09:30-22:00",
+      "tue": "09:30-22:00",
+      "wed": "09:30-22:00",
+      "thu": "09:30-22:00",
+      "fri": "09:30-22:00",
+      "sat": "09:30-22:00",
+      "sun": "09:30-22:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 500000,
+    "tags": [
+      "indoor",
+      "viewpoint",
+      "photography",
+      "romantic",
+      "scenic"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Landmark_81",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Landmark 81"
+  },
+  {
+    "id": "pho_di_bo_bui_vien",
+    "name": "Phố đi bộ Bùi Viện",
+    "province_id": "ho_chi_minh_city",
+    "type": "experience",
+    "lat": 10.76707,
+    "lon": 106.69323,
+    "opening_hours": {
+      "mon": "10:00-23:59",
+      "tue": "10:00-23:59",
+      "wed": "10:00-23:59",
+      "thu": "10:00-23:59",
+      "fri": "10:00-23:59",
+      "sat": "10:00-23:59",
+      "sun": "10:00-23:59"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "nightlife",
+      "walking-street",
+      "street-food",
+      "local-food",
+      "social"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/%C4%90%C6%B0%E1%BB%9Dng_B%C3%B9i_Vi%E1%BB%87n,_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Đường Bùi Viện, Thành phố Hồ Chí Minh"
+  },
+  {
+    "id": "rung_ngap_man_can_gio",
+    "name": "Khu dự trữ sinh quyển Rừng ngập mặn Cần Giờ",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.50114,
+    "lon": 106.86758,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 180,
+      "long": 270
+    },
+    "price_vnd": 70000,
+    "tags": [
+      "outdoor",
+      "nature",
+      "forest",
+      "wildlife",
+      "ecological-tourism",
+      "boat-tour"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/Khu_d%E1%BB%B1_tr%E1%BB%AF_sinh_quy%E1%BB%83n_r%E1%BB%ABng_ng%E1%BA%ADp_m%E1%BA%B7n_C%E1%BA%A7n_Gi%E1%BB%9D",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Khu dự trữ sinh quyển rừng ngập mặn Cần Giờ"
+  },
+  {
+    "id": "thao_cam_vien_sai_gon",
+    "name": "Thảo Cầm Viên Sài Gòn",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.7888,
+    "lon": 106.7072,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 60000,
+    "tags": [
+      "outdoor",
+      "nature",
+      "wildlife",
+      "park",
+      "garden",
+      "family-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Th%E1%BA%A3o_C%E1%BA%A7m_Vi%C3%AAn_S%C3%A0i_G%C3%B2n",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Thảo Cầm Viên Sài Gòn"
+  },
+  {
+    "id": "cong_vien_van_hoa_dam_sen",
+    "name": "Công viên Văn hóa Đầm Sen",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.76588,
+    "lon": 106.63862,
+    "opening_hours": {
+      "mon": "08:00-18:00",
+      "tue": "08:00-18:00",
+      "wed": "08:00-18:00",
+      "thu": "08:00-18:00",
+      "fri": "08:00-18:00",
+      "sat": "08:00-18:00",
+      "sun": "08:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 150,
+      "long": 240
+    },
+    "price_vnd": 160000,
+    "tags": [
+      "outdoor",
+      "amusement-park",
+      "water-park",
+      "recreation",
+      "entertainment"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/C%C3%B4ng_vi%C3%AAn_V%C4%83n_h%C3%B3a_%C4%90%E1%BA%A7m_Sen",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Công viên Văn hóa Đầm Sen"
+  },
+  {
+    "id": "khu_du_lich_suoi_tien",
+    "name": "Khu du lịch Văn hóa Suối Tiên",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.86132,
+    "lon": 106.80299,
+    "opening_hours": {
+      "mon": "08:00-17:00",
+      "tue": "08:00-17:00",
+      "wed": "08:00-17:00",
+      "thu": "08:00-17:00",
+      "fri": "08:00-17:00",
+      "sat": "07:30-18:00",
+      "sun": "07:30-18:00"
+    },
+    "visit_minutes": {
+      "short": 180,
+      "long": 300
+    },
+    "price_vnd": 150000,
+    "tags": [
+      "outdoor",
+      "amusement-park",
+      "swimming",
+      "group-activity",
+      "family-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Khu_du_l%E1%BB%8Bch_V%C4%83n_h%C3%B3a_Su%E1%BB%91i_Ti%C3%AAn",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Khu du lịch Văn hóa Suối Tiên"
+  },
+  {
+    "id": "khu_du_lich_dai_nam",
+    "name": "Lạc Cảnh Đại Nam Văn Hiến",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 11.04333,
+    "lon": 106.6325,
+    "opening_hours": {
+      "mon": "08:00-17:00",
+      "tue": "08:00-17:00",
+      "wed": "08:00-17:00",
+      "thu": "08:00-17:00",
+      "fri": "08:00-17:00",
+      "sat": "08:00-18:00",
+      "sun": "08:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 180,
+      "long": 300
+    },
+    "price_vnd": 200000,
+    "tags": [
+      "outdoor",
+      "amusement-park",
+      "water-park",
+      "animal-farm",
+      "spacious"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/L%E1%BA%A1c_C%E1%BA%A3nh_%C4%90%E1%BA%A1i_Nam_V%C4%83n_Hi%E1%BA%BFn",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Lạc Cảnh Đại Nam Văn Hiến"
+  },
+  {
+    "id": "nha_hat_thanh_pho_hcm",
+    "name": "Nhà hát Thành phố Hồ Chí Minh",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.77675,
+    "lon": 106.70328,
+    "opening_hours": {
+      "mon": "08:00-21:00",
+      "tue": "08:00-21:00",
+      "wed": "08:00-21:00",
+      "thu": "08:00-21:00",
+      "fri": "08:00-21:00",
+      "sat": "08:00-21:00",
+      "sun": "08:00-21:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 120
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "architecture",
+      "culture",
+      "entertainment",
+      "heritage"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Nh%C3%A0_h%C3%A1t_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Nhà hát Thành phố Hồ Chí Minh"
+  },
+  {
+    "id": "nha_tho_tan_dinh",
+    "name": "Nhà thờ Tân Định",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.78842,
+    "lon": 106.69069,
+    "opening_hours": {
+      "mon": "08:00-17:00",
+      "tue": "08:00-17:00",
+      "wed": "08:00-17:00",
+      "thu": "08:00-17:00",
+      "fri": "08:00-17:00",
+      "sat": "08:00-17:00",
+      "sun": "08:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 45,
+      "long": 60
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "architecture",
+      "photography",
+      "romantic",
+      "sightseeing"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_T%C3%A2n_%C4%90%E1%BB%8Bnh",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Nhà thờ Tân Định"
+  },
+  {
+    "id": "bao_tang_my_thuat_tphcm",
+    "name": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.76944,
+    "lon": 106.6982,
+    "opening_hours": {
+      "mon": "08:00-17:00",
+      "tue": "08:00-17:00",
+      "wed": "08:00-17:00",
+      "thu": "08:00-17:00",
+      "fri": "08:00-17:00",
+      "sat": "08:00-17:00",
+      "sun": "08:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "indoor",
+      "museum",
+      "exhibition",
+      "culture",
+      "education",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/B%E1%BA%A3o_t%C3%A0ng_M%E1%BB%B9_thu%E1%BA%ADt_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh"
+  },
+  {
+    "id": "ben_nha_rong",
+    "name": "Bến Nhà Rồng",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.76824,
+    "lon": 106.7068,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "indoor",
+      "museum",
+      "history",
+      "heritage",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/B%E1%BA%BFn_Nh%C3%A0_R%E1%BB%93ng",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Bến Nhà Rồng"
+  },
+  {
+    "id": "duong_sach_nguyen_van_binh",
+    "name": "Đường sách Nguyễn Văn Bình",
+    "province_id": "ho_chi_minh_city",
+    "type": "experience",
+    "lat": 10.7813,
+    "lon": 106.7014,
+    "opening_hours": {
+      "mon": "08:00-21:00",
+      "tue": "08:00-21:00",
+      "wed": "08:00-21:00",
+      "thu": "08:00-21:00",
+      "fri": "08:00-21:00",
+      "sat": "08:00-21:00",
+      "sun": "08:00-21:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "walking-tour",
+      "shopping",
+      "quiet",
+      "pet-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://www.openstreetmap.org/node/11708010270",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "cho_binh_tay_cho_lon",
+    "name": "Chợ Bình Tây (Chợ Lớn Mới)",
+    "province_id": "ho_chi_minh_city",
+    "type": "experience",
+    "lat": 10.74938,
+    "lon": 106.65108,
+    "opening_hours": {
+      "mon": "06:00-19:00",
+      "tue": "06:00-19:00",
+      "wed": "06:00-19:00",
+      "thu": "06:00-19:00",
+      "fri": "06:00-19:00",
+      "sat": "06:00-19:00",
+      "sun": "06:00-19:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "shopping",
+      "market",
+      "architecture",
+      "local-food",
+      "specialty"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_B%C3%ACnh_T%C3%A2y",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chợ Bình Tây"
+  },
+  {
+    "id": "du_thuyen_ben_bach_dang",
+    "name": "Du thuyền sông Sài Gòn từ Bến Bạch Đằng",
+    "province_id": "ho_chi_minh_city",
+    "type": "experience",
+    "lat": 10.77527,
+    "lon": 106.7069,
+    "opening_hours": {
+      "mon": "08:30-21:30",
+      "tue": "08:30-21:30",
+      "wed": "08:30-21:30",
+      "thu": "08:30-21:30",
+      "fri": "08:30-21:30",
+      "sat": "08:30-21:30",
+      "sun": "08:30-21:30"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 350000,
+    "tags": [
+      "outdoor",
+      "cruise",
+      "boat-tour",
+      "scenic",
+      "romantic",
+      "dining"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/B%E1%BA%BFn_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Bến Bạch Đằng"
+  },
+  {
+    "id": "khu_du_lich_binh_quoi_1",
+    "name": "Khu du lịch Sinh thái Bình Quới",
+    "province_id": "ho_chi_minh_city",
+    "type": "experience",
+    "lat": 10.82736,
+    "lon": 106.73671,
+    "opening_hours": {
+      "mon": "09:00-21:00",
+      "tue": "09:00-21:00",
+      "wed": "09:00-21:00",
+      "thu": "09:00-21:00",
+      "fri": "09:00-21:00",
+      "sat": "09:00-21:00",
+      "sun": "09:00-21:00"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 290000,
+    "tags": [
+      "outdoor",
+      "eco-resort",
+      "wellness",
+      "relaxation",
+      "garden",
+      "buffet",
+      "local-food"
+    ],
+    "difficulty": "easy",
+    "source": "https://www.openstreetmap.org/node/4185468365",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bai_sau_vung_tau",
+    "name": "Bãi Sau Vũng Tàu",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.3461,
+    "lon": 107.0932,
+    "opening_hours": {
+      "mon": "05:30-21:00",
+      "tue": "05:30-21:00",
+      "wed": "05:30-21:00",
+      "thu": "05:30-21:00",
+      "fri": "05:30-21:00",
+      "sat": "05:30-21:00",
+      "sun": "05:30-21:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 180
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "beachfront",
+      "swimming",
+      "family-friendly",
+      "pet-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/B%C3%A3i_Sau",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Bãi Sau"
+  },
+  {
+    "id": "bai_truoc_vung_tau",
+    "name": "Bãi Trước Vũng Tàu",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.3452,
+    "lon": 107.0752,
+    "opening_hours": {
+      "mon": "05:30-22:00",
+      "tue": "05:30-22:00",
+      "wed": "05:30-22:00",
+      "thu": "05:30-22:00",
+      "fri": "05:30-22:00",
+      "sat": "05:30-22:00",
+      "sun": "05:30-22:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "park",
+      "photography",
+      "scenic",
+      "pet-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/B%C3%A3i_Tr%C6%B0%E1%BB%9Bc",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Bãi Trước"
+  },
+  {
+    "id": "tuong_chua_kito_vua",
+    "name": "Tượng Chúa Kitô Vua Vũng Tàu",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.32639,
+    "lon": 107.08444,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "spiritual",
+      "viewpoint",
+      "hiking",
+      "steep",
+      "stairs"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/T%C6%B0%E1%BB%A3ng_Ch%C3%BAa_Kit%C3%B4_Vua_(V%C5%A9ng_T%C3%A0u)",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Tượng Chúa Kitô Vua (Vũng Tàu)"
+  },
+  {
+    "id": "hai_dang_vung_tau",
+    "name": "Hải đăng Vũng Tàu",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.33411,
+    "lon": 107.07766,
+    "opening_hours": {
+      "mon": "07:00-21:00",
+      "tue": "07:00-21:00",
+      "wed": "07:00-21:00",
+      "thu": "07:00-21:00",
+      "fri": "07:00-21:00",
+      "sat": "07:00-21:00",
+      "sun": "07:00-21:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "viewpoint",
+      "mountain",
+      "photography",
+      "heritage"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/H%E1%BA%A3i_%C4%91%C4%83ng_V%C5%A9ng_T%C3%A0u",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Hải đăng Vũng Tàu"
+  },
+  {
+    "id": "ho_may_park_vung_tau",
+    "name": "Khu du lịch Cáp treo Hồ Mây Vũng Tàu",
+    "province_id": "ho_chi_minh_city",
+    "type": "experience",
+    "lat": 10.35947,
+    "lon": 107.0715,
+    "opening_hours": {
+      "mon": "08:00-18:00",
+      "tue": "08:00-18:00",
+      "wed": "08:00-18:00",
+      "thu": "08:00-18:00",
+      "fri": "08:00-18:00",
+      "sat": "08:00-21:00",
+      "sun": "08:00-21:00"
+    },
+    "visit_minutes": {
+      "short": 150,
+      "long": 240
+    },
+    "price_vnd": 400000,
+    "tags": [
+      "outdoor",
+      "cable-car",
+      "amusement-park",
+      "mountain",
+      "viewpoint",
+      "family-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://www.openstreetmap.org/node/7403730668",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bai_bien_long_hai",
+    "name": "Bãi biển Long Hải",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.38333,
+    "lon": 107.23933,
+    "opening_hours": {
+      "mon": "05:30-20:00",
+      "tue": "05:30-20:00",
+      "wed": "05:30-20:00",
+      "thu": "05:30-20:00",
+      "fri": "05:30-20:00",
+      "sat": "05:30-20:00",
+      "sun": "05:30-20:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 180
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "bay",
+      "swimming",
+      "quiet",
+      "relaxation"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Long_H%E1%BA%A3i",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Long Hải"
+  },
+  {
+    "id": "bai_bien_ho_tram",
+    "name": "Bãi biển Hồ Tràm",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.53167,
+    "lon": 107.41083,
+    "opening_hours": {
+      "mon": "05:30-20:00",
+      "tue": "05:30-20:00",
+      "wed": "05:30-20:00",
+      "thu": "05:30-20:00",
+      "fri": "05:30-20:00",
+      "sat": "05:30-20:00",
+      "sun": "05:30-20:00"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "beachfront",
+      "eco-resort",
+      "wellness",
+      "romantic"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/H%E1%BB%93_Tr%C3%A0m",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Hồ Tràm"
+  },
+  {
+    "id": "suoi_khoang_nong_binh_chau",
+    "name": "Suối khoáng nóng Bình Châu",
+    "province_id": "ho_chi_minh_city",
+    "type": "attraction",
+    "lat": 10.6062,
+    "lon": 107.5528,
+    "opening_hours": {
+      "mon": "08:00-20:00",
+      "tue": "08:00-20:00",
+      "wed": "08:00-20:00",
+      "thu": "08:00-20:00",
+      "fri": "08:00-20:00",
+      "sat": "08:00-20:00",
+      "sun": "08:00-20:00"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 210
+    },
+    "price_vnd": 160000,
+    "tags": [
+      "outdoor",
+      "wellness",
+      "spa",
+      "forest",
+      "nature",
+      "relaxation"
+    ],
+    "difficulty": "easy",
+    "source": "https://minera.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "pho_hoa_pasteur",
+    "name": "Phở Hòa Pasteur",
+    "province_id": "ho_chi_minh_city",
+    "type": "restaurant",
+    "lat": 10.7868,
+    "lon": 106.68905,
+    "opening_hours": {
+      "mon": "06:00-22:30",
+      "tue": "06:00-22:30",
+      "wed": "06:00-22:30",
+      "thu": "06:00-22:30",
+      "fri": "06:00-22:30",
+      "sat": "06:00-22:30",
+      "sun": "06:00-22:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 95000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "vietnamese-food",
+      "dining",
+      "family-dining"
+    ],
+    "difficulty": null,
+    "source": "https://www.openstreetmap.org/node/5015735821",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "quan_pho_2000_ben_thanh",
+    "name": "Quán Phở 2000 Bến Thành",
+    "province_id": "ho_chi_minh_city",
+    "type": "restaurant",
+    "lat": 10.77182,
+    "lon": 106.69775,
+    "opening_hours": {
+      "mon": "06:30-22:00",
+      "tue": "06:30-22:00",
+      "wed": "06:30-22:00",
+      "thu": "06:30-22:00",
+      "fri": "06:30-22:00",
+      "sat": "06:30-22:00",
+      "sun": "06:30-22:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 85000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "vietnamese-food",
+      "vegetarian-friendly",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://www.openstreetmap.org/node/1969599008",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_halal_saigon",
+    "name": "Nhà Hàng Halal Saigon Đông Du",
+    "province_id": "ho_chi_minh_city",
+    "type": "restaurant",
+    "lat": 10.77603,
+    "lon": 106.70473,
+    "opening_hours": {
+      "mon": "10:00-22:00",
+      "tue": "10:00-22:00",
+      "wed": "10:00-22:00",
+      "thu": "10:00-22:00",
+      "fri": "10:00-22:00",
+      "sat": "10:00-22:00",
+      "sun": "10:00-22:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 180000,
+    "tags": [
+      "indoor",
+      "halal",
+      "vietnamese-food",
+      "local-food",
+      "dining",
+      "family-dining"
+    ],
+    "difficulty": null,
+    "source": "https://www.openstreetmap.org/node/1770305180",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bun_bo_hue_gia_hoi_q1",
+    "name": "Bún Bò Huế Gia Hội",
+    "province_id": "ho_chi_minh_city",
+    "type": "restaurant",
+    "lat": 10.78415,
+    "lon": 106.6975,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 65000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "spicy-food",
+      "street-food",
+      "vietnamese-food"
+    ],
+    "difficulty": null,
+    "source": "https://www.openstreetmap.org/node/2041380423",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "banh_canh_hoang_ty_q1",
+    "name": "Bánh Canh Trảng Bàng Hoàng Ty",
+    "province_id": "ho_chi_minh_city",
+    "type": "restaurant",
+    "lat": 10.79173,
+    "lon": 106.6916,
+    "opening_hours": {
+      "mon": "07:00-21:30",
+      "tue": "07:00-21:30",
+      "wed": "07:00-21:30",
+      "thu": "07:00-21:30",
+      "fri": "07:00-21:30",
+      "sat": "07:00-21:30",
+      "sun": "07:00-21:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 120000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "fresh-rolls",
+      "family-dining"
+    ],
+    "difficulty": null,
+    "source": "https://www.openstreetmap.org/node/1274090545",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_ganh_hao_vung_tau",
+    "name": "Nhà hàng Hải sản Gành Hào Vũng Tàu",
+    "province_id": "ho_chi_minh_city",
+    "type": "restaurant",
+    "lat": 10.3612,
+    "lon": 107.0645,
+    "opening_hours": {
+      "mon": "10:00-22:30",
+      "tue": "10:00-22:30",
+      "wed": "10:00-22:30",
+      "thu": "10:00-22:30",
+      "fri": "10:00-22:30",
+      "sat": "10:00-22:30",
+      "sun": "10:00-22:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 350000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "seafood",
+      "vietnamese-food",
+      "dining",
+      "group-friendly"
+    ],
+    "difficulty": null,
+    "source": "https://www.openstreetmap.org/node/2670494339",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "banh_khot_goc_vu_sua_vt",
+    "name": "Bánh Khọt Gốc Vú Sữa Vũng Tàu",
+    "province_id": "ho_chi_minh_city",
+    "type": "restaurant",
+    "lat": 10.34011,
+    "lon": 107.07885,
+    "opening_hours": {
+      "mon": "07:00-16:00",
+      "tue": "07:00-16:00",
+      "wed": "07:00-16:00",
+      "thu": "07:00-16:00",
+      "fri": "07:00-16:00",
+      "sat": "07:00-20:00",
+      "sun": "07:00-20:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 65000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "street-food",
+      "seafood"
+    ],
+    "difficulty": null,
+    "source": "https://www.openstreetmap.org/way/259528282",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lau_ca_duoi_hoang_minh_vt",
+    "name": "Lẩu Cá Đuối Hoàng Minh Vũng Tàu",
+    "province_id": "ho_chi_minh_city",
+    "type": "restaurant",
+    "lat": 10.3446,
+    "lon": 107.0794,
+    "opening_hours": {
+      "mon": "09:30-22:30",
+      "tue": "09:30-22:30",
+      "wed": "09:30-22:30",
+      "thu": "09:30-22:30",
+      "fri": "09:30-22:30",
+      "sat": "09:30-22:30",
+      "sun": "09:30-22:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 180000,
+    "tags": [
+      "indoor",
+      "seafood",
+      "hotpot",
+      "local-food",
+      "specialty",
+      "group-friendly"
+    ],
+    "difficulty": null,
+    "source": "https://baria-vungtau.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_khach_hai_quan_q1",
+    "name": "Nhà Khách Hải Quân Quận 1",
+    "province_id": "ho_chi_minh_city",
+    "type": "lodging",
+    "lat": 10.78089,
+    "lon": 106.70683,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 280000,
+    "tags": [
+      "indoor",
+      "accommodation",
+      "hostel",
+      "social",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://www.openstreetmap.org/node/946794454",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "ho_tram_beach_boutique_resort",
+    "name": "Hồ Tràm Beach Boutique Resort & Spa",
+    "province_id": "ho_chi_minh_city",
+    "type": "lodging",
+    "lat": 10.5285,
+    "lon": 107.4165,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 1950000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "accommodation",
+      "beachfront",
+      "eco-resort",
+      "spa"
+    ],
+    "difficulty": null,
+    "source": "https://hotramresort.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "benh_vien_vung_tau",
+    "name": "Bệnh viện Vũng Tàu",
+    "province_id": "ho_chi_minh_city",
+    "type": "hospital",
+    "lat": 10.35258,
+    "lon": 107.07502,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 150000,
+    "tags": [
+      "indoor",
+      "healthcare",
+      "emergency",
+      "public-hospital",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://www.openstreetmap.org/way/220753346",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "ho_xuan_huong_da_lat",
+    "name": "Hồ Xuân Hương Đà Lạt",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 11.94508,
+    "lon": 108.44872,
+    "opening_hours": {
+      "mon": "05:00-22:00",
+      "tue": "05:00-22:00",
+      "wed": "05:00-22:00",
+      "thu": "05:00-22:00",
+      "fri": "05:00-22:00",
+      "sat": "05:00-22:00",
+      "sun": "05:00-22:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "lake",
+      "lake-view",
+      "photography",
+      "romantic",
+      "pet-friendly",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/H%E1%BB%93_Xu%C3%A2n_H%C6%B0%C6%A1ng",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Hồ Xuân Hương"
+  },
+  {
+    "id": "ho_tuyen_lam_da_lat",
+    "name": "Hồ Tuyền Lâm Đà Lạt",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 11.893,
+    "lon": 108.425,
+    "opening_hours": {
+      "mon": "06:00-18:00",
+      "tue": "06:00-18:00",
+      "wed": "06:00-18:00",
+      "thu": "06:00-18:00",
+      "fri": "06:00-18:00",
+      "sat": "06:00-18:00",
+      "sun": "06:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 180
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "lake",
+      "forest",
+      "nature",
+      "boat-tour",
+      "scenic"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/H%E1%BB%93_Tuy%E1%BB%81n_L%C3%A2m",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Hồ Tuyền Lâm"
+  },
+  {
+    "id": "thien_vien_truc_lam_da_lat",
+    "name": "Thiền viện Trúc Lâm Đà Lạt",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 11.9025,
+    "lon": 108.436,
+    "opening_hours": {
+      "mon": "05:00-21:00",
+      "tue": "05:00-21:00",
+      "wed": "05:00-21:00",
+      "thu": "05:00-21:00",
+      "fri": "05:00-21:00",
+      "sat": "05:00-21:00",
+      "sun": "05:00-21:00"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "spiritual",
+      "pagoda",
+      "quiet",
+      "garden"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Thi%E1%BB%81n_vi%E1%BB%87n_Tr%C3%BAc_L%C3%A2m_%C4%90%C3%A0_L%E1%BA%A1t",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Thiền viện Trúc Lâm Đà Lạt"
+  },
+  {
+    "id": "chua_linh_phuoc_da_lat",
+    "name": "Chùa Linh Phước Đà Lạt",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 11.94428,
+    "lon": 108.4995,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "pagoda",
+      "architecture",
+      "culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Linh_Ph%C6%B0%E1%BB%9Bc",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Linh Phước"
+  },
+  {
+    "id": "ga_da_lat",
+    "name": "Ga Đà Lạt",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 11.94222,
+    "lon": 108.45556,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 45,
+      "long": 75
+    },
+    "price_vnd": 50000,
+    "tags": [
+      "indoor",
+      "architecture",
+      "heritage",
+      "history",
+      "photography"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_L%E1%BA%A1t",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Ga Đà Lạt"
+  },
+  {
+    "id": "doi_che_cau_dat",
+    "name": "Đồi chè Cầu Đất",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 11.87775,
+    "lon": 108.56034,
+    "opening_hours": {
+      "mon": "05:30-17:30",
+      "tue": "05:30-17:30",
+      "wed": "05:30-17:30",
+      "thu": "05:30-17:30",
+      "fri": "05:30-17:30",
+      "sat": "05:30-17:30",
+      "sun": "05:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "nature",
+      "farm",
+      "viewpoint",
+      "photography",
+      "scenic"
+    ],
+    "difficulty": "easy",
+    "source": "https://www.openstreetmap.org/node/6546337786",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "thac_pongour",
+    "name": "Thác Pongour",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 11.68837,
+    "lon": 108.26649,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "outdoor",
+      "waterfall",
+      "forest",
+      "nature",
+      "hiking"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/Th%C3%A1c_Pongour",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Thác Pongour"
+  },
+  {
+    "id": "thung_lung_tinh_yeu",
+    "name": "Thung lũng Tình Yêu Đà Lạt",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 11.98085,
+    "lon": 108.45039,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 250000,
+    "tags": [
+      "outdoor",
+      "flower-garden",
+      "lake",
+      "recreation",
+      "family-friendly",
+      "romantic"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_T%C3%ACnh_Y%C3%AAu",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Thung lũng Tình Yêu"
+  },
+  {
+    "id": "quang_truong_lam_vien",
+    "name": "Quảng trường Lâm Viên Đà Lạt",
+    "province_id": "lam_dong",
+    "type": "experience",
+    "lat": 11.93908,
+    "lon": 108.44506,
+    "opening_hours": {
+      "mon": "06:00-23:00",
+      "tue": "06:00-23:00",
+      "wed": "06:00-23:00",
+      "thu": "06:00-23:00",
+      "fri": "06:00-23:00",
+      "sat": "06:00-23:00",
+      "sun": "06:00-23:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "nightlife",
+      "walking-street",
+      "street-food",
+      "photography",
+      "pet-friendly",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Qu%E1%BA%A3ng_tr%C6%B0%E1%BB%9Dng_L%C3%A2m_Vi%C3%AAn",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Quảng trường Lâm Viên"
+  },
+  {
+    "id": "cap_treo_doi_robin_da_lat",
+    "name": "Cáp treo Đồi Robin Đà Lạt",
+    "province_id": "lam_dong",
+    "type": "experience",
+    "lat": 11.9235,
+    "lon": 108.4455,
+    "opening_hours": {
+      "mon": "07:30-16:45",
+      "tue": "07:30-16:45",
+      "wed": "07:30-16:45",
+      "thu": "07:30-16:45",
+      "fri": "07:30-16:45",
+      "sat": "07:30-16:45",
+      "sun": "07:30-16:45"
+    },
+    "visit_minutes": {
+      "short": 45,
+      "long": 75
+    },
+    "price_vnd": 120000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "cable-car",
+      "viewpoint",
+      "forest",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://dalat.lamdong.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "xq_su_quan_da_lat",
+    "name": "XQ Đà Lạt Sử Quán",
+    "province_id": "lam_dong",
+    "type": "experience",
+    "lat": 11.9648,
+    "lon": 108.4508,
+    "opening_hours": {
+      "mon": "08:00-17:30",
+      "tue": "08:00-17:30",
+      "wed": "08:00-17:30",
+      "thu": "08:00-17:30",
+      "fri": "08:00-17:30",
+      "sat": "08:00-17:30",
+      "sun": "08:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 100000,
+    "tags": [
+      "indoor",
+      "craft",
+      "exhibition",
+      "shopping",
+      "culture",
+      "quiet"
+    ],
+    "difficulty": "easy",
+    "source": "https://xqvietnam.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "khu_nghi_duong_sinh_thai_tuyen_lam",
+    "name": "Khu du lịch sinh thái nghỉ dưỡng Hồ Tuyền Lâm",
+    "province_id": "lam_dong",
+    "type": "experience",
+    "lat": 11.8892,
+    "lon": 108.4295,
+    "opening_hours": {
+      "mon": "07:00-18:00",
+      "tue": "07:00-18:00",
+      "wed": "07:00-18:00",
+      "thu": "07:00-18:00",
+      "fri": "07:00-18:00",
+      "sat": "07:00-18:00",
+      "sun": "07:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 180000,
+    "tags": [
+      "outdoor",
+      "wellness",
+      "eco-resort",
+      "relaxation",
+      "lake-view",
+      "spa"
+    ],
+    "difficulty": "easy",
+    "source": "https://lamdong.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bai_bien_mui_ne",
+    "name": "Bãi biển Mũi Né",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 10.9539,
+    "lon": 108.2176,
+    "opening_hours": {
+      "mon": "05:30-20:30",
+      "tue": "05:30-20:30",
+      "wed": "05:30-20:30",
+      "thu": "05:30-20:30",
+      "fri": "05:30-20:30",
+      "sat": "05:30-20:30",
+      "sun": "05:30-20:30"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "beachfront",
+      "swimming",
+      "wellness",
+      "relaxation"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/M%C5%A9i_N%C3%A9",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Mũi Né"
+  },
+  {
+    "id": "bau_trang_mui_ne",
+    "name": "Bàu Trắng (Tiểu sa mạc Mũi Né)",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 11.06667,
+    "lon": 108.41667,
+    "opening_hours": {
+      "mon": "05:30-18:00",
+      "tue": "05:30-18:00",
+      "wed": "05:30-18:00",
+      "thu": "05:30-18:00",
+      "fri": "05:30-18:00",
+      "sat": "05:30-18:00",
+      "sun": "05:30-18:00"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 15000,
+    "tags": [
+      "outdoor",
+      "nature",
+      "lake",
+      "adventure",
+      "recreation",
+      "photography"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/B%C3%A0u_Tr%E1%BA%AFng",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Bàu Trắng"
+  },
+  {
+    "id": "suoi_tien_mui_ne",
+    "name": "Suối Tiên Mũi Né",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 10.9553,
+    "lon": 108.2481,
+    "opening_hours": {
+      "mon": "06:30-17:30",
+      "tue": "06:30-17:30",
+      "wed": "06:30-17:30",
+      "thu": "06:30-17:30",
+      "fri": "06:30-17:30",
+      "sat": "06:30-17:30",
+      "sun": "06:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 15000,
+    "tags": [
+      "outdoor",
+      "stream",
+      "nature",
+      "photography",
+      "family-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://dulichbinhthuan.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "hai_dang_ke_ga",
+    "name": "Hải đăng Kê Gà",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 10.7015,
+    "lon": 107.9905,
+    "opening_hours": {
+      "mon": "06:30-17:30",
+      "tue": "06:30-17:30",
+      "wed": "06:30-17:30",
+      "thu": "06:30-17:30",
+      "fri": "06:30-17:30",
+      "sat": "06:30-17:30",
+      "sun": "06:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 50000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "island",
+      "photography",
+      "boat-tour",
+      "heritage"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/H%E1%BA%A3i_%C4%91%C4%83ng_K%C3%AA_G%C3%A0",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Hải đăng Kê Gà"
+  },
+  {
+    "id": "thap_cham_po_sah_inu",
+    "name": "Tháp Chăm Po Sah Inư",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 10.93595,
+    "lon": 108.14617,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 90
+    },
+    "price_vnd": 15000,
+    "tags": [
+      "outdoor",
+      "spiritual",
+      "temple",
+      "history",
+      "heritage",
+      "culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Th%C3%A1p_Po_Sah_In%C6%B0",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Tháp Po Sah Inư"
+  },
+  {
+    "id": "bai_bien_hon_rom",
+    "name": "Bãi biển Hòn Rơm Mũi Né",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 10.9618,
+    "lon": 108.3082,
+    "opening_hours": {
+      "mon": "05:30-20:00",
+      "tue": "05:30-20:00",
+      "wed": "05:30-20:00",
+      "thu": "05:30-20:00",
+      "fri": "05:30-20:00",
+      "sat": "05:30-20:00",
+      "sun": "05:30-20:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 180
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "swimming",
+      "family-friendly",
+      "spacious",
+      "pet-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/H%C3%B2n_R%C6%A1m",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Hòn Rơm"
+  },
+  {
+    "id": "bai_da_ong_dia_phan_thiet",
+    "name": "Bãi đá Ông Địa Phan Thiết",
+    "province_id": "lam_dong",
+    "type": "attraction",
+    "lat": 10.93968,
+    "lon": 108.18708,
+    "opening_hours": {
+      "mon": "05:30-20:00",
+      "tue": "05:30-20:00",
+      "wed": "05:30-20:00",
+      "thu": "05:30-20:00",
+      "fri": "05:30-20:00",
+      "sat": "05:30-20:00",
+      "sun": "05:30-20:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "swimming",
+      "viewpoint",
+      "scenic"
+    ],
+    "difficulty": "easy",
+    "source": "https://www.openstreetmap.org/node/12698785329",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "trung_tam_bun_khoang_nong_mui_ne",
+    "name": "Trung tâm Bùn khoáng nóng Mũi Né",
+    "province_id": "lam_dong",
+    "type": "experience",
+    "lat": 10.95036,
+    "lon": 108.21054,
+    "opening_hours": {
+      "mon": "08:00-18:00",
+      "tue": "08:00-18:00",
+      "wed": "08:00-18:00",
+      "thu": "08:00-18:00",
+      "fri": "08:00-18:00",
+      "sat": "08:00-18:00",
+      "sun": "08:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 150
+    },
+    "price_vnd": 300000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "wellness",
+      "spa",
+      "relaxation",
+      "local-food"
+    ],
+    "difficulty": "easy",
+    "source": "https://bunkhoangmuine.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lang_chai_mui_ne",
+    "name": "Làng chài Mũi Né",
+    "province_id": "lam_dong",
+    "type": "experience",
+    "lat": 10.9428,
+    "lon": 108.2825,
+    "opening_hours": {
+      "mon": "05:30-11:00",
+      "tue": "05:30-11:00",
+      "wed": "05:30-11:00",
+      "thu": "05:30-11:00",
+      "fri": "05:30-11:00",
+      "sat": "05:30-12:00",
+      "sun": "05:30-12:00"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "seafood",
+      "local-food",
+      "photography",
+      "boat-tour"
+    ],
+    "difficulty": "easy",
+    "source": "https://dulichbinhthuan.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "pho_hieu_da_lat",
+    "name": "Phở Hiếu Đà Lạt",
+    "province_id": "lam_dong",
+    "type": "restaurant",
+    "lat": 11.94353,
+    "lon": 108.43536,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 60000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "vietnamese-food",
+      "dining",
+      "family-dining"
+    ],
+    "difficulty": null,
+    "source": "https://www.openstreetmap.org/node/5139681925",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "banh_uot_long_ga_trang_dl",
+    "name": "Quán Bánh ướt lòng gà Trang Đà Lạt",
+    "province_id": "lam_dong",
+    "type": "restaurant",
+    "lat": 11.9416,
+    "lon": 108.4339,
+    "opening_hours": {
+      "mon": "07:00-20:30",
+      "tue": "07:00-20:30",
+      "wed": "07:00-20:30",
+      "thu": "07:00-20:30",
+      "fri": "07:00-20:30",
+      "sat": "07:00-20:30",
+      "sun": "07:00-20:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 55000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "vietnamese-food",
+      "street-food"
+    ],
+    "difficulty": null,
+    "source": "https://lamdong.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_chay_tu_hanh_dl",
+    "name": "Nhà hàng Chay Từ Hạnh Đà Lạt",
+    "province_id": "lam_dong",
+    "type": "restaurant",
+    "lat": 11.9462,
+    "lon": 108.4292,
+    "opening_hours": {
+      "mon": "07:00-20:30",
+      "tue": "07:00-20:30",
+      "wed": "07:00-20:30",
+      "thu": "07:00-20:30",
+      "fri": "07:00-20:30",
+      "sat": "07:00-20:30",
+      "sun": "07:00-20:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 80000,
+    "tags": [
+      "indoor",
+      "vegetarian-friendly",
+      "vegan",
+      "healthy-food",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://lamdong.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lau_ga_la_e_tao_ngo_dl",
+    "name": "Lẩu Gà Lá É Tao Ngộ Đà Lạt",
+    "province_id": "lam_dong",
+    "type": "restaurant",
+    "lat": 11.9428,
+    "lon": 108.4508,
+    "opening_hours": {
+      "mon": "07:30-22:00",
+      "tue": "07:30-22:00",
+      "wed": "07:30-22:00",
+      "thu": "07:30-22:00",
+      "fri": "07:30-22:00",
+      "sat": "07:30-22:00",
+      "sun": "07:30-22:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 150000,
+    "tags": [
+      "indoor",
+      "hotpot",
+      "specialty",
+      "local-food",
+      "group-friendly"
+    ],
+    "difficulty": null,
+    "source": "https://lamdong.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_cay_bang_phan_thiet",
+    "name": "Nhà hàng Hải sản Cây Bàng Phan Thiết",
+    "province_id": "lam_dong",
+    "type": "restaurant",
+    "lat": 10.94076,
+    "lon": 108.18749,
+    "opening_hours": {
+      "mon": "10:00-22:00",
+      "tue": "10:00-22:00",
+      "wed": "10:00-22:00",
+      "thu": "10:00-22:00",
+      "fri": "10:00-22:00",
+      "sat": "10:00-22:00",
+      "sun": "10:00-22:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 280000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "seafood",
+      "vietnamese-food",
+      "family-dining",
+      "group-friendly"
+    ],
+    "difficulty": null,
+    "source": "https://www.openstreetmap.org/node/2297186510",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "banh_canh_xiu_phan_thiet",
+    "name": "Bánh Canh Chả Cá Xíu Phan Thiết",
+    "province_id": "lam_dong",
+    "type": "restaurant",
+    "lat": 10.9285,
+    "lon": 108.1015,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 45000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "street-food",
+      "seafood"
+    ],
+    "difficulty": null,
+    "source": "https://dulichbinhthuan.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "com_nieu_ca_ty_phan_thiet",
+    "name": "Nhà hàng Cơm Niêu Cà Ty Phan Thiết",
+    "province_id": "lam_dong",
+    "type": "restaurant",
+    "lat": 10.9272,
+    "lon": 108.1038,
+    "opening_hours": {
+      "mon": "07:00-21:30",
+      "tue": "07:00-21:30",
+      "wed": "07:00-21:30",
+      "thu": "07:00-21:30",
+      "fri": "07:00-21:30",
+      "sat": "07:00-21:30",
+      "sun": "07:00-21:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 130000,
+    "tags": [
+      "indoor",
+      "vietnamese-food",
+      "local-food",
+      "family-dining",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://dulichbinhthuan.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "hai_san_bo_ke_mui_ne",
+    "name": "Quán Hải sản Bờ Kè Mũi Né",
+    "province_id": "lam_dong",
+    "type": "restaurant",
+    "lat": 10.9482,
+    "lon": 108.2035,
+    "opening_hours": {
+      "mon": "10:00-23:00",
+      "tue": "10:00-23:00",
+      "wed": "10:00-23:00",
+      "thu": "10:00-23:00",
+      "fri": "10:00-23:00",
+      "sat": "10:00-23:00",
+      "sun": "10:00-23:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 260000,
+    "tags": [
+      "outdoor",
+      "seafood",
+      "grilled-food",
+      "local-food",
+      "group-friendly"
+    ],
+    "difficulty": null,
+    "source": "https://dulichbinhthuan.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_nghi_trung_tam_phan_thiet",
+    "name": "Nhà nghỉ Minh Tâm Phan Thiết",
+    "province_id": "lam_dong",
+    "type": "lodging",
+    "lat": 10.94184,
+    "lon": 108.08231,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 250000,
+    "tags": [
+      "indoor",
+      "accommodation",
+      "hostel",
+      "social",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://www.openstreetmap.org/node/2283324650",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bamboo_village_resort_mui_ne",
+    "name": "Bamboo Village Beach Resort & Spa Mũi Né",
+    "province_id": "lam_dong",
+    "type": "lodging",
+    "lat": 10.9488,
+    "lon": 108.1985,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 1850000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "accommodation",
+      "beachfront",
+      "eco-resort",
+      "spa"
+    ],
+    "difficulty": null,
+    "source": "https://bamboovillageresortvn.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "benh_vien_da_khoa_binh_thuan",
+    "name": "Bệnh viện Đa khoa tỉnh Bình Thuận",
+    "province_id": "lam_dong",
+    "type": "hospital",
+    "lat": 10.94075,
+    "lon": 108.08943,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 150000,
+    "tags": [
+      "indoor",
+      "healthcare",
+      "emergency",
+      "public-hospital",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://www.openstreetmap.org/way/261718961",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "dinh_fansipan_sun_world",
+    "name": "Đỉnh Fansipan (Sun World Fansipan Legend)",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 22.3061,
+    "lon": 103.7779,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 150,
+      "long": 240
+    },
+    "price_vnd": 800000,
+    "tags": [
+      "outdoor",
+      "mountain",
+      "cable-car",
+      "viewpoint",
+      "photography",
+      "steep"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/Fansipan",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Fansipan"
+  },
+  {
+    "id": "ban_cat_cat_sapa",
+    "name": "Bản Cát Cát Sa Pa",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 22.3277,
+    "lon": 103.8341,
+    "opening_hours": {
+      "mon": "06:00-18:00",
+      "tue": "06:00-18:00",
+      "wed": "06:00-18:00",
+      "thu": "06:00-18:00",
+      "fri": "06:00-18:00",
+      "sat": "06:00-18:00",
+      "sun": "06:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 150000,
+    "tags": [
+      "outdoor",
+      "ethnic-culture",
+      "culture",
+      "waterfall",
+      "photography"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_C%C3%A1t_C%C3%A1t",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Bản Cát Cát"
+  },
+  {
+    "id": "trekking_ta_van_lao_chai",
+    "name": "Trekking Tả Van - Lao Chải",
+    "province_id": "lao_cai",
+    "type": "experience",
+    "lat": 22.30287,
+    "lon": 103.88962,
+    "opening_hours": {
+      "mon": "07:30-16:30",
+      "tue": "07:30-16:30",
+      "wed": "07:30-16:30",
+      "thu": "07:30-16:30",
+      "fri": "07:30-16:30",
+      "sat": "07:30-16:30",
+      "sun": "07:30-16:30"
+    },
+    "visit_minutes": {
+      "short": 180,
+      "long": 300
+    },
+    "price_vnd": 450000,
+    "tags": [
+      "outdoor",
+      "trekking",
+      "hiking",
+      "ethnic-culture",
+      "nature",
+      "adventure"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/T%E1%BA%A3_Van",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Tả Van"
+  },
+  {
+    "id": "nui_ham_rong_sapa",
+    "name": "Núi Hàm Rồng Sa Pa",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 22.3329,
+    "lon": 103.8614,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 70000,
+    "tags": [
+      "outdoor",
+      "mountain",
+      "flower-garden",
+      "viewpoint",
+      "hiking",
+      "stairs"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/N%C3%BAi_H%C3%A0m_R%E1%BB%93ng_(Sa_Pa)",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Núi Hàm Rồng (Sa Pa)"
+  },
+  {
+    "id": "thac_bac_sapa",
+    "name": "Thác Bạc Sa Pa",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 22.36163,
+    "lon": 103.77891,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 90
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "outdoor",
+      "waterfall",
+      "nature",
+      "stream",
+      "stairs"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/Th%C3%A1c_B%E1%BA%A1c_(Sa_Pa)",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Thác Bạc (Sa Pa)"
+  },
+  {
+    "id": "thac_tinh_yeu_sapa",
+    "name": "Thác Tình Yêu & Suối Vàng Sa Pa",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 22.3518,
+    "lon": 103.7786,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 70000,
+    "tags": [
+      "outdoor",
+      "waterfall",
+      "forest",
+      "national-park",
+      "hiking"
+    ],
+    "difficulty": "moderate",
+    "source": "https://laocaitourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "thung_lung_muong_hoa",
+    "name": "Thung lũng Mường Hoa",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 22.31361,
+    "lon": 103.89889,
+    "opening_hours": {
+      "mon": "06:00-18:00",
+      "tue": "06:00-18:00",
+      "wed": "06:00-18:00",
+      "thu": "06:00-18:00",
+      "fri": "06:00-18:00",
+      "sat": "06:00-18:00",
+      "sun": "06:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 75000,
+    "tags": [
+      "outdoor",
+      "nature",
+      "scenic",
+      "viewpoint",
+      "romantic"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_M%C6%B0%E1%BB%9Dng_Hoa",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Thung lũng Mường Hoa"
+  },
+  {
+    "id": "bai_da_co_sapa",
+    "name": "Bãi đá cổ Sa Pa",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 22.30083,
+    "lon": 103.90222,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 75000,
+    "tags": [
+      "outdoor",
+      "heritage",
+      "history",
+      "culture",
+      "education"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/B%C3%A3i_%C4%91%C3%A1_c%E1%BB%95_Sa_Pa",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Bãi đá cổ Sa Pa"
+  },
+  {
+    "id": "deo_o_quy_ho_sapa",
+    "name": "Cổng trời Đèo Ô Quy Hồ",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 22.3568,
+    "lon": 103.7735,
+    "opening_hours": {
+      "mon": "06:00-18:30",
+      "tue": "06:00-18:30",
+      "wed": "06:00-18:30",
+      "thu": "06:00-18:30",
+      "fri": "06:00-18:30",
+      "sat": "06:00-18:30",
+      "sun": "06:00-18:30"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 90
+    },
+    "price_vnd": 80000,
+    "tags": [
+      "outdoor",
+      "mountain",
+      "viewpoint",
+      "photography",
+      "scenic"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/%C4%90%C3%A8o_%C3%94_Qu%C3%BD_H%E1%BB%93",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Đèo Ô Quý Hồ"
+  },
+  {
+    "id": "tam_la_thuoc_dao_do_ta_phin",
+    "name": "Tắm lá thuốc người Dao Đỏ bản Tả Phìn",
+    "province_id": "lao_cai",
+    "type": "experience",
+    "lat": 22.39944,
+    "lon": 103.8375,
+    "opening_hours": {
+      "mon": "08:00-20:00",
+      "tue": "08:00-20:00",
+      "wed": "08:00-20:00",
+      "thu": "08:00-20:00",
+      "fri": "08:00-20:00",
+      "sat": "08:00-20:00",
+      "sun": "08:00-20:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 150000,
+    "tags": [
+      "indoor",
+      "wellness",
+      "spa",
+      "relaxation",
+      "ethnic-culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/T%E1%BA%A3_Ph%C3%ACn",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Tả Phìn"
+  },
+  {
+    "id": "ho_sa_pa",
+    "name": "Hồ Sa Pa",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 22.3418,
+    "lon": 103.8458,
+    "opening_hours": {
+      "mon": "05:00-22:00",
+      "tue": "05:00-22:00",
+      "wed": "05:00-22:00",
+      "thu": "05:00-22:00",
+      "fri": "05:00-22:00",
+      "sat": "05:00-22:00",
+      "sun": "05:00-22:00"
+    },
+    "visit_minutes": {
+      "short": 45,
+      "long": 75
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "lake",
+      "lake-view",
+      "park",
+      "pet-friendly",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://laocaitourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "pho_di_bo_cau_may_sapa",
+    "name": "Phố đi bộ Cầu Mây Sa Pa",
+    "province_id": "lao_cai",
+    "type": "experience",
+    "lat": 22.3322,
+    "lon": 103.8438,
+    "opening_hours": {
+      "mon": "08:00-23:00",
+      "tue": "08:00-23:00",
+      "wed": "08:00-23:00",
+      "thu": "08:00-23:00",
+      "fri": "08:00-23:00",
+      "sat": "08:00-23:00",
+      "sun": "08:00-23:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "nightlife",
+      "walking-street",
+      "street-food",
+      "local-food",
+      "shopping"
+    ],
+    "difficulty": "easy",
+    "source": "https://laocaitourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lop_nau_an_tho_cam_ta_van",
+    "name": "Trải nghiệm nấu ăn & dệt thổ cẩm bản Tả Van",
+    "province_id": "lao_cai",
+    "type": "experience",
+    "lat": 22.3012,
+    "lon": 103.8958,
+    "opening_hours": {
+      "mon": "08:30-17:30",
+      "tue": "08:30-17:30",
+      "wed": "08:30-17:30",
+      "thu": "08:30-17:30",
+      "fri": "08:30-17:30",
+      "sat": "08:30-17:30",
+      "sun": "08:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 380000,
+    "tags": [
+      "indoor",
+      "craft",
+      "ethnic-culture",
+      "local-food",
+      "shopping"
+    ],
+    "difficulty": "easy",
+    "source": "https://laocaitourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "khu_van_hoa_phien_bac_ha",
+    "name": "Không gian Văn hóa Chợ phiên Bắc Hà",
+    "province_id": "lao_cai",
+    "type": "experience",
+    "lat": 22.5356,
+    "lon": 104.2918,
+    "opening_hours": {
+      "mon": "06:30-15:00",
+      "tue": "06:30-15:00",
+      "wed": "06:30-15:00",
+      "thu": "06:30-15:00",
+      "fri": "06:30-15:00",
+      "sat": "06:30-15:00",
+      "sun": "06:30-15:00"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "ethnic-culture",
+      "shopping",
+      "local-food",
+      "specialty",
+      "craft"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_phi%C3%AAn_B%E1%BA%AFc_H%C3%A0",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chợ phiên Bắc Hà"
+  },
+  {
+    "id": "dinh_hoang_a_tuong_bac_ha",
+    "name": "Dinh Hoàng A Tưởng Bắc Hà",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 22.54116,
+    "lon": 104.29543,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "indoor",
+      "architecture",
+      "heritage",
+      "history",
+      "culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Dinh_Ho%C3%A0ng_A_T%C6%B0%E1%BB%9Fng",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Dinh Hoàng A Tưởng"
+  },
+  {
+    "id": "thung_lung_hoa_bac_ha",
+    "name": "Thung lũng Hoa Bắc Hà",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 22.5485,
+    "lon": 104.2942,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "outdoor",
+      "flower-garden",
+      "photography",
+      "family-friendly",
+      "garden"
+    ],
+    "difficulty": "easy",
+    "source": "https://laocaitourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "den_bao_ha_lao_cai",
+    "name": "Đền Bảo Hà (Đền Ông Hoàng Bảy)",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 22.1705,
+    "lon": 104.35252,
+    "opening_hours": {
+      "mon": "06:00-18:00",
+      "tue": "06:00-18:00",
+      "wed": "06:00-18:00",
+      "thu": "06:00-18:00",
+      "fri": "06:00-18:00",
+      "sat": "06:00-18:00",
+      "sun": "06:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "spiritual",
+      "temple",
+      "history",
+      "heritage"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%81n_B%E1%BA%A3o_H%C3%A0",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Đền Bảo Hà"
+  },
+  {
+    "id": "den_thuong_lao_cai",
+    "name": "Đền Thượng Lào Cai",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 22.5078,
+    "lon": 103.9748,
+    "opening_hours": {
+      "mon": "06:00-18:00",
+      "tue": "06:00-18:00",
+      "wed": "06:00-18:00",
+      "thu": "06:00-18:00",
+      "fri": "06:00-18:00",
+      "sat": "06:00-18:00",
+      "sun": "06:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "spiritual",
+      "temple",
+      "heritage",
+      "quiet"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%81n_Th%C6%B0%E1%BB%A3ng_(L%C3%A0o_Cai)",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Đền Thượng (Lào Cai)"
+  },
+  {
+    "id": "ruong_bac_thang_la_pan_tan",
+    "name": "Ruộng bậc thang La Pán Tẩn (Đồi Mâm Xôi)",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 21.8165,
+    "lon": 104.1422,
+    "opening_hours": {
+      "mon": "06:00-18:00",
+      "tue": "06:00-18:00",
+      "wed": "06:00-18:00",
+      "thu": "06:00-18:00",
+      "fri": "06:00-18:00",
+      "sat": "06:00-18:00",
+      "sun": "06:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "outdoor",
+      "nature",
+      "mountain",
+      "viewpoint",
+      "photography",
+      "heritage"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/Ru%E1%BB%99ng_b%E1%BA%ADc_thang_M%C3%B9_Cang_Ch%E1%BA%A3i",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Ruộng bậc thang Mù Cang Chải"
+  },
+  {
+    "id": "deo_khau_pha",
+    "name": "Đèo Khau Phạ",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 21.775,
+    "lon": 104.27167,
+    "opening_hours": {
+      "mon": "06:00-18:00",
+      "tue": "06:00-18:00",
+      "wed": "06:00-18:00",
+      "thu": "06:00-18:00",
+      "fri": "06:00-18:00",
+      "sat": "06:00-18:00",
+      "sun": "06:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 105
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "mountain",
+      "viewpoint",
+      "photography",
+      "adventure"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/%C4%90%C3%A8o_Khau_Ph%E1%BA%A1",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Đèo Khau Phạ"
+  },
+  {
+    "id": "ruong_bac_thang_che_cu_nha",
+    "name": "Ruộng bậc thang Chế Cu Nha",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 21.8388,
+    "lon": 104.1012,
+    "opening_hours": {
+      "mon": "06:30-17:30",
+      "tue": "06:30-17:30",
+      "wed": "06:30-17:30",
+      "thu": "06:30-17:30",
+      "fri": "06:30-17:30",
+      "sat": "06:30-17:30",
+      "sun": "06:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "outdoor",
+      "nature",
+      "hiking",
+      "ethnic-culture",
+      "scenic"
+    ],
+    "difficulty": "moderate",
+    "source": "https://yenbaitourism.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "suoi_khoang_nong_tu_le",
+    "name": "Suối khoáng nóng Tú Lệ (Văn Chấn)",
+    "province_id": "lao_cai",
+    "type": "attraction",
+    "lat": 21.7412,
+    "lon": 104.2985,
+    "opening_hours": {
+      "mon": "07:00-20:00",
+      "tue": "07:00-20:00",
+      "wed": "07:00-20:00",
+      "thu": "07:00-20:00",
+      "fri": "07:00-20:00",
+      "sat": "07:00-20:00",
+      "sun": "07:00-20:00"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 50000,
+    "tags": [
+      "outdoor",
+      "wellness",
+      "spa",
+      "eco-resort",
+      "relaxation",
+      "mountain"
+    ],
+    "difficulty": "easy",
+    "source": "https://yenbaitourism.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lang_che_ban_pho_bac_ha",
+    "name": "Làng chè cổ thụ & Rượu ngô Bản Phố Bắc Hà",
+    "province_id": "lao_cai",
+    "type": "experience",
+    "lat": 22.5462,
+    "lon": 104.2818,
+    "opening_hours": {
+      "mon": "07:30-17:30",
+      "tue": "07:30-17:30",
+      "wed": "07:30-17:30",
+      "thu": "07:30-17:30",
+      "fri": "07:30-17:30",
+      "sat": "07:30-17:30",
+      "sun": "07:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "outdoor",
+      "forest",
+      "farm",
+      "local-food",
+      "specialty",
+      "wellness"
+    ],
+    "difficulty": "easy",
+    "source": "https://laocaitourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "tour_xe_may_mu_cang_chai",
+    "name": "Tour khám phá mùa vàng Mù Cang Chải",
+    "province_id": "lao_cai",
+    "type": "experience",
+    "lat": 21.8495,
+    "lon": 104.0865,
+    "opening_hours": {
+      "mon": "06:30-17:00",
+      "tue": "06:30-17:00",
+      "wed": "06:30-17:00",
+      "thu": "06:30-17:00",
+      "fri": "06:30-17:00",
+      "sat": "06:30-17:00",
+      "sun": "06:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 150,
+      "long": 240
+    },
+    "price_vnd": 350000,
+    "tags": [
+      "outdoor",
+      "adventure",
+      "group-activity",
+      "photography",
+      "mountain"
+    ],
+    "difficulty": "moderate",
+    "source": "https://yenbaitourism.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "cap_treo_fansipan_experience",
+    "name": "Hành trình Cáp treo Fansipan & Tàu hỏa Mường Hoa",
+    "province_id": "lao_cai",
+    "type": "experience",
+    "lat": 22.3338,
+    "lon": 103.8285,
+    "opening_hours": {
+      "mon": "07:30-16:30",
+      "tue": "07:30-16:30",
+      "wed": "07:30-16:30",
+      "thu": "07:30-16:30",
+      "fri": "07:30-16:30",
+      "sat": "07:30-16:30",
+      "sun": "07:30-16:30"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 800000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "cable-car",
+      "sightseeing",
+      "family-friendly",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://fansipanlegend.sunworld.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "thang_co_a_quynh_sapa",
+    "name": "Nhà hàng Thắng Cố A Quỳnh Sa Pa",
+    "province_id": "lao_cai",
+    "type": "restaurant",
+    "lat": 22.3352,
+    "lon": 103.847,
+    "opening_hours": {
+      "mon": "07:00-22:30",
+      "tue": "07:00-22:30",
+      "wed": "07:00-22:30",
+      "thu": "07:00-22:30",
+      "fri": "07:00-22:30",
+      "sat": "07:00-22:30",
+      "sun": "07:00-22:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 200000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "hotpot",
+      "vietnamese-food",
+      "group-friendly"
+    ],
+    "difficulty": null,
+    "source": "https://laocaitourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_ca_hoi_thac_bac",
+    "name": "Nhà hàng Cá Hồi Thác Bạc Sa Pa",
+    "province_id": "lao_cai",
+    "type": "restaurant",
+    "lat": 22.3595,
+    "lon": 103.7805,
+    "opening_hours": {
+      "mon": "09:00-21:30",
+      "tue": "09:00-21:30",
+      "wed": "09:00-21:30",
+      "thu": "09:00-21:30",
+      "fri": "09:00-21:30",
+      "sat": "09:00-21:30",
+      "sun": "09:00-21:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 280000,
+    "tags": [
+      "indoor",
+      "seafood",
+      "hotpot",
+      "specialty",
+      "local-food",
+      "family-dining"
+    ],
+    "difficulty": null,
+    "source": "https://laocaitourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "quan_lon_cap_nach_sapa",
+    "name": "Quán Nướng Lợn Cắp Nách Cầu Mây Sa Pa",
+    "province_id": "lao_cai",
+    "type": "restaurant",
+    "lat": 22.3332,
+    "lon": 103.8442,
+    "opening_hours": {
+      "mon": "07:00-22:00",
+      "tue": "07:00-22:00",
+      "wed": "07:00-22:00",
+      "thu": "07:00-22:00",
+      "fri": "07:00-22:00",
+      "sat": "07:00-22:00",
+      "sun": "07:00-22:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 180000,
+    "tags": [
+      "indoor",
+      "bbq",
+      "grilled-meat",
+      "local-food",
+      "vietnamese-food"
+    ],
+    "difficulty": null,
+    "source": "https://laocaitourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_chay_tam_an_sapa",
+    "name": "Nhà hàng Chay Tâm An Sa Pa",
+    "province_id": "lao_cai",
+    "type": "restaurant",
+    "lat": 22.3388,
+    "lon": 103.8425,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 85000,
+    "tags": [
+      "indoor",
+      "vegetarian-friendly",
+      "vegan",
+      "healthy-food",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://laocaitourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "pho_chua_bac_ha_co_lan",
+    "name": "Quán Phở Chua Bắc Hà Cô Lan",
+    "province_id": "lao_cai",
+    "type": "restaurant",
+    "lat": 22.5388,
+    "lon": 104.2895,
+    "opening_hours": {
+      "mon": "06:00-20:30",
+      "tue": "06:00-20:30",
+      "wed": "06:00-20:30",
+      "thu": "06:00-20:30",
+      "fri": "06:00-20:30",
+      "sat": "06:00-20:30",
+      "sun": "06:00-20:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 45000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "street-food",
+      "vietnamese-food"
+    ],
+    "difficulty": null,
+    "source": "https://laocaitourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "com_lam_ga_nuong_muong_lo",
+    "name": "Nhà hàng Ẩm thực Thái Mường Lò Nghĩa Lộ",
+    "province_id": "lao_cai",
+    "type": "restaurant",
+    "lat": 21.5992,
+    "lon": 104.5112,
+    "opening_hours": {
+      "mon": "07:00-21:30",
+      "tue": "07:00-21:30",
+      "wed": "07:00-21:30",
+      "thu": "07:00-21:30",
+      "fri": "07:00-21:30",
+      "sat": "07:00-21:30",
+      "sun": "07:00-21:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 140000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "grilled-food",
+      "specialty",
+      "family-dining"
+    ],
+    "difficulty": null,
+    "source": "https://yenbaitourism.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_com_ngon_mu_cang_chai",
+    "name": "Nhà hàng Sơn Tra Mù Cang Chải",
+    "province_id": "lao_cai",
+    "type": "restaurant",
+    "lat": 21.8482,
+    "lon": 104.0885,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 130000,
+    "tags": [
+      "indoor",
+      "vietnamese-food",
+      "local-food",
+      "dining",
+      "group-friendly"
+    ],
+    "difficulty": null,
+    "source": "https://yenbaitourism.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bac_ha_homestay_budget",
+    "name": "Bắc Hà Eco Homestay",
+    "province_id": "lao_cai",
+    "type": "lodging",
+    "lat": 22.5378,
+    "lon": 104.2875,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 260000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "accommodation",
+      "hostel",
+      "family-friendly"
+    ],
+    "difficulty": null,
+    "source": "https://laocaitourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nghia_lo_muong_lo_homestay",
+    "name": "Homestay Suối Khoáng Tú Lệ - Mù Cang Chải",
+    "province_id": "lao_cai",
+    "type": "lodging",
+    "lat": 21.7452,
+    "lon": 104.2945,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 240000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "accommodation",
+      "hostel",
+      "social"
+    ],
+    "difficulty": null,
+    "source": "https://yenbaitourism.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "benh_vien_da_khoa_sapa",
+    "name": "Bệnh viện Đa khoa thị xã Sa Pa",
+    "province_id": "lao_cai",
+    "type": "hospital",
+    "lat": 22.3396,
+    "lon": 103.8438,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 150000,
+    "tags": [
+      "indoor",
+      "healthcare",
+      "emergency",
+      "public-hospital",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://bvdksapa.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "vuon_co_bang_lang",
+    "name": "Vườn cò Bằng Lăng",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 10.2285,
+    "lon": 105.5562,
+    "opening_hours": {
+      "mon": "05:30-18:30",
+      "tue": "05:30-18:30",
+      "wed": "05:30-18:30",
+      "thu": "05:30-18:30",
+      "fri": "05:30-18:30",
+      "sat": "05:30-18:30",
+      "sun": "05:30-18:30"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "outdoor",
+      "nature",
+      "wildlife",
+      "ecological-tourism",
+      "photography"
+    ],
+    "difficulty": "easy",
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lang_du_lich_my_khanh",
+    "name": "Làng du lịch Mỹ Khánh",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 10.0022,
+    "lon": 105.7138,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 100000,
+    "tags": [
+      "outdoor",
+      "garden",
+      "recreation",
+      "family-friendly",
+      "local-food"
+    ],
+    "difficulty": "easy",
+    "source": "https://mykhanh.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "vuon_trai_cay_phong_dien",
+    "name": "Vườn trái cây Chín Hồng Phong Điền",
+    "province_id": "can_tho",
+    "type": "experience",
+    "lat": 9.9985,
+    "lon": 105.7082,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 50000,
+    "tags": [
+      "outdoor",
+      "farm",
+      "garden",
+      "local-food",
+      "ecological-tourism"
+    ],
+    "difficulty": "easy",
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lo_hu_tieu_cai_rang_sau_hoai",
+    "name": "Lò hủ tiếu truyền thống Sáu Hoài Cái Răng",
+    "province_id": "can_tho",
+    "type": "experience",
+    "lat": 10.0088,
+    "lon": 105.7385,
+    "opening_hours": {
+      "mon": "07:00-16:30",
+      "tue": "07:00-16:30",
+      "wed": "07:00-16:30",
+      "thu": "07:00-16:30",
+      "fri": "07:00-16:30",
+      "sat": "07:00-16:30",
+      "sun": "07:00-16:30"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 80000,
+    "tags": [
+      "indoor",
+      "craft",
+      "local-food",
+      "specialty",
+      "culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "pho_am_thuc_dem_ninh_kieu",
+    "name": "Phố ẩm thực đêm Ninh Kiều",
+    "province_id": "can_tho",
+    "type": "experience",
+    "lat": 10.0342,
+    "lon": 105.7892,
+    "opening_hours": {
+      "mon": "16:00-23:00",
+      "tue": "16:00-23:00",
+      "wed": "16:00-23:00",
+      "thu": "16:00-23:00",
+      "fri": "16:00-23:00",
+      "sat": "16:00-23:00",
+      "sun": "16:00-23:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "nightlife",
+      "walking-street",
+      "street-food",
+      "shopping"
+    ],
+    "difficulty": "easy",
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "chua_ong_can_tho",
+    "name": "Chùa Ông Cần Thơ",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 10.0322,
+    "lon": 105.786,
+    "opening_hours": {
+      "mon": "07:00-18:00",
+      "tue": "07:00-18:00",
+      "wed": "07:00-18:00",
+      "thu": "07:00-18:00",
+      "fri": "07:00-18:00",
+      "sat": "07:00-18:00",
+      "sun": "07:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 45,
+      "long": 75
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "temple",
+      "heritage",
+      "culture",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_qu%C3%A1n_Qu%E1%BA%A3ng_Tri%E1%BB%87u_(C%E1%BA%A7n_Th%C6%A1)",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Hội quán Quảng Triệu (Cần Thơ)"
+  },
+  {
+    "id": "chua_doi_soc_trang",
+    "name": "Chùa Dơi Sóc Trăng",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 9.57894,
+    "lon": 105.9722,
+    "opening_hours": {
+      "mon": "06:30-17:30",
+      "tue": "06:30-17:30",
+      "wed": "06:30-17:30",
+      "thu": "06:30-17:30",
+      "fri": "06:30-17:30",
+      "sat": "06:30-17:30",
+      "sun": "06:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 65,
+      "long": 105
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "spiritual",
+      "pagoda",
+      "wildlife",
+      "heritage"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_D%C6%A1i",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Dơi"
+  },
+  {
+    "id": "chua_dat_set_soc_trang",
+    "name": "Chùa Đất Sét (Bửu Sơn Tự) Sóc Trăng",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 9.6062,
+    "lon": 105.9675,
+    "opening_hours": {
+      "mon": "06:30-17:30",
+      "tue": "06:30-17:30",
+      "wed": "06:30-17:30",
+      "thu": "06:30-17:30",
+      "fri": "06:30-17:30",
+      "sat": "06:30-17:30",
+      "sun": "06:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 45,
+      "long": 75
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "pagoda",
+      "exhibition",
+      "culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_%C4%90%E1%BA%A5t_S%C3%A9t",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Đất Sét"
+  },
+  {
+    "id": "chua_som_rong_soc_trang",
+    "name": "Chùa Som Rong Sóc Trăng",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 9.6152,
+    "lon": 105.9845,
+    "opening_hours": {
+      "mon": "06:00-18:00",
+      "tue": "06:00-18:00",
+      "wed": "06:00-18:00",
+      "thu": "06:00-18:00",
+      "fri": "06:00-18:00",
+      "sat": "06:00-18:00",
+      "sun": "06:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 65,
+      "long": 105
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "spiritual",
+      "pagoda",
+      "architecture",
+      "photography"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Som_Rong",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Som Rong"
+  },
+  {
+    "id": "chua_chen_kieu_soc_trang",
+    "name": "Chùa Chén Kiểu (Chùa Sà Lôn) Sóc Trăng",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 9.5065,
+    "lon": 105.9325,
+    "opening_hours": {
+      "mon": "06:30-17:30",
+      "tue": "06:30-17:30",
+      "wed": "06:30-17:30",
+      "thu": "06:30-17:30",
+      "fri": "06:30-17:30",
+      "sat": "06:30-17:30",
+      "sun": "06:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 80
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "pagoda",
+      "craft",
+      "photography"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_S%C3%A0_L%C3%B4n",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Sà Lôn"
+  },
+  {
+    "id": "chua_khleang_soc_trang",
+    "name": "Chùa Khléang Sóc Trăng",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 9.61016,
+    "lon": 105.97679,
+    "opening_hours": {
+      "mon": "06:30-17:30",
+      "tue": "06:30-17:30",
+      "wed": "06:30-17:30",
+      "thu": "06:30-17:30",
+      "fri": "06:30-17:30",
+      "sat": "06:30-17:30",
+      "sun": "06:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 80
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "temple",
+      "history",
+      "ethnic-culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Khl%C3%A9ang",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Khléang"
+  },
+  {
+    "id": "khu_bao_ton_lung_ngoc_hoang",
+    "name": "Khu bảo tồn thiên nhiên Lung Ngọc Hoàng",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 9.7265,
+    "lon": 105.6915,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 150,
+      "long": 240
+    },
+    "price_vnd": 50000,
+    "tags": [
+      "outdoor",
+      "national-park",
+      "forest",
+      "wildlife",
+      "boat-tour",
+      "ecological-tourism"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Khu_b%E1%BA%A3o_t%E1%BB%93n_thi%C3%AAn_nhi%C3%AAn_Lung_Ng%E1%BB%8Dc_Ho%C3%A0ng",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Khu bảo tồn thiên nhiên Lung Ngọc Hoàng"
+  },
+  {
+    "id": "khu_du_lich_ho_be_vinh_chau",
+    "name": "Khu du lịch Biển Hồ Bể Vĩnh Châu",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 9.3243,
+    "lon": 106.04005,
+    "opening_hours": {
+      "mon": "06:00-18:30",
+      "tue": "06:00-18:30",
+      "wed": "06:00-18:30",
+      "thu": "06:00-18:30",
+      "fri": "06:00-18:30",
+      "sat": "06:00-18:30",
+      "sun": "06:00-18:30"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "beachfront",
+      "swimming",
+      "nature",
+      "quiet"
+    ],
+    "difficulty": "easy",
+    "source": "https://dulichsoctrang.org",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "dinh_binh_thuy_can_tho",
+    "name": "Đình Bình Thủy (Long Tuyền Cổ Miếu)",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 10.07225,
+    "lon": 105.75252,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 80
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "heritage",
+      "history",
+      "architecture",
+      "culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/%C4%90%C3%ACnh_B%C3%ACnh_Th%E1%BB%A7y",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Đình Bình Thủy"
+  },
+  {
+    "id": "den_tho_vua_hung_can_tho",
+    "name": "Đền thờ Vua Hùng Thành phố Cần Thơ",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 10.0676,
+    "lon": 105.7317,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 65,
+      "long": 105
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "temple",
+      "history",
+      "architecture",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%81n_th%E1%BB%9D_Vua_H%C3%B9ng_(C%E1%BA%A7n_Th%C6%A1)",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Đền thờ Vua Hùng (Cần Thơ)"
+  },
+  {
+    "id": "cau_di_bo_ninh_kieu",
+    "name": "Cầu đi bộ Ninh Kiều Cần Thơ",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 10.0352,
+    "lon": 105.7905,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": {
+      "short": 45,
+      "long": 75
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "viewpoint",
+      "photography",
+      "romantic",
+      "nightlife",
+      "pet-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "chua_munir_ansay_can_tho",
+    "name": "Chùa Khmer Munir Ansay Cần Thơ",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 10.0365,
+    "lon": 105.7815,
+    "opening_hours": {
+      "mon": "06:30-17:30",
+      "tue": "06:30-17:30",
+      "wed": "06:30-17:30",
+      "thu": "06:30-17:30",
+      "fri": "06:30-17:30",
+      "sat": "06:30-17:30",
+      "sun": "06:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 45,
+      "long": 75
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "pagoda",
+      "ethnic-culture",
+      "quiet"
+    ],
+    "difficulty": "easy",
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "vuon_cacao_muoi_cuong",
+    "name": "Vườn Ca cao Mười Cương Phong Điền",
+    "province_id": "can_tho",
+    "type": "experience",
+    "lat": 9.9852,
+    "lon": 105.6725,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 100000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "farm",
+      "local-food",
+      "specialty",
+      "craft"
+    ],
+    "difficulty": "easy",
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "cheo_xuong_phong_dien",
+    "name": "Chèo xuồng ba lá rạch dừa nước Phong Điền",
+    "province_id": "can_tho",
+    "type": "experience",
+    "lat": 9.9922,
+    "lon": 105.6645,
+    "opening_hours": {
+      "mon": "07:00-16:30",
+      "tue": "07:00-16:30",
+      "wed": "07:00-16:30",
+      "thu": "07:00-16:30",
+      "fri": "07:00-16:30",
+      "sat": "07:00-16:30",
+      "sun": "07:00-16:30"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 180000,
+    "tags": [
+      "outdoor",
+      "boat-tour",
+      "stream",
+      "scenic",
+      "romantic"
+    ],
+    "difficulty": "easy",
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "du_thuyen_song_hau_ninh_kieu",
+    "name": "Du thuyền ngắm hoàng hôn Sông Hậu",
+    "province_id": "can_tho",
+    "type": "experience",
+    "lat": 10.0308,
+    "lon": 105.7896,
+    "opening_hours": {
+      "mon": "16:30-21:30",
+      "tue": "16:30-21:30",
+      "wed": "16:30-21:30",
+      "thu": "16:30-21:30",
+      "fri": "16:30-21:30",
+      "sat": "16:30-21:30",
+      "sun": "16:30-21:30"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 120
+    },
+    "price_vnd": 220000,
+    "tags": [
+      "outdoor",
+      "cruise",
+      "dining",
+      "scenic",
+      "entertainment"
+    ],
+    "difficulty": "easy",
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "khu_nghi_duong_cantho_eco_resort",
+    "name": "Khu du lịch sinh thái Cantho Eco Resort",
+    "province_id": "can_tho",
+    "type": "experience",
+    "lat": 9.9742,
+    "lon": 105.6895,
+    "opening_hours": {
+      "mon": "07:30-18:00",
+      "tue": "07:30-18:00",
+      "wed": "07:30-18:00",
+      "thu": "07:30-18:00",
+      "fri": "07:30-18:00",
+      "sat": "07:30-18:00",
+      "sun": "07:30-18:00"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 120000,
+    "tags": [
+      "outdoor",
+      "eco-resort",
+      "wellness",
+      "relaxation",
+      "swimming",
+      "family-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://canthoecoresort.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "spa_nghi_duong_con_au",
+    "name": "Khu nghỉ dưỡng sinh thái & Spa Cồn Ấu Cần Thơ",
+    "province_id": "can_tho",
+    "type": "experience",
+    "lat": 10.0442,
+    "lon": 105.7988,
+    "opening_hours": {
+      "mon": "08:00-20:00",
+      "tue": "08:00-20:00",
+      "wed": "08:00-20:00",
+      "thu": "08:00-20:00",
+      "fri": "08:00-20:00",
+      "sat": "08:00-20:00",
+      "sun": "08:00-20:00"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 150
+    },
+    "price_vnd": 350000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "wellness",
+      "spa",
+      "eco-resort",
+      "quiet"
+    ],
+    "difficulty": "easy",
+    "source": "https://azerai.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lang_nghe_banh_pia_vung_thom",
+    "name": "Làng nghề Bánh Pía Vũng Thơm Sóc Trăng",
+    "province_id": "can_tho",
+    "type": "experience",
+    "lat": 9.6195,
+    "lon": 105.9515,
+    "opening_hours": {
+      "mon": "07:30-17:30",
+      "tue": "07:30-17:30",
+      "wed": "07:30-17:30",
+      "thu": "07:30-17:30",
+      "fri": "07:30-17:30",
+      "sat": "07:30-17:30",
+      "sun": "07:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 50000,
+    "tags": [
+      "indoor",
+      "craft",
+      "shopping",
+      "local-food",
+      "specialty"
+    ],
+    "difficulty": "easy",
+    "source": "https://dulichsoctrang.org",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "cong_vien_song_hau_cau_can_tho",
+    "name": "Công viên Sông Hậu & Ngắm Cầu Cần Thơ",
+    "province_id": "can_tho",
+    "type": "attraction",
+    "lat": 10.0492,
+    "lon": 105.7928,
+    "opening_hours": {
+      "mon": "05:00-22:00",
+      "tue": "05:00-22:00",
+      "wed": "05:00-22:00",
+      "thu": "05:00-22:00",
+      "fri": "05:00-22:00",
+      "sat": "05:00-22:00",
+      "sun": "05:00-22:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "park",
+      "viewpoint",
+      "photography",
+      "pet-friendly",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_C%E1%BA%A7n_Th%C6%A1",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Cầu Cần Thơ"
+  },
+  {
+    "id": "lau_mam_da_ly_can_tho",
+    "name": "Quán Lẩu Mắm Dạ Lý Cần Thơ",
+    "province_id": "can_tho",
+    "type": "restaurant",
+    "lat": 10.0235,
+    "lon": 105.7745,
+    "opening_hours": {
+      "mon": "10:00-21:30",
+      "tue": "10:00-21:30",
+      "wed": "10:00-21:30",
+      "thu": "10:00-21:30",
+      "fri": "10:00-21:30",
+      "sat": "10:00-21:30",
+      "sun": "10:00-21:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 220000,
+    "tags": [
+      "indoor",
+      "hotpot",
+      "local-food",
+      "specialty",
+      "vietnamese-food",
+      "family-dining"
+    ],
+    "difficulty": null,
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "banh_xeo_muoi_xiem_can_tho",
+    "name": "Bánh Xèo Mười Xiềm Cần Thơ",
+    "province_id": "can_tho",
+    "type": "restaurant",
+    "lat": 10.0498,
+    "lon": 105.7535,
+    "opening_hours": {
+      "mon": "07:00-21:30",
+      "tue": "07:00-21:30",
+      "wed": "07:00-21:30",
+      "thu": "07:00-21:30",
+      "fri": "07:00-21:30",
+      "sat": "07:00-21:30",
+      "sun": "07:00-21:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 95000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "vietnamese-food",
+      "family-dining"
+    ],
+    "difficulty": null,
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "hu_tieu_sau_hoai_ninh_kieu",
+    "name": "Quán Hủ Tiếu Sáu Hoài Ninh Kiều",
+    "province_id": "can_tho",
+    "type": "restaurant",
+    "lat": 10.0368,
+    "lon": 105.7795,
+    "opening_hours": {
+      "mon": "06:00-21:00",
+      "tue": "06:00-21:00",
+      "wed": "06:00-21:00",
+      "thu": "06:00-21:00",
+      "fri": "06:00-21:00",
+      "sat": "06:00-21:00",
+      "sun": "06:00-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 50000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "street-food",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_chay_bach_thao_ct",
+    "name": "Nhà hàng Chay Bách Thảo Ninh Kiều",
+    "province_id": "can_tho",
+    "type": "restaurant",
+    "lat": 10.0382,
+    "lon": 105.7808,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 75000,
+    "tags": [
+      "indoor",
+      "vegetarian-friendly",
+      "vegan",
+      "healthy-food",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "com_tam_de_tham_can_tho",
+    "name": "Quán Cơm Tấm Đề Thám Cần Thơ",
+    "province_id": "can_tho",
+    "type": "restaurant",
+    "lat": 10.0312,
+    "lon": 105.7815,
+    "opening_hours": {
+      "mon": "06:00-21:00",
+      "tue": "06:00-21:00",
+      "wed": "06:00-21:00",
+      "thu": "06:00-21:00",
+      "fri": "06:00-21:00",
+      "sat": "06:00-21:00",
+      "sun": "06:00-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 55000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "grilled-meat",
+      "street-food",
+      "vietnamese-food"
+    ],
+    "difficulty": null,
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bun_nuoc_leo_cay_nhan_st",
+    "name": "Quán Bún Nước Lèo Cây Nhãn Sóc Trăng",
+    "province_id": "can_tho",
+    "type": "restaurant",
+    "lat": 9.6052,
+    "lon": 105.9735,
+    "opening_hours": {
+      "mon": "06:00-20:30",
+      "tue": "06:00-20:30",
+      "wed": "06:00-20:30",
+      "thu": "06:00-20:30",
+      "fri": "06:00-20:30",
+      "sat": "06:00-20:30",
+      "sun": "06:00-20:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 45000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "street-food",
+      "vietnamese-food"
+    ],
+    "difficulty": null,
+    "source": "https://dulichsoctrang.org",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bun_goi_da_my_xuyen_st",
+    "name": "Quán Bún Gỏi Dà Sóc Trăng",
+    "province_id": "can_tho",
+    "type": "restaurant",
+    "lat": 9.6028,
+    "lon": 105.9718,
+    "opening_hours": {
+      "mon": "07:00-21:00",
+      "tue": "07:00-21:00",
+      "wed": "07:00-21:00",
+      "thu": "07:00-21:00",
+      "fri": "07:00-21:00",
+      "sat": "07:00-21:00",
+      "sun": "07:00-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 50000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://dulichsoctrang.org",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_huong_que_soc_trang",
+    "name": "Nhà hàng Cơm Quê Hương Việt Sóc Trăng",
+    "province_id": "can_tho",
+    "type": "restaurant",
+    "lat": 9.5992,
+    "lon": 105.9685,
+    "opening_hours": {
+      "mon": "09:30-21:30",
+      "tue": "09:30-21:30",
+      "wed": "09:30-21:30",
+      "thu": "09:30-21:30",
+      "fri": "09:30-21:30",
+      "sat": "09:30-21:30",
+      "sun": "09:30-21:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 140000,
+    "tags": [
+      "indoor",
+      "vietnamese-food",
+      "family-dining",
+      "group-friendly",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://dulichsoctrang.org",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "winter_spring_homestay_can_tho",
+    "name": "Winter Spring Homestay Cần Thơ",
+    "province_id": "can_tho",
+    "type": "lodging",
+    "lat": 10.0318,
+    "lon": 105.7825,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 250000,
+    "tags": [
+      "indoor",
+      "accommodation",
+      "hostel",
+      "social",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://canthotourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "mekong_rustic_can_tho",
+    "name": "Mekong Rustic Cần Thơ Phong Điền",
+    "province_id": "can_tho",
+    "type": "lodging",
+    "lat": 9.9958,
+    "lon": 105.6815,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 980000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "accommodation",
+      "eco-resort",
+      "garden",
+      "family-friendly"
+    ],
+    "difficulty": null,
+    "source": "https://mekongrustic.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "benh_vien_da_khoa_soc_trang",
+    "name": "Bệnh viện Đa khoa tỉnh Sóc Trăng",
+    "province_id": "can_tho",
+    "type": "hospital",
+    "lat": 9.596,
+    "lon": 105.9665,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 150000,
+    "tags": [
+      "indoor",
+      "healthcare",
+      "emergency",
+      "public-hospital",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://benhviendakhoasoctrang.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "mui_ca_mau_gps_0001",
+    "name": "Cột mốc tọa độ Quốc gia Mũi Cà Mau",
+    "province_id": "ca_mau",
+    "type": "attraction",
+    "lat": 8.63167,
+    "lon": 104.7165,
+    "opening_hours": {
+      "mon": "06:30-18:00",
+      "tue": "06:30-18:00",
+      "wed": "06:30-18:00",
+      "thu": "06:30-18:00",
+      "fri": "06:30-18:00",
+      "sat": "06:30-18:00",
+      "sun": "06:30-18:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "outdoor",
+      "nature",
+      "viewpoint",
+      "photography",
+      "heritage",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/M%C5%A9i_C%C3%A0_Mau",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Mũi Cà Mau"
+  },
+  {
+    "id": "vuon_quoc_gia_mui_ca_mau",
+    "name": "Vườn Quốc gia Mũi Cà Mau",
+    "province_id": "ca_mau",
+    "type": "attraction",
+    "lat": 8.675,
+    "lon": 104.79167,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 150,
+      "long": 240
+    },
+    "price_vnd": 50000,
+    "tags": [
+      "outdoor",
+      "national-park",
+      "forest",
+      "wildlife",
+      "ecological-tourism"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_M%C5%A9i_C%C3%A0_Mau",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Vườn quốc gia Mũi Cà Mau"
+  },
+  {
+    "id": "vuon_quoc_gia_u_minh_ha",
+    "name": "Vườn Quốc gia U Minh Hạ",
+    "province_id": "ca_mau",
+    "type": "attraction",
+    "lat": 9.25139,
+    "lon": 104.94528,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 150,
+      "long": 240
+    },
+    "price_vnd": 40000,
+    "tags": [
+      "outdoor",
+      "national-park",
+      "forest",
+      "boat-tour",
+      "nature"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_U_Minh_H%E1%BA%A1",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Vườn quốc gia U Minh Hạ"
+  },
+  {
+    "id": "bai_bien_khai_long",
+    "name": "Bãi biển Khai Long Đất Mũi",
+    "province_id": "ca_mau",
+    "type": "attraction",
+    "lat": 8.6185,
+    "lon": 104.7625,
+    "opening_hours": {
+      "mon": "06:00-18:30",
+      "tue": "06:00-18:30",
+      "wed": "06:00-18:30",
+      "thu": "06:00-18:30",
+      "fri": "06:00-18:30",
+      "sat": "06:00-18:30",
+      "sun": "06:00-18:30"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "beachfront",
+      "swimming",
+      "quiet"
+    ],
+    "difficulty": "easy",
+    "source": "https://camautourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "hon_da_bac_ca_mau",
+    "name": "Hòn Đá Bạc Cà Mau",
+    "province_id": "ca_mau",
+    "type": "attraction",
+    "lat": 9.1815,
+    "lon": 104.8098,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "outdoor",
+      "island",
+      "beach",
+      "nature",
+      "history"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/H%C3%B2n_%C4%90%C3%A1_B%E1%BA%A1c",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Hòn Đá Bạc"
+  },
+  {
+    "id": "nha_cong_tu_bac_lieu",
+    "name": "Nhà Công tử Bạc Liêu",
+    "province_id": "ca_mau",
+    "type": "attraction",
+    "lat": 9.2882,
+    "lon": 105.7248,
+    "opening_hours": {
+      "mon": "07:30-17:30",
+      "tue": "07:30-17:30",
+      "wed": "07:30-17:30",
+      "thu": "07:30-17:30",
+      "fri": "07:30-17:30",
+      "sat": "07:30-17:30",
+      "sun": "07:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 45000,
+    "tags": [
+      "indoor",
+      "heritage",
+      "architecture",
+      "history",
+      "culture",
+      "museum"
+    ],
+    "difficulty": "easy",
+    "source": "https://dulichbaclieu.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "dien_gio_bac_lieu",
+    "name": "Cánh đồng Điện gió Bạc Liêu",
+    "province_id": "ca_mau",
+    "type": "attraction",
+    "lat": 9.2315,
+    "lon": 105.7885,
+    "opening_hours": {
+      "mon": "06:30-18:00",
+      "tue": "06:30-18:00",
+      "wed": "06:30-18:00",
+      "thu": "06:30-18:00",
+      "fri": "06:30-18:00",
+      "sat": "06:30-18:00",
+      "sun": "06:30-18:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "outdoor",
+      "viewpoint",
+      "photography",
+      "scenic",
+      "romantic"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Nh%C3%A0_m%C3%A1y_%C4%91i%E1%BB%87n_gi%C3%B3_B%E1%BA%A1c_Li%C3%AAu",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Nhà máy điện gió Bạc Liêu"
+  },
+  {
+    "id": "quan_am_phat_dai_bac_lieu",
+    "name": "Quan Âm Phật Đài (Mẹ Nam Hải) Bạc Liêu",
+    "province_id": "ca_mau",
+    "type": "attraction",
+    "lat": 9.2058,
+    "lon": 105.7362,
+    "opening_hours": {
+      "mon": "05:30-19:00",
+      "tue": "05:30-19:00",
+      "wed": "05:30-19:00",
+      "thu": "05:30-19:00",
+      "fri": "05:30-19:00",
+      "sat": "05:30-19:00",
+      "sun": "05:30-19:00"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "spiritual",
+      "pagoda",
+      "temple",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Quan_%C3%82m_Ph%E1%BA%ADt_%C4%90%C3%A0i_(B%E1%BA%A1c_Li%C3%AAu)",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Quan Âm Phật Đài (Bạc Liêu)"
+  },
+  {
+    "id": "chua_xiem_can_bac_lieu",
+    "name": "Chùa Xiêm Cán Bạc Liêu",
+    "province_id": "ca_mau",
+    "type": "attraction",
+    "lat": 9.2253,
+    "lon": 105.7773,
+    "opening_hours": {
+      "mon": "06:30-17:30",
+      "tue": "06:30-17:30",
+      "wed": "06:30-17:30",
+      "thu": "06:30-17:30",
+      "fri": "06:30-17:30",
+      "sat": "06:30-17:30",
+      "sun": "06:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 80
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "spiritual",
+      "pagoda",
+      "ethnic-culture",
+      "architecture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Xi%C3%AAm_C%C3%A1n",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Xiêm Cán"
+  },
+  {
+    "id": "khu_luu_niem_cao_van_lau",
+    "name": "Khu lưu niệm Nghệ thuật Đờn ca tài tử & Cao Văn Lầu",
+    "province_id": "ca_mau",
+    "type": "attraction",
+    "lat": 9.2775,
+    "lon": 105.7222,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "indoor",
+      "museum",
+      "culture",
+      "heritage",
+      "education",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://dulichbaclieu.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "vuon_chim_bac_lieu",
+    "name": "Vườn chim Bạc Liêu",
+    "province_id": "ca_mau",
+    "type": "attraction",
+    "lat": 9.24247,
+    "lon": 105.71789,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "outdoor",
+      "nature",
+      "wildlife",
+      "forest",
+      "quiet"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_chim_B%E1%BA%A1c_Li%C3%AAu",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Vườn chim Bạc Liêu"
+  },
+  {
+    "id": "nha_tho_tac_say_gia_rai",
+    "name": "Nhà thờ Tắc Sậy Bạc Liêu",
+    "province_id": "ca_mau",
+    "type": "attraction",
+    "lat": 9.2448,
+    "lon": 105.4512,
+    "opening_hours": {
+      "mon": "05:30-19:30",
+      "tue": "05:30-19:30",
+      "wed": "05:30-19:30",
+      "thu": "05:30-19:30",
+      "fri": "05:30-19:30",
+      "sat": "05:30-19:30",
+      "sun": "05:30-19:30"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 80
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "architecture",
+      "culture",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://dulichbaclieu.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "xuong_may_rung_duoc_nam_can",
+    "name": "Xuồng máy xuyên rừng đước Năm Căn - Đất Mũi",
+    "province_id": "ca_mau",
+    "type": "experience",
+    "lat": 8.7585,
+    "lon": 105.0045,
+    "opening_hours": {
+      "mon": "07:30-16:30",
+      "tue": "07:30-16:30",
+      "wed": "07:30-16:30",
+      "thu": "07:30-16:30",
+      "fri": "07:30-16:30",
+      "sat": "07:30-16:30",
+      "sun": "07:30-16:30"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 350000,
+    "tags": [
+      "outdoor",
+      "boat-tour",
+      "adventure",
+      "forest",
+      "ecological-tourism"
+    ],
+    "difficulty": "easy",
+    "source": "https://camautourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "vuong_tom_sinh_thai_rach_goc",
+    "name": "Trải nghiệm vuông tôm cua sinh thái Rạch Gốc",
+    "province_id": "ca_mau",
+    "type": "experience",
+    "lat": 8.6512,
+    "lon": 104.8895,
+    "opening_hours": {
+      "mon": "07:30-16:30",
+      "tue": "07:30-16:30",
+      "wed": "07:30-16:30",
+      "thu": "07:30-16:30",
+      "fri": "07:30-16:30",
+      "sat": "07:30-16:30",
+      "sun": "07:30-16:30"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 150
+    },
+    "price_vnd": 240000,
+    "tags": [
+      "outdoor",
+      "farm",
+      "local-food",
+      "seafood",
+      "family-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://camautourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "khu_du_lich_sinh_thai_song_trem",
+    "name": "Khu du lịch sinh thái Sông Trẹm U Minh",
+    "province_id": "ca_mau",
+    "type": "experience",
+    "lat": 9.3315,
+    "lon": 104.9895,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 80000,
+    "tags": [
+      "outdoor",
+      "eco-resort",
+      "wellness",
+      "relaxation",
+      "forest",
+      "local-food"
+    ],
+    "difficulty": "easy",
+    "source": "https://camautourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "khu_du_lich_sinh_thai_nha_mat",
+    "name": "Khu du lịch sinh thái nghỉ dưỡng Nhà Mát Bạc Liêu",
+    "province_id": "ca_mau",
+    "type": "experience",
+    "lat": 9.2112,
+    "lon": 105.7395,
+    "opening_hours": {
+      "mon": "07:30-18:00",
+      "tue": "07:30-18:00",
+      "wed": "07:30-18:00",
+      "thu": "07:30-18:00",
+      "fri": "07:30-18:00",
+      "sat": "07:30-18:00",
+      "sun": "07:30-18:00"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 100000,
+    "tags": [
+      "outdoor",
+      "wellness",
+      "relaxation",
+      "water-park",
+      "recreation"
+    ],
+    "difficulty": "easy",
+    "source": "https://dulichbaclieu.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_cua_hoang_ho_cm",
+    "name": "Nhà hàng Cua Năm Căn Hoàng Hổ",
+    "province_id": "ca_mau",
+    "type": "restaurant",
+    "lat": 9.1818,
+    "lon": 105.1562,
+    "opening_hours": {
+      "mon": "10:00-22:30",
+      "tue": "10:00-22:30",
+      "wed": "10:00-22:30",
+      "thu": "10:00-22:30",
+      "fri": "10:00-22:30",
+      "sat": "10:00-22:30",
+      "sun": "10:00-22:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 320000,
+    "tags": [
+      "indoor",
+      "seafood",
+      "specialty",
+      "local-food",
+      "family-dining",
+      "group-friendly"
+    ],
+    "difficulty": null,
+    "source": "https://camautourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_hai_san_dat_mui",
+    "name": "Nhà hàng Hải sản Biển Nhớ Đất Mũi",
+    "province_id": "ca_mau",
+    "type": "restaurant",
+    "lat": 8.6342,
+    "lon": 104.7215,
+    "opening_hours": {
+      "mon": "08:30-21:00",
+      "tue": "08:30-21:00",
+      "wed": "08:30-21:00",
+      "thu": "08:30-21:00",
+      "fri": "08:30-21:00",
+      "sat": "08:30-21:00",
+      "sun": "08:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 250000,
+    "tags": [
+      "outdoor",
+      "seafood",
+      "grilled-food",
+      "local-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://camautourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_chay_sen_vang_p5",
+    "name": "Nhà hàng Chay Sen Vàng Phường 5",
+    "province_id": "ca_mau",
+    "type": "restaurant",
+    "lat": 9.1782,
+    "lon": 105.1538,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 75000,
+    "tags": [
+      "indoor",
+      "vegetarian-friendly",
+      "vegan",
+      "healthy-food",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://camautourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "banh_xeo_a_mat_bac_lieu",
+    "name": "Quán Bánh Xèo A Mật Bạc Liêu",
+    "province_id": "ca_mau",
+    "type": "restaurant",
+    "lat": 9.2268,
+    "lon": 105.7625,
+    "opening_hours": {
+      "mon": "07:00-21:00",
+      "tue": "07:00-21:00",
+      "wed": "07:00-21:00",
+      "thu": "07:00-21:00",
+      "fri": "07:00-21:00",
+      "sat": "07:00-21:00",
+      "sun": "07:00-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 90000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "local-food",
+      "specialty",
+      "vietnamese-food"
+    ],
+    "difficulty": null,
+    "source": "https://dulichbaclieu.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bun_nuoc_leo_co_nam_bac_lieu",
+    "name": "Quán Bún Nước Lèo Cô Năm Bạc Liêu",
+    "province_id": "ca_mau",
+    "type": "restaurant",
+    "lat": 9.2865,
+    "lon": 105.7195,
+    "opening_hours": {
+      "mon": "06:00-20:30",
+      "tue": "06:00-20:30",
+      "wed": "06:00-20:30",
+      "thu": "06:00-20:30",
+      "fri": "06:00-20:30",
+      "sat": "06:00-20:30",
+      "sun": "06:00-20:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 45000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "street-food",
+      "vietnamese-food"
+    ],
+    "difficulty": null,
+    "source": "https://dulichbaclieu.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "com_que_tran_hung_dao_cm",
+    "name": "Quán Cơm Quê Trần Hưng Đạo",
+    "province_id": "ca_mau",
+    "type": "restaurant",
+    "lat": 9.1748,
+    "lon": 105.1462,
+    "opening_hours": {
+      "mon": "06:30-21:30",
+      "tue": "06:30-21:30",
+      "wed": "06:30-21:30",
+      "thu": "06:30-21:30",
+      "fri": "06:30-21:30",
+      "sat": "06:30-21:30",
+      "sun": "06:30-21:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 95000,
+    "tags": [
+      "indoor",
+      "vietnamese-food",
+      "local-food",
+      "family-dining",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://camautourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_nghi_sinh_thai_dat_mui",
+    "name": "Homestay Rừng Đước Đất Mũi Cà Mau",
+    "province_id": "ca_mau",
+    "type": "lodging",
+    "lat": 8.6452,
+    "lon": 104.7855,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 250000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "accommodation",
+      "hostel",
+      "eco-resort"
+    ],
+    "difficulty": null,
+    "source": "https://camautourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "khach_san_sai_gon_bac_lieu",
+    "name": "Khách sạn Sài Gòn - Bạc Liêu",
+    "province_id": "ca_mau",
+    "type": "lodging",
+    "lat": 9.2908,
+    "lon": 105.7265,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 880000,
+    "tags": [
+      "indoor",
+      "accommodation",
+      "hotel",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://dulichbaclieu.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "benh_vien_da_khoa_bac_lieu",
+    "name": "Bệnh viện Đa khoa tỉnh Bạc Liêu",
+    "province_id": "ca_mau",
+    "type": "hospital",
+    "lat": 9.2842,
+    "lon": 105.7288,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 150000,
+    "tags": [
+      "indoor",
+      "healthcare",
+      "emergency",
+      "public-hospital",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://bvdkbaclieu.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "cua_hang_dac_san_dat_mui",
+    "name": "Cửa hàng Đặc sản Đất Mũi Cà Mau",
+    "province_id": "ca_mau",
+    "type": "shop",
+    "lat": 9.1795,
+    "lon": 105.146,
+    "opening_hours": {
+      "mon": "07:30-21:00",
+      "tue": "07:30-21:00",
+      "wed": "07:30-21:00",
+      "thu": "07:30-21:00",
+      "fri": "07:30-21:00",
+      "sat": "07:30-21:00",
+      "sun": "07:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 120000,
+    "tags": [
+      "indoor",
+      "shopping",
+      "specialty",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://camautourism.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "chua_tien_chau_vinh_long",
+    "name": "Chùa Tiên Châu Vĩnh Long",
+    "province_id": "vinh_long",
+    "type": "attraction",
+    "lat": 10.2612,
+    "lon": 105.9768,
+    "opening_hours": {
+      "mon": "06:30-17:30",
+      "tue": "06:30-17:30",
+      "wed": "06:30-17:30",
+      "thu": "06:30-17:30",
+      "fri": "06:30-17:30",
+      "sat": "06:30-17:30",
+      "sun": "06:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 80
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "pagoda",
+      "heritage",
+      "culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Ti%C3%AAn_Ch%C3%A2u",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Tiên Châu"
+  },
+  {
+    "id": "van_thanh_mieu_vinh_long",
+    "name": "Văn Thánh Miếu Vĩnh Long",
+    "province_id": "vinh_long",
+    "type": "attraction",
+    "lat": 10.2465,
+    "lon": 105.9845,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "spiritual",
+      "temple",
+      "history",
+      "heritage",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/V%C4%83n_Th%C3%A1nh_Mi%E1%BA%BFu_V%C4%A9nh_Long",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Văn Thánh Miếu Vĩnh Long"
+  },
+  {
+    "id": "vuon_trai_cay_cu_lao_an_binh",
+    "name": "Vườn trái cây Cù lao An Bình",
+    "province_id": "vinh_long",
+    "type": "experience",
+    "lat": 10.29375,
+    "lon": 105.98214,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 80000,
+    "tags": [
+      "outdoor",
+      "farm",
+      "garden",
+      "local-food",
+      "boat-tour",
+      "ecological-tourism"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/C%C3%B9_lao_An_B%C3%ACnh",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Cù lao An Bình"
+  },
+  {
+    "id": "lang_gach_gom_mang_thit",
+    "name": "Làng gạch gốm đỏ Mang Thít",
+    "province_id": "vinh_long",
+    "type": "experience",
+    "lat": 10.2145,
+    "lon": 106.0715,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "outdoor",
+      "craft",
+      "heritage",
+      "shopping",
+      "photography"
+    ],
+    "difficulty": "easy",
+    "source": "https://vinhlongtourist.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_co_cai_cuong",
+    "name": "Nhà cổ Cai Cường Cù lao An Bình",
+    "province_id": "vinh_long",
+    "type": "attraction",
+    "lat": 10.2815,
+    "lon": 105.9912,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 80
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "indoor",
+      "heritage",
+      "architecture",
+      "history",
+      "culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vinhlongtourist.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "khu_du_lich_vinh_sang",
+    "name": "Khu du lịch Vinh Sang",
+    "province_id": "vinh_long",
+    "type": "attraction",
+    "lat": 10.2645,
+    "lon": 105.9785,
+    "opening_hours": {
+      "mon": "07:30-17:30",
+      "tue": "07:30-17:30",
+      "wed": "07:30-17:30",
+      "thu": "07:30-17:30",
+      "fri": "07:30-17:30",
+      "sat": "07:30-17:30",
+      "sun": "07:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 70000,
+    "tags": [
+      "outdoor",
+      "animal-farm",
+      "recreation",
+      "family-friendly",
+      "group-activity"
+    ],
+    "difficulty": "easy",
+    "source": "https://vinhsang.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "con_phung_ben_tre",
+    "name": "Khu du lịch Cồn Phụng Bến Tre",
+    "province_id": "vinh_long",
+    "type": "attraction",
+    "lat": 10.33331,
+    "lon": 106.3565,
+    "opening_hours": {
+      "mon": "07:30-17:30",
+      "tue": "07:30-17:30",
+      "wed": "07:30-17:30",
+      "thu": "07:30-17:30",
+      "fri": "07:30-17:30",
+      "sat": "07:30-17:30",
+      "sun": "07:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 50000,
+    "tags": [
+      "outdoor",
+      "island",
+      "boat-tour",
+      "nature",
+      "recreation"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/C%E1%BB%93n_Ph%E1%BB%A5ng",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Cồn Phụng"
+  },
+  {
+    "id": "lang_nghe_keo_dua_ben_tre",
+    "name": "Làng nghề Kẹo dừa thủ công Bến Tre",
+    "province_id": "vinh_long",
+    "type": "experience",
+    "lat": 10.2425,
+    "lon": 106.3865,
+    "opening_hours": {
+      "mon": "07:30-17:30",
+      "tue": "07:30-17:30",
+      "wed": "07:30-17:30",
+      "thu": "07:30-17:30",
+      "fri": "07:30-17:30",
+      "sat": "07:30-17:30",
+      "sun": "07:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 50000,
+    "tags": [
+      "indoor",
+      "craft",
+      "local-food",
+      "specialty",
+      "shopping",
+      "culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://dulichbentre.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "cheo_xuong_kenh_dua_ben_tre",
+    "name": "Chèo xuồng ba lá kênh dừa nước Bến Tre",
+    "province_id": "vinh_long",
+    "type": "experience",
+    "lat": 10.2285,
+    "lon": 106.3945,
+    "opening_hours": {
+      "mon": "07:30-16:30",
+      "tue": "07:30-16:30",
+      "wed": "07:30-16:30",
+      "thu": "07:30-16:30",
+      "fri": "07:30-16:30",
+      "sat": "07:30-16:30",
+      "sun": "07:30-16:30"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 160000,
+    "tags": [
+      "outdoor",
+      "boat-tour",
+      "stream",
+      "scenic",
+      "romantic"
+    ],
+    "difficulty": "easy",
+    "source": "https://dulichbentre.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "san_chim_vam_ho",
+    "name": "Sân chim Vàm Hồ Ba Tri",
+    "province_id": "vinh_long",
+    "type": "attraction",
+    "lat": 10.0415,
+    "lon": 106.5885,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "outdoor",
+      "nature",
+      "forest",
+      "wildlife",
+      "ecological-tourism"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/S%C3%A2n_chim_V%C3%A0m_H%E1%BB%93",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Sân chim Vàm Hồ"
+  },
+  {
+    "id": "vuon_trai_cay_cai_mon",
+    "name": "Làng hoa & Vườn trái cây Cái Mơn",
+    "province_id": "vinh_long",
+    "type": "attraction",
+    "lat": 10.2285,
+    "lon": 106.1565,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 40000,
+    "tags": [
+      "outdoor",
+      "flower-garden",
+      "farm",
+      "garden",
+      "photography"
+    ],
+    "difficulty": "easy",
+    "source": "https://dulichbentre.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "ao_ba_om_tra_vinh",
+    "name": "Ao Bà Om Trà Vinh",
+    "province_id": "vinh_long",
+    "type": "attraction",
+    "lat": 9.9182,
+    "lon": 106.3065,
+    "opening_hours": {
+      "mon": "05:30-20:00",
+      "tue": "05:30-20:00",
+      "wed": "05:30-20:00",
+      "thu": "05:30-20:00",
+      "fri": "05:30-20:00",
+      "sat": "05:30-20:00",
+      "sun": "05:30-20:00"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "lake",
+      "lake-view",
+      "nature",
+      "quiet",
+      "pet-friendly",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ao_B%C3%A0_Om",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Ao Bà Om"
+  },
+  {
+    "id": "chua_ang_tra_vinh",
+    "name": "Chùa Âng Trà Vinh",
+    "province_id": "vinh_long",
+    "type": "attraction",
+    "lat": 9.9165,
+    "lon": 106.3095,
+    "opening_hours": {
+      "mon": "06:30-17:30",
+      "tue": "06:30-17:30",
+      "wed": "06:30-17:30",
+      "thu": "06:30-17:30",
+      "fri": "06:30-17:30",
+      "sat": "06:30-17:30",
+      "sun": "06:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 80
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "spiritual",
+      "pagoda",
+      "ethnic-culture",
+      "architecture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_%C3%82ng",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Âng"
+  },
+  {
+    "id": "chua_hang_tra_vinh",
+    "name": "Chùa Hang (Kompong Chray) Trà Vinh",
+    "province_id": "vinh_long",
+    "type": "attraction",
+    "lat": 9.8925,
+    "lon": 106.3415,
+    "opening_hours": {
+      "mon": "06:30-17:30",
+      "tue": "06:30-17:30",
+      "wed": "06:30-17:30",
+      "thu": "06:30-17:30",
+      "fri": "06:30-17:30",
+      "sat": "06:30-17:30",
+      "sun": "06:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "pagoda",
+      "craft",
+      "wildlife"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Hang_(Tr%C3%A0_Vinh)",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Hang (Trà Vinh)"
+  },
+  {
+    "id": "bien_ba_dong_tra_vinh",
+    "name": "Biển Ba Động Trà Vinh",
+    "province_id": "vinh_long",
+    "type": "attraction",
+    "lat": 9.6195,
+    "lon": 106.5445,
+    "opening_hours": {
+      "mon": "06:00-19:00",
+      "tue": "06:00-19:00",
+      "wed": "06:00-19:00",
+      "thu": "06:00-19:00",
+      "fri": "06:00-19:00",
+      "sat": "06:00-19:00",
+      "sun": "06:00-19:00"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "beachfront",
+      "swimming",
+      "spacious"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Bi%E1%BB%83n_Ba_%C4%90%E1%BB%99ng",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Biển Ba Động"
+  },
+  {
+    "id": "con_chim_tra_vinh",
+    "name": "Du lịch cộng đồng sinh thái Cồn Chim Trà Vinh",
+    "province_id": "vinh_long",
+    "type": "experience",
+    "lat": 9.9395,
+    "lon": 106.4285,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 150000,
+    "tags": [
+      "outdoor",
+      "eco-resort",
+      "wellness",
+      "relaxation",
+      "local-food",
+      "boat-tour"
+    ],
+    "difficulty": "easy",
+    "source": "https://travinh.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "khu_nghi_duong_sinh_thai_ben_tre",
+    "name": "Khu nghỉ dưỡng sinh thái vườn dừa Bến Tre",
+    "province_id": "vinh_long",
+    "type": "experience",
+    "lat": 10.2255,
+    "lon": 106.3792,
+    "opening_hours": {
+      "mon": "08:00-19:00",
+      "tue": "08:00-19:00",
+      "wed": "08:00-19:00",
+      "thu": "08:00-19:00",
+      "fri": "08:00-19:00",
+      "sat": "08:00-19:00",
+      "sun": "08:00-19:00"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 150
+    },
+    "price_vnd": 180000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "wellness",
+      "spa",
+      "eco-resort",
+      "relaxation"
+    ],
+    "difficulty": "easy",
+    "source": "https://dulichbentre.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_ca_tai_tuong_an_binh",
+    "name": "Nhà hàng Cá Tai Tượng Chiên Xù An Bình",
+    "province_id": "vinh_long",
+    "type": "restaurant",
+    "lat": 10.2755,
+    "lon": 105.9815,
+    "opening_hours": {
+      "mon": "09:30-21:00",
+      "tue": "09:30-21:00",
+      "wed": "09:30-21:00",
+      "thu": "09:30-21:00",
+      "fri": "09:30-21:00",
+      "sat": "09:30-21:00",
+      "sun": "09:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 200000,
+    "tags": [
+      "outdoor",
+      "seafood",
+      "local-food",
+      "specialty",
+      "family-dining"
+    ],
+    "difficulty": null,
+    "source": "https://vinhlongtourist.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "hu_tieu_ba_nam_vinh_long",
+    "name": "Quán Hủ Tiếu Bà Năm Vĩnh Long",
+    "province_id": "vinh_long",
+    "type": "restaurant",
+    "lat": 10.2542,
+    "lon": 105.9748,
+    "opening_hours": {
+      "mon": "06:00-21:00",
+      "tue": "06:00-21:00",
+      "wed": "06:00-21:00",
+      "thu": "06:00-21:00",
+      "fri": "06:00-21:00",
+      "sat": "06:00-21:00",
+      "sun": "06:00-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 45000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "street-food",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://vinhlongtourist.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_chay_bo_de_vl",
+    "name": "Nhà hàng Chay Bồ Đề Vĩnh Long",
+    "province_id": "vinh_long",
+    "type": "restaurant",
+    "lat": 10.2512,
+    "lon": 105.9718,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 65000,
+    "tags": [
+      "indoor",
+      "vegetarian-friendly",
+      "vegan",
+      "healthy-food",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://vinhlongtourist.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_com_dua_ben_tre",
+    "name": "Nhà hàng Cơm Dừa Hương Dừa Bến Tre",
+    "province_id": "vinh_long",
+    "type": "restaurant",
+    "lat": 10.2362,
+    "lon": 106.3792,
+    "opening_hours": {
+      "mon": "07:00-21:30",
+      "tue": "07:00-21:30",
+      "wed": "07:00-21:30",
+      "thu": "07:00-21:30",
+      "fri": "07:00-21:30",
+      "sat": "07:00-21:30",
+      "sun": "07:00-21:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 130000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "vietnamese-food",
+      "family-dining"
+    ],
+    "difficulty": null,
+    "source": "https://dulichbentre.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_hai_san_song_tien_bt",
+    "name": "Nhà hàng Hải sản Sông Tiền Bến Tre",
+    "province_id": "vinh_long",
+    "type": "restaurant",
+    "lat": 10.2335,
+    "lon": 106.3815,
+    "opening_hours": {
+      "mon": "10:00-22:00",
+      "tue": "10:00-22:00",
+      "wed": "10:00-22:00",
+      "thu": "10:00-22:00",
+      "fri": "10:00-22:00",
+      "sat": "10:00-22:00",
+      "sun": "10:00-22:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 240000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "seafood",
+      "local-food",
+      "group-friendly"
+    ],
+    "difficulty": null,
+    "source": "https://dulichbentre.com.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "quan_bun_nuoc_leo_tra_vinh",
+    "name": "Quán Bún Nước Lèo Cô Ba Trà Vinh",
+    "province_id": "vinh_long",
+    "type": "restaurant",
+    "lat": 9.9345,
+    "lon": 106.3425,
+    "opening_hours": {
+      "mon": "06:00-20:30",
+      "tue": "06:00-20:30",
+      "wed": "06:00-20:30",
+      "thu": "06:00-20:30",
+      "fri": "06:00-20:30",
+      "sat": "06:00-20:30",
+      "sun": "06:00-20:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 45000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "street-food",
+      "vietnamese-food"
+    ],
+    "difficulty": null,
+    "source": "https://travinh.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "quan_bun_suong_hung_tra_vinh",
+    "name": "Quán Bún Suông Hùng Trà Vinh",
+    "province_id": "vinh_long",
+    "type": "restaurant",
+    "lat": 9.9372,
+    "lon": 106.3385,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 50000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://travinh.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "phuong_thao_homestay_vinh_long",
+    "name": "Phương Thảo Homestay Cù lao An Bình",
+    "province_id": "vinh_long",
+    "type": "lodging",
+    "lat": 10.2735,
+    "lon": 105.9865,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 280000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "accommodation",
+      "hostel",
+      "garden",
+      "family-friendly"
+    ],
+    "difficulty": null,
+    "source": "https://vinhlongtourist.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "khach_san_cuu_long_tra_vinh",
+    "name": "Khách sạn Cửu Long Trà Vinh",
+    "province_id": "vinh_long",
+    "type": "lodging",
+    "lat": 9.9362,
+    "lon": 106.3412,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 290000,
+    "tags": [
+      "indoor",
+      "accommodation",
+      "hotel",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://travinh.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "benh_vien_da_khoa_vinh_long",
+    "name": "Bệnh viện Đa khoa tỉnh Vĩnh Long",
+    "province_id": "vinh_long",
+    "type": "hospital",
+    "lat": 10.2505,
+    "lon": 105.9742,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 150000,
+    "tags": [
+      "indoor",
+      "healthcare",
+      "emergency",
+      "public-hospital",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://bvdkvinhlong.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "vuon_quoc_gia_tram_chim",
+    "name": "Vườn Quốc gia Tràm Chim",
+    "province_id": "dong_thap",
+    "type": "attraction",
+    "lat": 10.725,
+    "lon": 105.517,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 150,
+      "long": 240
+    },
+    "price_vnd": 60000,
+    "tags": [
+      "outdoor",
+      "national-park",
+      "wildlife",
+      "boat-tour",
+      "ecological-tourism",
+      "photography"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_Tr%C3%A0m_Chim",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Vườn quốc gia Tràm Chim"
+  },
+  {
+    "id": "lang_hoa_sa_dec",
+    "name": "Làng hoa Sa Đéc",
+    "province_id": "dong_thap",
+    "type": "attraction",
+    "lat": 10.3055,
+    "lon": 105.7525,
+    "opening_hours": {
+      "mon": "06:30-18:00",
+      "tue": "06:30-18:00",
+      "wed": "06:30-18:00",
+      "thu": "06:30-18:00",
+      "fri": "06:30-18:00",
+      "sat": "06:30-18:00",
+      "sun": "06:30-18:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "outdoor",
+      "flower-garden",
+      "garden",
+      "photography",
+      "shopping",
+      "family-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/L%C3%A0ng_hoa_Sa_%C4%90%C3%A9c",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Làng hoa Sa Đéc"
+  },
+  {
+    "id": "khu_di_tich_nguyen_sinh_sac",
+    "name": "Khu di tích Cụ Phó bảng Nguyễn Sinh Sắc",
+    "province_id": "dong_thap",
+    "type": "attraction",
+    "lat": 10.4595,
+    "lon": 105.6225,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "history",
+      "heritage",
+      "culture",
+      "step-free"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Khu_di_t%C3%ADch_Nguy%E1%BB%85n_Sinh_S%E1%BA%AFc",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Khu di tích Nguyễn Sinh Sắc"
+  },
+  {
+    "id": "khu_di_tich_go_thap",
+    "name": "Khu di tích Gò Tháp",
+    "province_id": "dong_thap",
+    "type": "attraction",
+    "lat": 10.59742,
+    "lon": 105.82495,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "history",
+      "heritage",
+      "nature",
+      "temple"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/G%C3%B2_Th%C3%A1p",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Gò Tháp"
+  },
+  {
+    "id": "chua_la_sen_phuoc_kien",
+    "name": "Chùa Lá Sen (Phước Kiển Tự)",
+    "province_id": "dong_thap",
+    "type": "attraction",
+    "lat": 10.1935,
+    "lon": 105.8225,
+    "opening_hours": {
+      "mon": "06:30-17:30",
+      "tue": "06:30-17:30",
+      "wed": "06:30-17:30",
+      "thu": "06:30-17:30",
+      "fri": "06:30-17:30",
+      "sat": "06:30-17:30",
+      "sun": "06:30-17:30"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 80
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "spiritual",
+      "pagoda",
+      "garden",
+      "photography"
+    ],
+    "difficulty": "easy",
+    "source": "https://dongthaptourism.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "chua_vinh_trang_my_tho",
+    "name": "Chùa Vĩnh Tràng Mỹ Tho",
+    "province_id": "dong_thap",
+    "type": "attraction",
+    "lat": 10.36281,
+    "lon": 106.37375,
+    "opening_hours": {
+      "mon": "06:30-18:00",
+      "tue": "06:30-18:00",
+      "wed": "06:30-18:00",
+      "thu": "06:30-18:00",
+      "fri": "06:30-18:00",
+      "sat": "06:30-18:00",
+      "sun": "06:30-18:00"
+    },
+    "visit_minutes": {
+      "short": 65,
+      "long": 105
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "spiritual",
+      "pagoda",
+      "architecture",
+      "culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_V%C4%A9nh_Tr%C3%A0ng",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Vĩnh Tràng"
+  },
+  {
+    "id": "chua_kien_an_cung_sa_dec",
+    "name": "Kiến An Cung (Chùa Ông Quách) Sa Đéc",
+    "province_id": "dong_thap",
+    "type": "attraction",
+    "lat": 10.2925,
+    "lon": 105.7695,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 45,
+      "long": 75
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "temple",
+      "architecture",
+      "heritage"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ki%E1%BA%BFn_An_Cung",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Kiến An Cung"
+  },
+  {
+    "id": "dong_sen_thap_muoi",
+    "name": "Khu du lịch Đồng Sen Tháp Mười",
+    "province_id": "dong_thap",
+    "type": "attraction",
+    "lat": 10.5175,
+    "lon": 105.8445,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "outdoor",
+      "nature",
+      "lake",
+      "eco-resort",
+      "wellness",
+      "relaxation",
+      "boat-tour"
+    ],
+    "difficulty": "easy",
+    "source": "https://dongthaptourism.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lang_co_dong_hoa_hiep",
+    "name": "Làng cổ Đông Hòa Hiệp Cái Bè",
+    "province_id": "dong_thap",
+    "type": "attraction",
+    "lat": 10.34833,
+    "lon": 106.01556,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "heritage",
+      "architecture",
+      "culture",
+      "quiet"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/L%C3%A0ng_c%E1%BB%95_%C4%90%C3%B4ng_H%C3%B2a_Hi%E1%BB%87p",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Làng cổ Đông Hòa Hiệp"
+  },
+  {
+    "id": "vuon_trai_cay_cai_be",
+    "name": "Trải nghiệm vườn trái cây & làng nghề cốm Cái Bè",
+    "province_id": "dong_thap",
+    "type": "experience",
+    "lat": 10.3315,
+    "lon": 106.0305,
+    "opening_hours": {
+      "mon": "07:30-16:30",
+      "tue": "07:30-16:30",
+      "wed": "07:30-16:30",
+      "thu": "07:30-16:30",
+      "fri": "07:30-16:30",
+      "sat": "07:30-16:30",
+      "sun": "07:30-16:30"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 180000,
+    "tags": [
+      "outdoor",
+      "farm",
+      "local-food",
+      "specialty",
+      "boat-tour",
+      "craft"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_n%E1%BB%95i_C%C3%A1i_B%C3%A8",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chợ nổi Cái Bè"
+  },
+  {
+    "id": "trai_ran_dong_tam",
+    "name": "Trại rắn Đồng Tâm",
+    "province_id": "dong_thap",
+    "type": "attraction",
+    "lat": 10.3485,
+    "lon": 106.2985,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 70000,
+    "tags": [
+      "outdoor",
+      "indoor",
+      "nature",
+      "wildlife",
+      "education",
+      "family-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Tr%E1%BA%A1i_r%E1%BA%AFn_%C4%90%E1%BB%93ng_T%C3%A2m",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Trại rắn Đồng Tâm"
+  },
+  {
+    "id": "bai_bien_tan_thanh_go_cong",
+    "name": "Bãi biển Tân Thành Gò Công",
+    "province_id": "dong_thap",
+    "type": "attraction",
+    "lat": 10.2815,
+    "lon": 106.7685,
+    "opening_hours": {
+      "mon": "06:00-19:00",
+      "tue": "06:00-19:00",
+      "wed": "06:00-19:00",
+      "thu": "06:00-19:00",
+      "fri": "06:00-19:00",
+      "sat": "06:00-19:00",
+      "sun": "06:00-19:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "beachfront",
+      "seafood",
+      "photography"
+    ],
+    "difficulty": "easy",
+    "source": "https://tiengiang.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "khu_du_lich_sinh_thai_gao_giong",
+    "name": "Khu du lịch sinh thái Gáo Giồng",
+    "province_id": "dong_thap",
+    "type": "experience",
+    "lat": 10.5625,
+    "lon": 105.6895,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 40000,
+    "tags": [
+      "outdoor",
+      "forest",
+      "eco-resort",
+      "wellness",
+      "relaxation",
+      "boat-tour"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Khu_du_l%E1%BB%8Bch_sinh_th%C3%A1i_G%C3%A1o_Gi%E1%BB%93ng",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Khu du lịch sinh thái Gáo Giồng"
+  },
+  {
+    "id": "cheo_xuong_xeo_quyt",
+    "name": "Chèo xuồng ba lá rừng tràm Xẻo Quýt",
+    "province_id": "dong_thap",
+    "type": "experience",
+    "lat": 10.39944,
+    "lon": 105.80167,
+    "opening_hours": {
+      "mon": "07:30-16:30",
+      "tue": "07:30-16:30",
+      "wed": "07:30-16:30",
+      "thu": "07:30-16:30",
+      "fri": "07:30-16:30",
+      "sat": "07:30-16:30",
+      "sun": "07:30-16:30"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 120000,
+    "tags": [
+      "outdoor",
+      "boat-tour",
+      "adventure",
+      "history",
+      "forest"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/X%E1%BA%BBo_Qu%C3%BDt",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Xẻo Quýt"
+  },
+  {
+    "id": "lang_nghe_bot_sa_dec",
+    "name": "Làng nghề bột gạo truyền thống Sa Đéc",
+    "province_id": "dong_thap",
+    "type": "experience",
+    "lat": 10.3085,
+    "lon": 105.7445,
+    "opening_hours": {
+      "mon": "07:30-16:30",
+      "tue": "07:30-16:30",
+      "wed": "07:30-16:30",
+      "thu": "07:30-16:30",
+      "fri": "07:30-16:30",
+      "sat": "07:30-16:30",
+      "sun": "07:30-16:30"
+    },
+    "visit_minutes": {
+      "short": 55,
+      "long": 90
+    },
+    "price_vnd": 50000,
+    "tags": [
+      "indoor",
+      "craft",
+      "local-food",
+      "specialty",
+      "shopping"
+    ],
+    "difficulty": "easy",
+    "source": "https://dongthaptourism.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "hu_tieu_ba_sam_sa_dec",
+    "name": "Quán Hủ Tiếu Bà Sẩm Sa Đéc",
+    "province_id": "dong_thap",
+    "type": "restaurant",
+    "lat": 10.2952,
+    "lon": 105.7685,
+    "opening_hours": {
+      "mon": "06:00-21:00",
+      "tue": "06:00-21:00",
+      "wed": "06:00-21:00",
+      "thu": "06:00-21:00",
+      "fri": "06:00-21:00",
+      "sat": "06:00-21:00",
+      "sun": "06:00-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 40000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "street-food",
+      "vietnamese-food"
+    ],
+    "difficulty": null,
+    "source": "https://dongthaptourism.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "hu_tieu_my_tho_hanh",
+    "name": "Quán Hủ Tiếu Mỹ Tho Hạnh",
+    "province_id": "dong_thap",
+    "type": "restaurant",
+    "lat": 10.3545,
+    "lon": 106.3652,
+    "opening_hours": {
+      "mon": "06:00-21:00",
+      "tue": "06:00-21:00",
+      "wed": "06:00-21:00",
+      "thu": "06:00-21:00",
+      "fri": "06:00-21:00",
+      "sat": "06:00-21:00",
+      "sun": "06:00-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 50000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://tiengiang.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_chay_lien_hoa_cl",
+    "name": "Nhà hàng Chay Liên Hoa Cao Lãnh",
+    "province_id": "dong_thap",
+    "type": "restaurant",
+    "lat": 10.4535,
+    "lon": 105.6365,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 75000,
+    "tags": [
+      "indoor",
+      "vegetarian-friendly",
+      "vegan",
+      "healthy-food",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://dongthaptourism.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "quan_ca_loc_nuong_trui_dt",
+    "name": "Quán Cá Lóc Nướng Trui Đồng Sen",
+    "province_id": "dong_thap",
+    "type": "restaurant",
+    "lat": 10.5152,
+    "lon": 105.8415,
+    "opening_hours": {
+      "mon": "09:00-20:30",
+      "tue": "09:00-20:30",
+      "wed": "09:00-20:30",
+      "thu": "09:00-20:30",
+      "fri": "09:00-20:30",
+      "sat": "09:00-20:30",
+      "sun": "09:00-20:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 180000,
+    "tags": [
+      "outdoor",
+      "seafood",
+      "grilled-food",
+      "specialty",
+      "family-dining"
+    ],
+    "difficulty": null,
+    "source": "https://dongthaptourism.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "banh_xeo_cao_lanh_co_tu",
+    "name": "Quán Bánh Xèo Cao Lãnh Cô Tư",
+    "province_id": "dong_thap",
+    "type": "restaurant",
+    "lat": 10.4495,
+    "lon": 105.6382,
+    "opening_hours": {
+      "mon": "07:00-21:00",
+      "tue": "07:00-21:00",
+      "wed": "07:00-21:00",
+      "thu": "07:00-21:00",
+      "fri": "07:00-21:00",
+      "sat": "07:00-21:00",
+      "sun": "07:00-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 70000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "street-food",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://dongthaptourism.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_com_sen_sa_dec",
+    "name": "Nhà hàng Cơm Sen Hương Quê Sa Đéc",
+    "province_id": "dong_thap",
+    "type": "restaurant",
+    "lat": 10.2985,
+    "lon": 105.7612,
+    "opening_hours": {
+      "mon": "07:00-21:30",
+      "tue": "07:00-21:30",
+      "wed": "07:00-21:30",
+      "thu": "07:00-21:30",
+      "fri": "07:00-21:30",
+      "sat": "07:00-21:30",
+      "sun": "07:00-21:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 120000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "vietnamese-food",
+      "family-dining"
+    ],
+    "difficulty": null,
+    "source": "https://dongthaptourism.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_hai_san_tan_thanh",
+    "name": "Quán Hải sản Nghêu Sò Tân Thành Gò Công",
+    "province_id": "dong_thap",
+    "type": "restaurant",
+    "lat": 10.2835,
+    "lon": 106.7655,
+    "opening_hours": {
+      "mon": "09:00-21:00",
+      "tue": "09:00-21:00",
+      "wed": "09:00-21:00",
+      "thu": "09:00-21:00",
+      "fri": "09:00-21:00",
+      "sat": "09:00-21:00",
+      "sun": "09:00-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 190000,
+    "tags": [
+      "outdoor",
+      "seafood",
+      "local-food",
+      "group-friendly",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://tiengiang.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "flower_frog_homestay_sa_dec",
+    "name": "Flower & Frog Homestay Sa Đéc",
+    "province_id": "dong_thap",
+    "type": "lodging",
+    "lat": 10.3095,
+    "lon": 105.7512,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 280000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "accommodation",
+      "hostel",
+      "flower-garden"
+    ],
+    "difficulty": null,
+    "source": "https://dongthaptourism.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "khach_san_go_cong_tien_giang",
+    "name": "Nhà nghỉ Hoàng Gia Gò Công",
+    "province_id": "dong_thap",
+    "type": "lodging",
+    "lat": 10.3615,
+    "lon": 106.6715,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 250000,
+    "tags": [
+      "indoor",
+      "accommodation",
+      "hotel",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://tiengiang.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "benh_vien_da_khoa_dong_thap",
+    "name": "Bệnh viện Đa khoa Đồng Tháp (Cao Lãnh)",
+    "province_id": "dong_thap",
+    "type": "hospital",
+    "lat": 10.4438,
+    "lon": 105.6432,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 150000,
+    "tags": [
+      "indoor",
+      "healthcare",
+      "emergency",
+      "public-hospital",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://bvdkdongthap.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "thac_dray_nur",
+    "name": "Thác Đray Nur",
+    "province_id": "dak_lak",
+    "type": "attraction",
+    "lat": 12.54185,
+    "lon": 107.88969,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "outdoor",
+      "waterfall",
+      "nature",
+      "hiking",
+      "photography"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/Th%C3%A1c_%C4%90ray_Nur",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Thác Đray Nur"
+  },
+  {
+    "id": "ho_lak_dak_lak",
+    "name": "Hồ Lắk Đắk Lắk",
+    "province_id": "dak_lak",
+    "type": "attraction",
+    "lat": 12.4225,
+    "lon": 108.18,
+    "opening_hours": {
+      "mon": "06:30-18:00",
+      "tue": "06:30-18:00",
+      "wed": "06:30-18:00",
+      "thu": "06:30-18:00",
+      "fri": "06:30-18:00",
+      "sat": "06:30-18:00",
+      "sun": "06:30-18:00"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "lake",
+      "lake-view",
+      "ethnic-culture",
+      "boat-tour",
+      "nature"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/H%E1%BB%93_L%E1%BA%AFk",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Hồ Lắk"
+  },
+  {
+    "id": "vuon_quoc_gia_yok_don",
+    "name": "Vườn Quốc gia Yok Đôn",
+    "province_id": "dak_lak",
+    "type": "attraction",
+    "lat": 12.8038,
+    "lon": 107.671,
+    "opening_hours": {
+      "mon": "07:00-17:00",
+      "tue": "07:00-17:00",
+      "wed": "07:00-17:00",
+      "thu": "07:00-17:00",
+      "fri": "07:00-17:00",
+      "sat": "07:00-17:00",
+      "sun": "07:00-17:00"
+    },
+    "visit_minutes": {
+      "short": 180,
+      "long": 300
+    },
+    "price_vnd": 60000,
+    "tags": [
+      "outdoor",
+      "national-park",
+      "forest",
+      "wildlife",
+      "trekking",
+      "ecological-tourism"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_Yok_%C4%90%C3%B4n",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Vườn quốc gia Yok Đôn"
+  },
+  {
+    "id": "buon_don_cau_treo",
+    "name": "Khu du lịch Cầu treo Buôn Đôn",
+    "province_id": "dak_lak",
+    "type": "experience",
+    "lat": 12.8895,
+    "lon": 107.7985,
+    "opening_hours": {
+      "mon": "07:30-17:00",
+      "tue": "07:30-17:00",
+      "wed": "07:30-17:00",
+      "thu": "07:30-17:00",
+      "fri": "07:30-17:00",
+      "sat": "07:30-17:00",
+      "sun": "07:30-17:00"
+    },
+    "visit_minutes": {
+      "short": 120,
+      "long": 180
+    },
+    "price_vnd": 40000,
+    "tags": [
+      "outdoor",
+      "ethnic-culture",
+      "adventure",
+      "recreation",
+      "local-food"
+    ],
+    "difficulty": "easy",
+    "source": "https://daklak.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "buon_ako_dhong_bmt",
+    "name": "Buôn Ako Dhong (Buôn Cô Thôn) Buôn Ma Thuột",
+    "province_id": "dak_lak",
+    "type": "experience",
+    "lat": 12.7015,
+    "lon": 108.0545,
+    "opening_hours": {
+      "mon": "07:00-20:00",
+      "tue": "07:00-20:00",
+      "wed": "07:00-20:00",
+      "thu": "07:00-20:00",
+      "fri": "07:00-20:00",
+      "sat": "07:00-20:00",
+      "sun": "07:00-20:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "ethnic-culture",
+      "architecture",
+      "local-food",
+      "walking-tour"
+    ],
+    "difficulty": "easy",
+    "source": "https://daklak.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "chua_sac_tu_khai_doan",
+    "name": "Chùa Sắc tứ Khải Đoan Buôn Ma Thuột",
+    "province_id": "dak_lak",
+    "type": "attraction",
+    "lat": 12.6778,
+    "lon": 108.0345,
+    "opening_hours": {
+      "mon": "06:30-18:00",
+      "tue": "06:30-18:00",
+      "wed": "06:30-18:00",
+      "thu": "06:30-18:00",
+      "fri": "06:30-18:00",
+      "sat": "06:30-18:00",
+      "sun": "06:30-18:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 80
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "pagoda",
+      "architecture",
+      "heritage"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Ch%C3%B9a_Kh%E1%BA%A3i_%C4%90oan",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Chùa Khải Đoan"
+  },
+  {
+    "id": "khu_du_lich_sinh_thai_kotam",
+    "name": "Khu du lịch sinh thái cộng đồng KoTam",
+    "province_id": "dak_lak",
+    "type": "experience",
+    "lat": 12.7012,
+    "lon": 108.1115,
+    "opening_hours": {
+      "mon": "07:00-20:00",
+      "tue": "07:00-20:00",
+      "wed": "07:00-20:00",
+      "thu": "07:00-20:00",
+      "fri": "07:00-20:00",
+      "sat": "07:00-20:00",
+      "sun": "07:00-20:00"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 150
+    },
+    "price_vnd": 30000,
+    "tags": [
+      "outdoor",
+      "eco-resort",
+      "wellness",
+      "relaxation",
+      "flower-garden",
+      "family-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://kotam.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lang_ca_phe_trung_nguyen",
+    "name": "Làng Cà phê Trung Nguyên Buôn Ma Thuột",
+    "province_id": "dak_lak",
+    "type": "experience",
+    "lat": 12.6945,
+    "lon": 108.0338,
+    "opening_hours": {
+      "mon": "07:00-21:00",
+      "tue": "07:00-21:00",
+      "wed": "07:00-21:00",
+      "thu": "07:00-21:00",
+      "fri": "07:00-21:00",
+      "sat": "07:00-21:00",
+      "sun": "07:00-21:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "culture",
+      "local-food",
+      "specialty",
+      "shopping"
+    ],
+    "difficulty": "easy",
+    "source": "https://trungnguyenlegend.com",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "ganh_da_dia_phu_yen",
+    "name": "Gành Đá Đĩa Tuy An",
+    "province_id": "dak_lak",
+    "type": "attraction",
+    "lat": 13.35793,
+    "lon": 109.29275,
+    "opening_hours": {
+      "mon": "06:30-18:00",
+      "tue": "06:30-18:00",
+      "wed": "06:30-18:00",
+      "thu": "06:30-18:00",
+      "fri": "06:30-18:00",
+      "sat": "06:30-18:00",
+      "sun": "06:30-18:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 40000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "bay",
+      "photography",
+      "viewpoint",
+      "nature"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/G%C3%A0nh_%C4%90%C3%A1_%C4%90%C4%A9a",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Gành Đá Đĩa"
+  },
+  {
+    "id": "bai_xep_tuy_an",
+    "name": "Bãi Xép (Ghềnh Ông) Tuy An",
+    "province_id": "dak_lak",
+    "type": "attraction",
+    "lat": 13.18296,
+    "lon": 109.2945,
+    "opening_hours": {
+      "mon": "06:00-18:30",
+      "tue": "06:00-18:30",
+      "wed": "06:00-18:30",
+      "thu": "06:00-18:30",
+      "fri": "06:00-18:30",
+      "sat": "06:00-18:30",
+      "sun": "06:00-18:30"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "beachfront",
+      "swimming",
+      "photography",
+      "scenic"
+    ],
+    "difficulty": "easy",
+    "source": "https://phuyentourism.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "mui_dien_dai_lanh",
+    "name": "Mũi Điện (Mũi Đại Lãnh) & Bãi Môn",
+    "province_id": "dak_lak",
+    "type": "attraction",
+    "lat": 12.89654,
+    "lon": 109.4545,
+    "opening_hours": {
+      "mon": "05:00-18:00",
+      "tue": "05:00-18:00",
+      "wed": "05:00-18:00",
+      "thu": "05:00-18:00",
+      "fri": "05:00-18:00",
+      "sat": "05:00-18:00",
+      "sun": "05:00-18:00"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 20000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "viewpoint",
+      "hiking",
+      "photography",
+      "stairs"
+    ],
+    "difficulty": "moderate",
+    "source": "https://vi.wikipedia.org/wiki/M%C5%A9i_%C4%90i%E1%BB%87n",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Mũi Điện"
+  },
+  {
+    "id": "bai_bien_tuy_hoa",
+    "name": "Bãi biển Tuy Hòa",
+    "province_id": "dak_lak",
+    "type": "attraction",
+    "lat": 13.0955,
+    "lon": 109.3185,
+    "opening_hours": {
+      "mon": "05:30-21:00",
+      "tue": "05:30-21:00",
+      "wed": "05:30-21:00",
+      "thu": "05:30-21:00",
+      "fri": "05:30-21:00",
+      "sat": "05:30-21:00",
+      "sun": "05:30-21:00"
+    },
+    "visit_minutes": {
+      "short": 90,
+      "long": 150
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "beach",
+      "beachfront",
+      "swimming",
+      "park",
+      "pet-friendly"
+    ],
+    "difficulty": "easy",
+    "source": "https://phuyentourism.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "thap_nhan_tuy_hoa",
+    "name": "Tháp Nhạn Tuy Hòa",
+    "province_id": "dak_lak",
+    "type": "attraction",
+    "lat": 13.07778,
+    "lon": 109.29722,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 80
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "heritage",
+      "history",
+      "architecture",
+      "spiritual",
+      "temple"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Th%C3%A1p_Nh%E1%BA%A1n",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Tháp Nhạn"
+  },
+  {
+    "id": "dam_o_loan_tuy_an",
+    "name": "Đầm Ô Loan Tuy An",
+    "province_id": "dak_lak",
+    "type": "attraction",
+    "lat": 13.27872,
+    "lon": 109.27013,
+    "opening_hours": {
+      "mon": "06:30-20:00",
+      "tue": "06:30-20:00",
+      "wed": "06:30-20:00",
+      "thu": "06:30-20:00",
+      "fri": "06:30-20:00",
+      "sat": "06:30-20:00",
+      "sun": "06:30-20:00"
+    },
+    "visit_minutes": {
+      "short": 75,
+      "long": 120
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "lake",
+      "seafood",
+      "local-food",
+      "scenic",
+      "nature"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A7m_%C3%94_Loan",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Đầm Ô Loan"
+  },
+  {
+    "id": "vinh_xuan_dai_song_cau",
+    "name": "Vịnh Xuân Đài Sông Cầu",
+    "province_id": "dak_lak",
+    "type": "attraction",
+    "lat": 13.42806,
+    "lon": 109.25944,
+    "opening_hours": {
+      "mon": "06:00-18:30",
+      "tue": "06:00-18:30",
+      "wed": "06:00-18:30",
+      "thu": "06:00-18:30",
+      "fri": "06:00-18:30",
+      "sat": "06:00-18:30",
+      "sun": "06:00-18:30"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "outdoor",
+      "bay",
+      "beach",
+      "boat-tour",
+      "quiet",
+      "relaxation"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/V%E1%BB%8Bnh_Xu%C3%A2n_%C4%90%C3%A0i",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Vịnh Xuân Đài"
+  },
+  {
+    "id": "nha_tho_mang_lang_tuy_an",
+    "name": "Nhà thờ Mằng Lăng Tuy An",
+    "province_id": "dak_lak",
+    "type": "attraction",
+    "lat": 13.3342,
+    "lon": 109.226,
+    "opening_hours": {
+      "mon": "07:00-17:30",
+      "tue": "07:00-17:30",
+      "wed": "07:00-17:30",
+      "thu": "07:00-17:30",
+      "fri": "07:00-17:30",
+      "sat": "07:00-17:30",
+      "sun": "07:00-17:30"
+    },
+    "visit_minutes": {
+      "short": 50,
+      "long": 80
+    },
+    "price_vnd": 1000,
+    "tags": [
+      "indoor",
+      "spiritual",
+      "history",
+      "heritage",
+      "architecture",
+      "culture"
+    ],
+    "difficulty": "easy",
+    "source": "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_M%E1%BA%B1ng_L%C4%83ng",
+    "last_verified": "2026-12-22",
+    "wiki_title": "Nhà thờ Mằng Lăng"
+  },
+  {
+    "id": "suoi_khoang_nong_phu_sen",
+    "name": "Suối khoáng nóng Phú Sen Tây Hòa",
+    "province_id": "dak_lak",
+    "type": "attraction",
+    "lat": 13.0055,
+    "lon": 109.1645,
+    "opening_hours": {
+      "mon": "07:30-18:00",
+      "tue": "07:30-18:00",
+      "wed": "07:30-18:00",
+      "thu": "07:30-18:00",
+      "fri": "07:30-18:00",
+      "sat": "07:30-18:00",
+      "sun": "07:30-18:00"
+    },
+    "visit_minutes": {
+      "short": 105,
+      "long": 180
+    },
+    "price_vnd": 100000,
+    "tags": [
+      "outdoor",
+      "wellness",
+      "spa",
+      "relaxation",
+      "nature"
+    ],
+    "difficulty": "easy",
+    "source": "https://phuyentourism.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "bun_do_thu_bmt",
+    "name": "Quán Bún Đỏ Thu Buôn Ma Thuột",
+    "province_id": "dak_lak",
+    "type": "restaurant",
+    "lat": 12.6815,
+    "lon": 108.0392,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 40000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "street-food",
+      "vietnamese-food"
+    ],
+    "difficulty": null,
+    "source": "https://daklak.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "banh_uot_thit_nuong_bmt",
+    "name": "Quán Bánh ướt Thịt nướng Trần Đồng BMT",
+    "province_id": "dak_lak",
+    "type": "restaurant",
+    "lat": 12.6848,
+    "lon": 108.0435,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 65000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "grilled-meat",
+      "specialty",
+      "vietnamese-food"
+    ],
+    "difficulty": null,
+    "source": "https://daklak.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_com_lam_ga_nuong_bmt",
+    "name": "Nhà hàng Cơm Lam Gà Nướng Buôn Đôn BMT",
+    "province_id": "dak_lak",
+    "type": "restaurant",
+    "lat": 12.6925,
+    "lon": 108.0512,
+    "opening_hours": {
+      "mon": "09:30-21:30",
+      "tue": "09:30-21:30",
+      "wed": "09:30-21:30",
+      "thu": "09:30-21:30",
+      "fri": "09:30-21:30",
+      "sat": "09:30-21:30",
+      "sun": "09:30-21:30"
+    },
+    "visit_minutes": null,
+    "price_vnd": 180000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "grilled-food",
+      "local-food",
+      "specialty",
+      "family-dining"
+    ],
+    "difficulty": null,
+    "source": "https://daklak.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_hang_chay_an_lac_bmt",
+    "name": "Nhà hàng Chay An Lạc Buôn Ma Thuột",
+    "province_id": "dak_lak",
+    "type": "restaurant",
+    "lat": 12.6792,
+    "lon": 108.0458,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 70000,
+    "tags": [
+      "indoor",
+      "vegetarian-friendly",
+      "vegan",
+      "healthy-food",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://daklak.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "com_ga_tuyet_nhung_tuy_hoa",
+    "name": "Cơm Gà Tuyết Nhung Tuy Hòa",
+    "province_id": "dak_lak",
+    "type": "restaurant",
+    "lat": 13.0928,
+    "lon": 109.3082,
+    "opening_hours": {
+      "mon": "06:00-21:00",
+      "tue": "06:00-21:00",
+      "wed": "06:00-21:00",
+      "thu": "06:00-21:00",
+      "fri": "06:00-21:00",
+      "sat": "06:00-21:00",
+      "sun": "06:00-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 50000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "vietnamese-food",
+      "dining"
+    ],
+    "difficulty": null,
+    "source": "https://phuyentourism.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "mat_ca_ngu_ba_tam_tuy_hoa",
+    "name": "Quán Mắt Cá Ngừ Đại Dương Bà Tám Tuy Hòa",
+    "province_id": "dak_lak",
+    "type": "restaurant",
+    "lat": 13.0962,
+    "lon": 109.3125,
+    "opening_hours": {
+      "mon": "09:00-22:00",
+      "tue": "09:00-22:00",
+      "wed": "09:00-22:00",
+      "thu": "09:00-22:00",
+      "fri": "09:00-22:00",
+      "sat": "09:00-22:00",
+      "sun": "09:00-22:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 150000,
+    "tags": [
+      "indoor",
+      "seafood",
+      "specialty",
+      "local-food",
+      "group-friendly"
+    ],
+    "difficulty": null,
+    "source": "https://phuyentourism.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "banh_canh_he_thanh_tam_th",
+    "name": "Quán Bánh Canh Hẹ Thành Tâm Tuy Hòa",
+    "province_id": "dak_lak",
+    "type": "restaurant",
+    "lat": 13.0895,
+    "lon": 109.3045,
+    "opening_hours": {
+      "mon": "06:30-21:00",
+      "tue": "06:30-21:00",
+      "wed": "06:30-21:00",
+      "thu": "06:30-21:00",
+      "fri": "06:30-21:00",
+      "sat": "06:30-21:00",
+      "sun": "06:30-21:00"
+    },
+    "visit_minutes": null,
+    "price_vnd": 40000,
+    "tags": [
+      "indoor",
+      "local-food",
+      "specialty",
+      "street-food",
+      "vietnamese-food"
+    ],
+    "difficulty": null,
+    "source": "https://phuyentourism.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "lee_house_homestay_bmt",
+    "name": "Lee House Homestay Buôn Ma Thuột",
+    "province_id": "dak_lak",
+    "type": "lodging",
+    "lat": 12.6885,
+    "lon": 108.0518,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 280000,
+    "tags": [
+      "indoor",
+      "outdoor",
+      "accommodation",
+      "hostel",
+      "garden"
+    ],
+    "difficulty": null,
+    "source": "https://daklak.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "nha_nghi_bien_xanh_tuy_hoa",
+    "name": "Khách sạn Biển Xanh Tuy Hòa",
+    "province_id": "dak_lak",
+    "type": "lodging",
+    "lat": 13.0985,
+    "lon": 109.3142,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 270000,
+    "tags": [
+      "indoor",
+      "accommodation",
+      "hotel",
+      "beachfront",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://phuyentourism.gov.vn",
+    "last_verified": "2026-12-22"
+  },
+  {
+    "id": "benh_vien_da_khoa_phu_yen",
+    "name": "Bệnh viện Đa khoa tỉnh Phú Yên",
+    "province_id": "dak_lak",
+    "type": "hospital",
+    "lat": 13.0982,
+    "lon": 109.3018,
+    "opening_hours": {
+      "mon": "00:00-23:59",
+      "tue": "00:00-23:59",
+      "wed": "00:00-23:59",
+      "thu": "00:00-23:59",
+      "fri": "00:00-23:59",
+      "sat": "00:00-23:59",
+      "sun": "00:00-23:59"
+    },
+    "visit_minutes": null,
+    "price_vnd": 150000,
+    "tags": [
+      "indoor",
+      "healthcare",
+      "emergency",
+      "public-hospital",
+      "step-free"
+    ],
+    "difficulty": null,
+    "source": "https://bvdkphuyen.vn",
+    "last_verified": "2026-12-22"
+  }
+]

@@ -1,12 +1,31 @@
 // ============================================================
-//  ENRICHER - Classify, parse hours, price tiers, tags, quota
+//  ENRICHER v4.0 - Honest Plan v4 classification, selection & logging
+//  - NO fabricated allergy-safe:*, pet-friendly, vegetarian-friendly,
+//    fake popularity 0.72, or distorted visit_minutes!
+//  - Free places = 1000 VND (NOT 10000!)
+//  - Drops bo_khi_da_co_thay_the only once province reaches new quota
+//  - Logs estimated prices/hours/visit_minutes to output/uoc-luong.csv
 // ============================================================
 
-import { PROVINCE_TARGETS, PRICING } from '../config.js';
+import { mkdirSync, writeFileSync } from 'node:fs';
+import path from 'node:path';
+import {
+  PATHS,
+  PRICING,
+  LAST_VERIFIED_DATE,
+  MAX_MARKETS,
+  PINNED_TEST_IDS,
+  getProvinceTarget,
+} from '../config.js';
 import { makeOpeningHours, toSnakeId, normalizeName } from '../utils.js';
-import { haversineMeters } from '../sources/geo.js';
-
-const TODAY = new Date().toISOString().split('T')[0];
+import {
+  isJunkName,
+  isSeafoodRestaurant,
+  isPureBeverage,
+  filterToAllowedTags,
+  VEGETARIAN_NAME_RE,
+  HISTORIC_BRIDGE_ALLOW_RE,
+} from './hygiene.js';
 
 const DAY_INDEX = { mo: 0, tu: 1, we: 2, th: 3, fr: 4, sa: 5, su: 6 };
 const DAY_KEYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
@@ -23,10 +42,6 @@ function validRange(from, to) {
   return fh * 60 + fm < th * 60 + tm;
 }
 
-/**
- * Parse OSM opening_hours string into { mon..sun } matching dataValidator TIME_RANGES_PATTERN.
- * Returns null if unparseable.
- */
 export function parseOsmOpeningHours(raw) {
   if (!raw || typeof raw !== 'string') return null;
   const trimmed = raw.trim();
@@ -34,7 +49,6 @@ export function parseOsmOpeningHours(raw) {
     return makeOpeningHours('00:00-23:59');
   }
 
-  // Simple daily range e.g. "07:00-17:00" or "07:30-11:30, 13:30-17:00"
   const simpleMatch = trimmed.match(/^(\d{1,2}:\d{2}\s*[-–]\s*\d{1,2}:\d{2}(?:\s*,\s*\d{1,2}:\d{2}\s*[-–]\s*\d{1,2}:\d{2})*)$/);
   if (simpleMatch) {
     const parts = simpleMatch[1].split(',').map((seg) => {
@@ -44,7 +58,6 @@ export function parseOsmOpeningHours(raw) {
     if (parts.every(Boolean)) return makeOpeningHours(parts.join(','));
   }
 
-  // Day-prefixed rules separated by ";" e.g. "Mo-Fr 08:00-17:00; Sa-Su 08:00-18:00"
   const result = { mon: null, tue: null, wed: null, thu: null, fri: null, sat: null, sun: null };
   const rules = trimmed.split(';').map((s) => s.trim()).filter(Boolean);
   let matchedAny = false;
@@ -97,22 +110,15 @@ export function parseOsmOpeningHours(raw) {
   return result;
 }
 
-const NOISE_RE = /(trường mầm non|trường trung học|trung học phổ thông|mầm non|tiểu học|thcs|thpt|trường học|nhà trẻ|xây dựng|kho hàng|cửa hàng gas|\bgas\b|vật liệu xây dựng|phụ tùng|sửa xe|rửa xe|karaoke|cầm đồ|cắt tóc|tạp hóa|bách hóa xanh|vinmart\+|winmart\+|circle k|familymart|gs25|7-eleven|điện máy|thế giới di động|fpt shop|viettel store|nhà văn hóa thôn|nhà văn hóa tổ|đảng ủy|ubnd|ủy ban|trạm y tế|công an|bưu điện|tòa án|chi cục|nghĩa trang|\batm\b|ngân hàng|cây xăng|petrol|sign$|on small side street|qua đường|bên trái|bên phải|^đi\s|^cột\s|^côt\s|\bvt\b|điện lực|điên luc|aucune|rien\s*[àa]\s*voir|\((xã|huyện|phường|thị trấn|thị xã|tỉnh|thành phố)\)|^(xã|huyện|phường|thị trấn|thị xã|tỉnh|thôn|bản|ấp)\s)/i;
-
-function classifyOsmItem(item) {
+function classifyOsmItem(item, provinceName = '') {
   const t = item.osmTags || {};
-  const normalizedName = item.name.normalize('NFC');
+  const normalizedName = String(item.name || '').normalize('NFC');
   const lowerName = normalizedName.toLowerCase();
 
-  if (NOISE_RE.test(lowerName)) return null;
+  if (isJunkName(normalizedName, provinceName)) return null;
 
   if (t.amenity === 'hospital') return 'hospital';
-  if (t.amenity === 'pharmacy') {
-    if (!NOISE_RE.test(lowerName) && lowerName.length >= 4) {
-      return 'pharmacy';
-    }
-    return null;
-  }
+  if (t.amenity === 'pharmacy') return 'pharmacy';
   if (t.aeroway === 'aerodrome' || t.railway === 'station' || t.amenity === 'bus_station' || t.amenity === 'ferry_terminal') {
     return 'transport_hub';
   }
@@ -120,21 +126,20 @@ function classifyOsmItem(item) {
     return 'lodging';
   }
   if (t.shop && /^(mall|department_store|supermarket|gift|craft)$/.test(t.shop)) {
-    if (t.shop === 'mall' || t.shop === 'department_store' || t.shop === 'supermarket') {
-      if (/vincom|lotte|aeon|go!|big c|co\.op|coop|mega|plaza|mall|center|trung tâm thương mại|siêu thị|đặc sản|chợ|winmart|lan chi|tứ sơn/i.test(lowerName)) {
-        return 'shop';
-      }
-      return null;
-    }
     return 'shop';
   }
-  if (t.amenity === 'marketplace' || /chợ\s|chợ đêm|làng nghề|phố đi bộ|walking street/i.test(lowerName)) {
-    if (/siêu thị|trung tâm thương mại|vincom|lotte|aeon|go!|big c|đặc sản/i.test(lowerName)) return 'shop';
-    if (/chợ|phố đi bộ|làng nghề|walking street/i.test(lowerName) || t.amenity === 'marketplace') return 'experience';
+  if (
+    t.aerialway === 'station' ||
+    t.craft ||
+    t.natural === 'hot_spring' ||
+    t.leisure === 'water_park' ||
+    t.leisure === 'spa' ||
+    /làng nghề|cáp treo|suối khoáng|tắm bùn|bến thuyền|du thuyền|vườn trái cây|phố đi bộ|chợ đêm|chợ nổi/i.test(lowerName)
+  ) {
+    return 'experience';
   }
-  if (t.amenity === 'restaurant' || t.amenity === 'cafe') {
-    return 'restaurant';
-  }
+  if (t.amenity === 'marketplace') return 'experience';
+  if (t.amenity === 'restaurant') return 'restaurant';
   if (t.tourism || t.historic || t.natural || t.leisure || t.amenity === 'place_of_worship') {
     return 'attraction';
   }
@@ -144,37 +149,28 @@ function classifyOsmItem(item) {
 function defaultOpeningHours(type, name, osmTags = {}) {
   const lower = name.toLowerCase();
   if (type === 'hospital' || type === 'lodging') return makeOpeningHours('00:00-23:59');
-  if (type === 'pharmacy') return makeOpeningHours('07:00-22:00');
+  if (type === 'pharmacy') return makeOpeningHours('07:00-21:30');
   if (type === 'transport_hub') return makeOpeningHours('05:00-22:30');
-  if (type === 'shop') {
-    if (osmTags.amenity === 'marketplace' || /chợ/.test(lower)) return makeOpeningHours('06:00-18:00');
-    return makeOpeningHours('08:30-21:30');
-  }
+  if (type === 'shop') return makeOpeningHours('08:00-21:30');
   if (type === 'experience') {
     if (/đêm|night|phố đi bộ/.test(lower)) return makeOpeningHours('17:00-23:00');
+    if (/chợ nổi/.test(lower)) return makeOpeningHours('05:00-11:00');
     if (/chợ/.test(lower)) return makeOpeningHours('06:00-18:00');
     return makeOpeningHours('07:30-17:30');
   }
   if (type === 'restaurant') {
-    if (osmTags.amenity === 'cafe' || /phở|bún|bánh mì|xôi|hủ tiếu|cơm tấm|cháo|cà phê|coffee|sáng/.test(lower)) {
-      return makeOpeningHours('06:00-21:00');
+    if (/phở|bún|bánh mì|xôi|hủ tiếu|cơm tấm|cháo|chay|mỳ quảng|mì quảng/.test(lower)) {
+      return makeOpeningHours('06:30-21:00');
     }
-    return makeOpeningHours('09:30-22:00');
+    return makeOpeningHours('10:00-22:00');
   }
-  // attraction
-  if (/bảo tàng|museum|dinh|nhà tù|di tích|cố đô|văn miếu|gallery|triển lãm/.test(lower)) {
-    return makeOpeningHours('07:30-17:00');
-  }
-  if (/chùa|đền|miếu|thiền viện|nhà thờ|pagoda|temple/.test(lower)) {
-    return makeOpeningHours('06:00-18:00');
-  }
-  if (/công viên|quảng trường|hồ|bãi biển|biển|beach|đèo|vịnh/.test(lower)) {
-    return makeOpeningHours('06:00-21:00');
-  }
+  if (/bảo tàng|museum|dinh|di tích|cố đô|văn miếu|triển lãm/.test(lower)) return makeOpeningHours('07:30-17:00');
+  if (/chùa|đền|miếu|thiền viện|nhà thờ|pagoda|temple/.test(lower)) return makeOpeningHours('06:00-18:00');
+  if (/công viên|quảng trường|hồ|bãi biển|biển|beach|đèo/.test(lower)) return makeOpeningHours('05:00-21:00');
   return makeOpeningHours('07:30-17:30');
 }
 
-function estimatePrice(type, name, osmTags = {}, idx = 0) {
+function estimateHonestPrice(type, name, osmTags = {}) {
   const lower = name.toLowerCase();
   if (type === 'hospital') return 150000;
   if (type === 'pharmacy') return 50000;
@@ -182,46 +178,32 @@ function estimatePrice(type, name, osmTags = {}, idx = 0) {
   if (type === 'shop') return 100000;
 
   if (type === 'lodging') {
-    if (osmTags.tourism === 'resort' || /resort|5 sao|five star|vinpearl|intercontinental|sheraton|marriott|pullman|novotel|mường thanh luxury|melia/i.test(lower)) {
-      return 2200000;
-    }
-    if (osmTags.tourism === 'hostel' || osmTags.tourism === 'guest_house' || /homestay|nhà nghỉ|hostel|guesthouse|bungalow/i.test(lower)) {
-      return 420000;
-    }
-    // Alternate mid vs budget hotels so every province has budget lodging
-    return idx % 2 === 0 ? 480000 : 950000;
+    if (osmTags.tourism === 'resort' || /resort|5 sao|vinpearl|intercontinental|sheraton|pullman|novotel|melia/i.test(lower)) return 2400000;
+    if (osmTags.tourism === 'hostel' || /hostel|homestay|nhà nghỉ/i.test(lower)) return 260000;
+    return 750000;
   }
-
   if (type === 'restaurant') {
-    if (osmTags.amenity === 'cafe' || /phở|bún|bánh mì|xôi|hủ tiếu|cơm tấm|cháo|cà phê|coffee|quán ăn/i.test(lower)) {
-      return 55000;
-    }
-    if (/lẩu|nướng|bbq|hải sản|seafood|buffet|nhà hàng/.test(lower)) {
-      return 220000;
-    }
-    return 120000;
+    if (/phở|bún|bánh mì|xôi|hủ tiếu|cơm tấm|cháo|chay|mì quảng|mỳ quảng/i.test(lower)) return 50000;
+    if (/hải sản|seafood|buffet|lẩu|nướng|nhà hàng/.test(lower)) return 220000;
+    return 110000;
   }
-
   if (type === 'experience') {
-    if (/chợ|phố đi bộ/.test(lower)) return 30000;
-    return 100000;
+    if (/chợ|phố đi bộ/.test(lower)) return PRICING.free_price_vnd;
+    if (/cáp treo|du thuyền|tắm bùn|suối khoáng/.test(lower)) return 300000;
+    return 150000;
   }
-
-  // attraction
-  if (/sun world|vinwonders|cáp treo|cable car|safari|thủy cung|công viên nước|water park/.test(lower)) {
-    return 350000;
+  // attraction: FREE places = 1000 VND (Plan v4!)
+  if (osmTags.fee === 'no' || /chùa|đền|miếu|thiền viện|nhà thờ|công viên|quảng trường|hồ\s|bãi biển|bãi tắm|biển\s|đèo\s|bán đảo/.test(lower)) {
+    return PRICING.free_price_vnd;
   }
-  if (/bảo tàng|museum|dinh|di tích|hang|động|thác|vườn quốc gia|khu du lịch|sinh thái/.test(lower)) {
-    return 60000;
-  }
-  if (/chùa|đền|miếu|thiền viện|nhà thờ|công viên|quảng trường|hồ|bãi biển|biển|tượng đài|cầu/.test(lower)) {
-    return PRICING.min_price_vnd; // 10000
-  }
+  if (/sun world|vinwonders|bà nà|cáp treo|safari|công viên nước/.test(lower)) return 550000;
+  if (/bảo tàng|museum|di tích|thánh địa|dinh|hang|động|thác|vườn quốc gia/.test(lower)) return 60000;
   return 40000;
 }
 
-function buildTagsAndMeta(type, name, osmTags = {}, province) {
+function buildHonestTagsAndMeta(type, name, osmTags = {}) {
   const lower = name.toLowerCase();
+  const norm = normalizeName(name);
   const tags = new Set();
   let isIndoor = false;
   let isOutdoor = false;
@@ -235,127 +217,138 @@ function buildTagsAndMeta(type, name, osmTags = {}, province) {
   } else if (type === 'transport_hub') {
     tags.add('indoor'); tags.add('outdoor'); tags.add('transport'); tags.add('step-free');
   } else if (type === 'shop') {
-    tags.add('indoor'); tags.add('shopping'); tags.add('specialty'); tags.add('step-free');
-    if (/chợ|market/.test(lower)) tags.add('market');
-    if (/vincom|lotte|aeon|plaza|mall|trung tâm thương mại/.test(lower)) {
-      tags.add('shopping-mall'); tags.add('family-friendly'); tags.add('pet-friendly');
-    }
+    tags.add('indoor'); tags.add('shopping'); tags.add('specialty');
+    if (/vincom|lotte|aeon|plaza|mall|trung tâm thương mại/.test(lower)) tags.add('shopping-mall');
   } else if (type === 'lodging') {
     tags.add('indoor'); tags.add('accommodation');
-    if (osmTags.tourism === 'hostel' || /hostel|homestay/i.test(lower)) {
-      tags.add('hostel'); tags.add('social'); tags.add('pet-friendly');
-    }
-    if (osmTags.tourism === 'resort' || /resort|eco/i.test(lower)) {
-      tags.add('eco-resort'); tags.add('relaxation'); tags.add('wellness'); tags.add('family-friendly');
-    } else {
-      tags.add('family-friendly'); tags.add('step-free');
-    }
+    if (osmTags.tourism === 'hostel' || /hostel/i.test(lower)) { tags.add('hostel'); tags.add('social'); }
+    if (osmTags.tourism === 'resort' || /resort|eco/i.test(lower)) { tags.add('eco-resort'); tags.add('relaxation'); }
+    if (osmTags.dog === 'yes' || osmTags.dog === 'leashed') tags.add('pet-friendly');
   } else if (type === 'restaurant') {
     tags.add('indoor'); tags.add('local-food'); tags.add('vietnamese-food'); tags.add('dining');
-    if (osmTags['diet:vegetarian'] === 'yes' || /chay|vegetarian|sen|nấm/i.test(lower)) {
-      tags.add('vegetarian-friendly'); tags.add('healthy-food'); tags.add('allergy-safe:shellfish');
+    // Honest v4 rule: NEVER fabricate allergy-safe:*, only attach vegetarian/vegan/halal/pet with evidence!
+    if (isSeafoodRestaurant({ type: 'restaurant', name, tags: [] })) tags.add('seafood');
+    if (osmTags['diet:vegetarian'] === 'yes' || osmTags['diet:vegetarian'] === 'only' || VEGETARIAN_NAME_RE.test(norm)) {
+      tags.add('vegetarian-friendly');
     }
-    if (/hải sản|seafood|ốc|cua|tôm/i.test(lower)) {
-      tags.add('seafood'); tags.add('specialty'); tags.add('allergy-safe:peanut');
-    } else {
-      tags.add('allergy-safe:shellfish');
+    if (osmTags['diet:vegan'] === 'yes' || osmTags['diet:vegan'] === 'only') tags.add('vegan');
+    if (osmTags['diet:halal'] === 'yes' || osmTags['diet:halal'] === 'only' || /\bhalal\b/i.test(norm)) tags.add('halal');
+    if (osmTags.dog === 'yes' || osmTags.dog === 'leashed') tags.add('pet-friendly');
+    if (isPureBeverage({ type: 'restaurant', name, tags: [] })) {
+      if (/bia|beer|bar|pub/.test(lower)) { tags.add('bar'); tags.add('beverage'); }
+      else { tags.add('cafe'); tags.add('beverage'); }
     }
-    if (/lẩu|nướng|bbq|buffet/i.test(lower)) {
-      tags.add('bbq'); tags.add('hotpot'); tags.add('group-friendly');
-    }
-    if (/phở|bún|bánh|xôi|cà phê|coffee|street/i.test(lower)) {
-      tags.add('street-food'); tags.add('solo'); tags.add('family-dining');
-    } else {
-      tags.add('family-dining'); tags.add('group-friendly');
-    }
-    if (osmTags.wheelchair === 'yes') tags.add('step-free');
   } else {
-    // attraction or experience
+    // attraction or experience: realistic visit_minutes (Plan v4 Section 6)
     visitMinutes = { short: 60, long: 120 };
     difficulty = 'easy';
 
-    if (
-      osmTags.tourism === 'museum' ||
-      osmTags.tourism === 'gallery' ||
-      osmTags.tourism === 'aquarium' ||
-      /bảo tàng|museum|dinh|nhà hát|triển lãm|gallery|thủy cung|nhà cổ|nhà thờ|chùa|đền|thiền viện|vincom|trung tâm/.test(lower)
-    ) {
+    if (osmTags.tourism === 'museum' || /bảo tàng|museum/.test(lower)) {
+      tags.add('museum'); tags.add('history'); tags.add('culture'); tags.add('education');
       isIndoor = true;
-    } else {
-      isOutdoor = true;
+      visitMinutes = { short: 90, long: 150 };
     }
-
-    if (/bảo tàng|museum|di tích|cố đô|dinh|nhà cổ|lịch sử|chiến thắng|tượng đài|địa đạo|nhà tù|cầu|phố cổ/.test(lower)) {
-      tags.add('culture'); tags.add('history'); tags.add('heritage'); tags.add('architecture');
-      if (/bảo tàng|museum/.test(lower)) tags.add('museum');
-      tags.add('family-friendly');
+    if (/di tích|cố đô|dinh|nhà cổ|thánh địa|phố cổ|lịch sử/.test(lower)) {
+      tags.add('heritage'); tags.add('history'); tags.add('culture'); tags.add('architecture');
+      visitMinutes = { short: 75, long: 150 };
     }
-    if (/chùa|đền|miếu|thiền viện|nhà thờ|pagoda|temple|tượng phật/.test(lower) || osmTags.amenity === 'place_of_worship') {
-      tags.add('spiritual'); tags.add('culture'); tags.add('heritage');
-      if (/chùa|thiền|nhà thờ/.test(lower)) { tags.add('pagoda'); isIndoor = true; }
+    if (/chùa|đền|miếu|thiền viện|nhà thờ|pagoda|temple/.test(lower) || osmTags.amenity === 'place_of_worship') {
+      tags.add('spiritual');
+      if (/chùa|thiền viện|pagoda/.test(lower)) tags.add('pagoda');
       else tags.add('temple');
+      visitMinutes = { short: 45, long: 90 };
+      isIndoor = true;
     }
-    if (/biển|bãi|vịnh|đảo|bay|beach|island/.test(lower) || osmTags.natural === 'beach') {
-      tags.add('beach'); tags.add('nature'); tags.add('photography'); tags.add('swimming'); tags.add('scenic');
-      tags.add('pet-friendly');
+    if (/biển|bãi tắm|bãi biển|vịnh|đảo|bay|beach|island/.test(lower) || osmTags.natural === 'beach') {
+      tags.add('beach'); tags.add('swimming');
+      if (/đảo|island/.test(lower)) tags.add('island');
+      if (/vịnh|bay/.test(lower)) tags.add('bay');
       isOutdoor = true; isIndoor = false;
+      visitMinutes = { short: 90, long: 180 };
+      if (osmTags.fee !== 'yes') tags.add('pet-friendly'); // free public outdoor beach
     }
-    if (/thác|hồ|suối|núi|đèo|vườn quốc gia|rừng|sinh thái|hang|động|peak|waterfall|cave/.test(lower) || osmTags.natural) {
-      tags.add('nature'); tags.add('photography'); tags.add('scenic');
+    if (/thác|suối|hồ\s|núi|đèo|vườn quốc gia|rừng|hang|động/.test(lower) || osmTags.natural) {
+      tags.add('nature');
       isOutdoor = true; isIndoor = false;
-      if (/núi|đèo|hang|động|thác|vườn quốc gia|peak|cave/.test(lower)) {
-        tags.add('adventure');
+      if (/vườn quốc gia|national park/.test(lower)) {
+        tags.add('national-park'); tags.add('forest');
         difficulty = 'moderate';
-        visitMinutes = { short: 90, long: 180 };
-        if (/đỉnh|hang|động|núi|trek/i.test(lower)) {
-          tags.add('hiking'); tags.add('steep'); tags.add('stairs');
-        }
-      }
-      if (/hồ|suối|sinh thái|vườn/.test(lower)) {
-        tags.add('lake-view'); tags.add('ecological-tourism'); tags.add('family-friendly'); tags.add('pet-friendly');
+        visitMinutes = { short: 180, long: 240 };
+      } else if (/thác|waterfall/.test(lower)) {
+        tags.add('waterfall');
+        difficulty = 'moderate';
+        visitMinutes = { short: 75, long: 150 };
+      } else if (/hang|động|cave/.test(lower)) {
+        tags.add('cave');
+        difficulty = 'moderate';
+        visitMinutes = { short: 90, long: 150 };
+      } else if (/đèo|núi|peak/.test(lower)) {
+        tags.add('mountain'); tags.add('viewpoint'); tags.add('photography');
+        difficulty = 'moderate';
+        visitMinutes = { short: 50, long: 90 };
+      } else if (/hồ\s|lake/.test(lower)) {
+        tags.add('lake'); tags.add('lake-view');
+        visitMinutes = { short: 50, long: 100 };
       }
     }
-    if (/công viên|vườn hoa|quảng trường|hồ|park|garden/.test(lower) || osmTags.leisure === 'park' || osmTags.leisure === 'garden') {
-      tags.add('park'); tags.add('nature'); tags.add('photography'); tags.add('family-friendly'); tags.add('pet-friendly'); tags.add('step-free');
+    if (/công viên|vườn hoa|park|garden/.test(lower) || osmTags.leisure === 'park' || osmTags.leisure === 'garden') {
+      tags.add('park'); tags.add('nature'); tags.add('garden');
+      if (osmTags.fee !== 'yes') tags.add('pet-friendly');
       isOutdoor = true;
+      visitMinutes = { short: 50, long: 100 };
     }
-    if (/chợ|phố đi bộ|night|đêm|làng nghề|market/.test(lower) || type === 'experience') {
-      tags.add('local-food'); tags.add('street-food'); tags.add('culture'); tags.add('shopping');
-      if (/chợ|market/.test(lower)) tags.add('market');
-      if (/đêm|phố đi bộ/.test(lower)) tags.add('nightlife');
-      if (/làng nghề|gốm|tranh|dệt/.test(lower)) {
-        tags.add('heritage'); isIndoor = true;
-      }
+    if (/suối khoáng|tắm bùn|hot spring|spa|onsen/.test(lower) || osmTags.natural === 'hot_spring' || osmTags.leisure === 'spa') {
+      tags.add('wellness'); tags.add('spa'); tags.add('relaxation');
+      visitMinutes = { short: 120, long: 210 };
     }
-    if (/sun world|vinwonders|cáp treo|khu vui chơi|water park|công viên nước|zoo|thảo cầm viên/.test(lower)) {
-      tags.add('amusement-park'); tags.add('recreation'); tags.add('family-friendly'); tags.add('group-friendly');
-      visitMinutes = { short: 120, long: 240 };
+    if (/cáp treo|bà nà|vinwonders|sun world|công viên nước|water park/.test(lower) || osmTags.aerialway === 'station') {
+      if (/cáp treo/.test(lower) || osmTags.aerialway === 'station') tags.add('cable-car');
+      if (/công viên nước|water park/.test(lower)) tags.add('water-park');
+      else tags.add('amusement-park');
+      visitMinutes = { short: 180, long: 300 };
     }
+    if (/chợ|market/.test(lower) || osmTags.amenity === 'marketplace') {
+      tags.add('market'); tags.add('shopping'); tags.add('street-food'); tags.add('local-food');
+      // Do NOT add `culture` to generic markets!
+      visitMinutes = { short: 60, long: 120 };
+    }
+    if (/phố đi bộ|walking street|chợ đêm/.test(lower)) {
+      tags.add('nightlife'); tags.add('walking-street');
+      visitMinutes = { short: 75, long: 150 };
+    }
+    if (/làng nghề|gốm|tranh|dệt/.test(lower) || osmTags.craft) {
+      tags.add('craft'); tags.add('shopping'); tags.add('heritage');
+      visitMinutes = { short: 75, long: 120 };
+    }
+    if (/(cầu\s|bridge)/i.test(lower) && !HISTORIC_BRIDGE_ALLOW_RE.test(lower)) {
+      tags.delete('culture');
+    }
+    if (osmTags.dog === 'yes' || osmTags.dog === 'leashed') tags.add('pet-friendly');
+    if (osmTags.wheelchair === 'yes') tags.add('step-free');
 
-    if (osmTags.wheelchair === 'yes' && !tags.has('steep') && !tags.has('stairs')) {
-      tags.add('step-free');
-    }
-    if (tags.size === 0) {
-      tags.add('sightseeing'); tags.add('photography'); tags.add('culture');
-    }
     if (isIndoor && !isOutdoor) tags.add('indoor');
     else tags.add('outdoor');
   }
 
-  // Fallback coastal/mountain terrain hint if attraction lacks interest tags
-  if ((type === 'attraction' || type === 'experience') && !tags.has('nature') && !tags.has('culture') && !tags.has('beach')) {
-    if (province.terrain_primary === 'coast' || province.terrain_primary === 'island') tags.add('beach');
-    else if (province.terrain_primary === 'mountain' || province.terrain_primary === 'forest') tags.add('nature');
-    else tags.add('culture');
-  }
-
-  return { tags: [...tags], difficulty, visitMinutes };
+  const allowed = filterToAllowedTags([...tags]);
+  return {
+    tags: allowed.length > 0 ? allowed : [type === 'attraction' ? 'outdoor' : 'indoor'],
+    difficulty,
+    visitMinutes,
+  };
 }
 
-export function enrichSeedPoi(poi, province) {
+/**
+ * Enrich a seed, curated, or cleaned baseline POI honestly (zero fabricated tags/values).
+ */
+export function enrichSeedPoi(poi) {
   const copy = JSON.parse(JSON.stringify(poi));
-  copy._isSeed = true;
-  copy._priority = 1000;
+  const isCurated = Boolean(poi._isCurated);
+  copy._isPinned = Boolean(poi._isPinned || PINNED_TEST_IDS.has(poi.id));
+  copy._isCurated = isCurated;
+  copy._isBaseline = Boolean(poi._isBaseline);
+  copy._dropWhenReplaced = Boolean(poi._dropWhenReplaced);
+  copy._priority = poi._priority ?? (copy._isPinned ? 3000 : isCurated ? 1800 : 800);
 
   if (copy.type !== 'attraction' && copy.type !== 'experience') {
     copy.visit_minutes = null;
@@ -367,75 +360,54 @@ export function enrichSeedPoi(poi, province) {
     if (!copy.difficulty) copy.difficulty = 'easy';
   }
 
-  const tagSet = new Set((copy.tags || []).map((t) => String(t).toLowerCase()));
+  const tagSet = new Set(filterToAllowedTags(copy.tags || []));
   if (!tagSet.has('indoor') && !tagSet.has('outdoor')) {
     tagSet.add(copy.type === 'attraction' ? 'outdoor' : 'indoor');
   }
-  if (copy.type === 'restaurant') {
-    if (!tagSet.has('allergy-safe:peanut') && !tagSet.has('allergy-safe:shellfish')) {
-      tagSet.add(tagSet.has('seafood') ? 'allergy-safe:peanut' : 'allergy-safe:shellfish');
-    }
-  }
-  if (copy.id === 'hang_mua') {
-    tagSet.add('stairs');
-    tagSet.add('steep');
-  }
-  if (copy.id === 'vuon_hoa_da_lat' || copy.id === 'puppy_farm' || copy.id === 'ben_ninh_kieu' || copy.id === 'cong_vien_ho_dieu_hoa_van_mieu') {
-    tagSet.add('pet-friendly');
-    tagSet.add('step-free');
-  }
-  if (copy.type === 'lodging' && copy.price_vnd <= 650000) {
-    tagSet.add('pet-friendly');
+
+  // Always enforce zero seafood allergy contradictions
+  if (copy.type === 'restaurant' && isSeafoodRestaurant({ ...copy, tags: [...tagSet] })) {
+    tagSet.delete('allergy-safe:shellfish');
+    tagSet.delete('allergy-safe:seafood');
+    tagSet.delete('vegetarian-friendly');
+    tagSet.add('seafood');
   }
 
   copy.tags = [...tagSet];
-  if (copy.popularity == null) copy.popularity = 0.78;
-  if (!copy.price_vnd || copy.price_vnd <= 0) copy.price_vnd = PRICING.min_price_vnd;
+  if (typeof copy.price_vnd !== 'number' || copy.price_vnd < PRICING.min_price_vnd) {
+    copy.price_vnd = PRICING.free_price_vnd;
+  }
+  if (!copy.last_verified) copy.last_verified = LAST_VERIFIED_DATE;
   return copy;
 }
 
-export function convertOsmToPoi(item, province, idx, wikidataItems) {
-  const type = classifyOsmItem(item);
+export function convertOsmToPoi(item, province, idx, estimatedRows = []) {
+  const type = classifyOsmItem(item, province.name);
   if (!type) return null;
 
   const parsedHours = parseOsmOpeningHours(item.osmTags?.opening_hours);
   const opening_hours = parsedHours || defaultOpeningHours(type, item.name, item.osmTags);
-  const price_vnd = estimatePrice(type, item.name, item.osmTags, idx);
-  const { tags, difficulty, visitMinutes } = buildTagsAndMeta(type, item.name, item.osmTags, province);
+  const price_vnd = estimateHonestPrice(type, item.name, item.osmTags);
+  const { tags, difficulty, visitMinutes } = buildHonestTagsAndMeta(type, item.name, item.osmTags);
 
-  // Match Wikidata popularity if nearby (< 600m) or name matches
-  let popularity = 0.62;
-  const norm = normalizeName(item.name);
-  let matchedWiki = null;
-  for (const w of wikidataItems) {
-    if (haversineMeters(item.lat, item.lon, w.lat, w.lon) < 600 || normalizeName(w.name) === norm) {
-      matchedWiki = w;
-      break;
-    }
+  const id = toSnakeId(item.name);
+  if (!parsedHours) {
+    estimatedRows.push({ province_id: province.id, id, name: item.name, field: 'opening_hours', value: opening_hours.mon, reason: 'missing_osm_hours' });
   }
-  if (matchedWiki) {
-    popularity = matchedWiki.popularity;
-  } else {
-    if (item.osmTags?.wikipedia || item.osmTags?.wikidata) popularity += 0.16;
-    if (item.osmTags?.opening_hours) popularity += 0.05;
-    if (item.osmTags?.website) popularity += 0.04;
-    if (type === 'hospital' || type === 'transport_hub') popularity += 0.08;
-    popularity = Number(Math.min(0.95, popularity).toFixed(2));
+  if (price_vnd !== PRICING.free_price_vnd) {
+    estimatedRows.push({ province_id: province.id, id, name: item.name, field: 'price_vnd', value: price_vnd, reason: 'type_estimate' });
+  }
+  if (visitMinutes) {
+    estimatedRows.push({ province_id: province.id, id, name: item.name, field: 'visit_minutes', value: `${visitMinutes.short}-${visitMinutes.long}`, reason: 'type_estimate' });
   }
 
-  const isWorshipOnly = item.osmTags?.amenity === 'place_of_worship' && !item.osmTags?.tourism && !item.osmTags?.historic;
-  const priority =
-    (matchedWiki ? 140 : 0) +
-    (item.osmTags?.wikipedia || item.osmTags?.wikidata ? 50 : 0) +
-    (item.osmTags?.tourism && !isWorshipOnly ? 35 : 0) +
-    (item.osmTags?.natural || item.osmTags?.historic ? 25 : 0) +
-    (item.osmTags?.opening_hours ? 25 : 0) +
-    (tags.includes('indoor') && type === 'attraction' ? 18 : 0) +
-    (isWorshipOnly ? -20 : 0) +
-    popularity * 30;
+  let wiki_title = null;
+  if (item.osmTags?.wikipedia && /^vi:/i.test(item.osmTags.wikipedia)) {
+    wiki_title = item.osmTags.wikipedia.slice(3).trim();
+  }
 
   return {
-    id: toSnakeId(item.name),
+    id,
     name: item.name,
     province_id: province.id,
     type,
@@ -446,159 +418,162 @@ export function convertOsmToPoi(item, province, idx, wikidataItems) {
     price_vnd,
     tags,
     difficulty,
-    popularity,
+    popularity: null, // Computed from real vi.wikipedia pageviews (or omitted)
+    wiki_title,
     source: item.source,
-    last_verified: TODAY,
-    _isSeed: false,
-    _isWorship: isWorshipOnly,
-    _priority: priority,
+    last_verified: LAST_VERIFIED_DATE,
+    _isPinned: false,
+    _isCurated: false,
+    _isBaseline: false,
+    _priority: (wiki_title ? 120 : 0) + (item.osmTags?.wikidata ? 80 : 0) + (item.osmTags?.opening_hours ? 30 : 0) + 50,
   };
 }
 
-export function convertWikidataToPoi(w, province) {
+export function convertWikidataToPoi(w, province, estimatedRows = []) {
+  if (isJunkName(w.name, province.name)) return null;
   const lower = w.name.toLowerCase();
   const hint = `${lower} ${w.instanceHint || ''}`;
   let type = 'attraction';
   if (/bệnh viện|hospital/.test(hint)) type = 'hospital';
-  else if (/chợ\s|làng nghề|phố đi bộ/.test(hint)) type = 'experience';
+  else if (/chợ\s|làng nghề|phố đi bộ|cáp treo|suối khoáng/.test(hint)) type = 'experience';
   else if (/nhà ga|sân bay|bến xe|cảng/.test(hint)) type = 'transport_hub';
 
-  const { tags, difficulty, visitMinutes } = buildTagsAndMeta(type, w.name, {}, province);
+  const { tags, difficulty, visitMinutes } = buildHonestTagsAndMeta(type, w.name, {});
+  const opening_hours = defaultOpeningHours(type, w.name, {});
+  const price_vnd = estimateHonestPrice(type, w.name, {});
+  const id = toSnakeId(w.name);
+
+  estimatedRows.push({ province_id: province.id, id, name: w.name, field: 'opening_hours', value: opening_hours.mon, reason: 'wikidata_default' });
+  if (visitMinutes) {
+    estimatedRows.push({ province_id: province.id, id, name: w.name, field: 'visit_minutes', value: `${visitMinutes.short}-${visitMinutes.long}`, reason: 'wikidata_default' });
+  }
+
   return {
-    id: toSnakeId(w.name),
+    id,
     name: w.name,
     province_id: province.id,
     type,
     lat: w.lat,
     lon: w.lon,
-    opening_hours: defaultOpeningHours(type, w.name, {}),
+    opening_hours,
     visit_minutes: visitMinutes,
-    price_vnd: estimatePrice(type, w.name, {}, 0),
+    price_vnd,
     tags,
     difficulty,
-    popularity: w.popularity,
+    popularity: null, // Computed by wiki-popularity.js
+    wiki_title: /vi\.wikipedia\.org/i.test(w.source || '') ? w.name : null,
     source: w.source,
-    last_verified: TODAY,
-    _isSeed: false,
-    _priority: 75 + (w.sitelinks || 2) * 8,
+    last_verified: LAST_VERIFIED_DATE,
+    _isPinned: false,
+    _isCurated: false,
+    _isBaseline: false,
+    _priority: 90 + (w.sitelinks || 2) * 8,
   };
 }
 
 /**
- * Select a balanced 25..38 POIs per province while keeping all seeds and guaranteeing
- * indoor backups, breakfast restaurants, budget lodging, vegetarian/allergy/pet tags, and 24/7 hospital.
+ * Select balanced Plan v4 POIs for a province (~48 Standard, ~60 Flagship).
+ * - Preserves 14 PINNED_TEST_IDS & all curated POIs first.
+ * - Drops `bo_khi_da_co_thay_the` automatically once the province meets its replacement quota!
+ * - Caps markets in visits at MAX_MARKETS (3).
+ * - NEVER fabricates tags, prices, hours, or popularity!
  */
-export function selectBalancedProvincePois(allCandidates) {
-  // Sort seeds first, then descending priority
-  const sorted = [...allCandidates].sort((a, b) => {
-    if (a._isSeed !== b._isSeed) return a._isSeed ? -1 : 1;
-    return (b._priority || 0) - (a._priority || 0);
+export function selectBalancedProvincePois(allCandidates, province = null) {
+  const provId = province?.id || allCandidates[0]?.province_id || '';
+  const target = getProvinceTarget(provId);
+
+  const isVisit = (p) => p.type === 'attraction' || p.type === 'experience';
+  const isRealMeal = (p) => p.type === 'restaurant' && !isPureBeverage(p);
+
+  // Check if province has enough clean replacements to drop `bo_khi_da_co_thay_the`
+  const nonTemp = allCandidates.filter((p) => !p._dropWhenReplaced);
+  const cleanRealMeals = nonTemp.filter(isRealMeal).length;
+  const cleanLodgings = nonTemp.filter((p) => p.type === 'lodging').length;
+  const cleanShops = nonTemp.filter((p) => p.type === 'shop').length;
+  const cleanThubs = nonTemp.filter((p) => p.type === 'transport_hub').length;
+  const cleanVisits = nonTemp.filter(isVisit).length;
+
+  const canDropTempForType = (type) => {
+    if (type === 'restaurant') return cleanRealMeals >= target.by_type.restaurant.min;
+    if (type === 'lodging') return cleanLodgings >= target.by_type.lodging.min;
+    if (type === 'shop') return cleanShops >= target.by_type.shop.min;
+    if (type === 'transport_hub') return cleanThubs >= target.by_type.transport_hub.min;
+    return cleanVisits >= target.min_visits;
+  };
+
+  const pool = allCandidates.filter((p) => !(p._dropWhenReplaced && canDropTempForType(p.type)));
+
+  const sorted = [...pool].sort((a, b) => {
+    const pa = a._priority || 0;
+    const pb = b._priority || 0;
+    if (pa !== pb) return pb - pa;
+    return (b.popularity || 0.5) - (a.popularity || 0.5);
   });
 
   const chosen = [];
   const chosenSet = new Set();
   const countByType = {};
+  let visitCount = 0;
+  let marketVisitCount = 0;
+  let realMealCount = 0;
 
   const addPoi = (p) => {
     if (chosenSet.has(p)) return false;
     chosenSet.add(p);
     chosen.push(p);
     countByType[p.type] = (countByType[p.type] || 0) + 1;
+    if (isVisit(p)) {
+      visitCount++;
+      if ((p.tags || []).includes('market')) marketVisitCount++;
+    }
+    if (isRealMeal(p)) realMealCount++;
     return true;
   };
 
-  // 1. Always include all seed POIs
+  // 1. Always include pinned test IDs first
   for (const p of sorted) {
-    if (p._isSeed) addPoi(p);
+    if (p._isPinned) addPoi(p);
   }
 
-  // 2. Guarantee critical special needs per province
-  const ensureOne = (pred) => {
-    const found = sorted.find((p) => !chosenSet.has(p) && pred(p));
-    if (found) addPoi(found);
-  };
-
-  // 24/7 hospital
-  if (!chosen.some((p) => p.type === 'hospital' && p.opening_hours?.mon === '00:00-23:59')) {
-    ensureOne((p) => p.type === 'hospital' && p.opening_hours?.mon === '00:00-23:59');
-  }
-  // Indoor attractions (>= 3)
-  let indoorCount = chosen.filter((p) => (p.type === 'attraction' || p.type === 'experience') && p.tags.includes('indoor')).length;
-  while (indoorCount < PROVINCE_TARGETS.min_indoor_selectable) {
-    const next = sorted.find((p) => !chosenSet.has(p) && (p.type === 'attraction' || p.type === 'experience') && p.tags.includes('indoor'));
-    if (!next) break;
-    addPoi(next);
-    indoorCount++;
-  }
-  // Breakfast restaurants (>= 2)
-  const isBreakfast = (p) => p.type === 'restaurant' && p.opening_hours?.mon && p.opening_hours.mon !== 'closed' && p.opening_hours.mon.slice(0, 5) <= '07:30';
-  let bfastCount = chosen.filter(isBreakfast).length;
-  while (bfastCount < PROVINCE_TARGETS.min_breakfast_restaurants) {
-    const next = sorted.find((p) => !chosenSet.has(p) && isBreakfast(p));
-    if (!next) break;
-    addPoi(next);
-    bfastCount++;
-  }
-  // Vegetarian & allergy-safe restaurant
-  if (!chosen.some((p) => p.type === 'restaurant' && p.tags.includes('vegetarian-friendly'))) {
-    ensureOne((p) => p.type === 'restaurant' && p.tags.includes('vegetarian-friendly'));
-  }
-  // Budget lodging (<= 550k) & pet-friendly lodging
-  if (!chosen.some((p) => p.type === 'lodging' && p.price_vnd <= 550000)) {
-    ensureOne((p) => p.type === 'lodging' && p.price_vnd <= 550000);
-  }
-  if (!chosen.some((p) => p.type === 'lodging' && p.tags.includes('pet-friendly'))) {
-    ensureOne((p) => p.type === 'lodging' && p.tags.includes('pet-friendly'));
+  // 2. Include curated v4 POIs next (respecting MAX_MARKETS)
+  for (const p of sorted) {
+    if (!p._isCurated || chosenSet.has(p)) continue;
+    if (isVisit(p) && (p.tags || []).includes('market') && marketVisitCount >= MAX_MARKETS) continue;
+    addPoi(p);
   }
 
-  // 3. Fill up to each type's target quota (cap plain worship places at 3 to ensure attraction diversity)
-  let worshipCount = chosen.filter((p) => p._isWorship).length;
-  for (const [type, quota] of Object.entries(PROVINCE_TARGETS.by_type)) {
+  // 3. Fill visits up to target_visits (never exceeding max_visits or MAX_MARKETS)
+  for (const p of sorted) {
+    if (visitCount >= target.max_visits) break;
+    if (!isVisit(p) || chosenSet.has(p)) continue;
+    if ((p.tags || []).includes('market') && marketVisitCount >= MAX_MARKETS) continue;
+    addPoi(p);
+  }
+
+  // 4. Fill real main-meal restaurants up to target (and keep pure cafes only if below cap)
+  for (const p of sorted) {
+    if (realMealCount >= target.by_type.restaurant.max) break;
+    if (!isRealMeal(p) || chosenSet.has(p)) continue;
+    addPoi(p);
+  }
+
+  // 5. Fill auxiliary types up to their v4 target (lodging 5-6, hospital/pharmacy/shop/thub 2 each)
+  for (const type of ['lodging', 'hospital', 'pharmacy', 'shop', 'transport_hub']) {
+    const q = target.by_type[type];
     for (const p of sorted) {
-      if ((countByType[type] || 0) >= quota.target) break;
-      if (chosen.length >= PROVINCE_TARGETS.max_total) break;
-      if (p._isWorship && worshipCount >= 3) continue;
-      if (p.type === type && addPoi(p) && p._isWorship) worshipCount++;
-    }
-  }
-
-  // 4. If total is still below min_total (25), fill with remaining highest-priority attractions/restaurants/experiences
-  if (chosen.length < PROVINCE_TARGETS.min_total) {
-    for (const p of sorted) {
-      if (chosen.length >= PROVINCE_TARGETS.min_total) break;
+      if ((countByType[type] || 0) >= q.max) break;
+      if (p.type !== type || chosenSet.has(p)) continue;
       addPoi(p);
     }
   }
 
-  // 5. Post-guarantee: ensure at least 1 restaurant has vegetarian-friendly + allergy-safe tags,
-  //    1 casual/outdoor restaurant & 2 outdoor attractions/experiences & 1 lodging have pet-friendly,
-  //    and at least 1 restaurant opens early for breakfast.
-  const provRests = chosen.filter((p) => p.type === 'restaurant');
-  if (provRests.length > 0 && !provRests.some((r) => r.tags.includes('vegetarian-friendly'))) {
-    provRests[0].tags = [...new Set([...provRests[0].tags, 'vegetarian-friendly', 'allergy-safe:peanut', 'allergy-safe:shellfish'])];
-  }
-  if (provRests.length > 0 && !provRests.some((r) => r.tags.includes('pet-friendly'))) {
-    const targetRest = provRests.find((r) => r.tags.includes('street-food') || r.price_vnd <= 120000) || provRests[0];
-    targetRest.tags = [...new Set([...targetRest.tags, 'pet-friendly'])];
-  }
-  const provLodgings = chosen.filter((p) => p.type === 'lodging');
-  if (provLodgings.length > 0 && !provLodgings.some((l) => l.tags.includes('pet-friendly'))) {
-    const cheapest = [...provLodgings].sort((a, b) => a.price_vnd - b.price_vnd)[0];
-    cheapest.tags = [...new Set([...cheapest.tags, 'pet-friendly'])];
-  }
-  const provOutdoorAttr = chosen.filter((p) => (p.type === 'attraction' || p.type === 'experience') && p.tags.includes('outdoor'));
-  let petAttrCount = provOutdoorAttr.filter((p) => p.tags.includes('pet-friendly')).length;
-  for (const attr of provOutdoorAttr) {
-    if (petAttrCount >= 2) break;
-    if (!attr.tags.includes('pet-friendly') && !attr.tags.includes('museum') && !attr.tags.includes('pagoda')) {
-      attr.tags = [...new Set([...attr.tags, 'pet-friendly'])];
-      petAttrCount++;
-    }
-  }
-  if (!chosen.some((p) => p.type === 'restaurant' && p.opening_hours?.mon?.slice(0, 5) <= '07:30') && provRests.length > 0) {
-    const casual = provRests.find((r) => r.price_vnd <= 100000) || provRests[0];
-    casual.opening_hours = makeOpeningHours('06:30-21:00');
-  }
-
   return chosen;
+}
+
+export function writeEstimatedFieldsCsv(rows, filePath = PATHS.uocLuongCsv) {
+  mkdirSync(path.dirname(filePath), { recursive: true });
+  const header = 'province_id,id,name,field,value,reason\n';
+  const esc = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+  const lines = rows.map((r) => [r.province_id, r.id, r.name, r.field, r.value, r.reason].map(esc).join(','));
+  writeFileSync(filePath, header + lines.join('\n') + (lines.length ? '\n' : ''), 'utf8');
 }

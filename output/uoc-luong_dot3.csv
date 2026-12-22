@@ -1,0 +1,207 @@
+id,province_id,type,name,estimated_fields,source
+toa_thanh_tay_ninh,tay_ninh,attraction,"Tòa Thánh Tây Ninh","hours,vm",https://vi.wikipedia.org/wiki/T%C3%B2a_Th%C3%A1nh_T%C3%A2y_Ninh
+nui_ba_den_tay_ninh,tay_ninh,attraction,"Núi Bà Đen","price,vm",https://vi.wikipedia.org/wiki/N%C3%BAi_B%C3%A0_%C4%90en
+chua_ba_den_tay_ninh,tay_ninh,attraction,"Chùa Bà Đen (Linh Sơn Tiên Thạch Tự)","hours,vm",https://vi.wikipedia.org/wiki/Ch%C3%B9a_B%C3%A0_%C4%90en
+ho_dau_tieng_tay_ninh,tay_ninh,attraction,"Hồ Dầu Tiếng","hours,vm",https://vi.wikipedia.org/wiki/H%E1%BB%93_D%E1%BA%A7u_Ti%E1%BA%BFng
+vuon_quoc_gia_lo_go_xa_mat,tay_ninh,attraction,"Vườn quốc gia Lò Gò - Xa Mát","hours,vm",https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_L%C3%B2_G%C3%B2_%E2%80%93_Xa_M%C3%A1t
+can_cu_trung_uong_cuc_mien_nam,tay_ninh,attraction,"Căn cứ Trung ương Cục miền Nam","price,vm",https://www.openstreetmap.org/node/2905672920
+lang_nghe_banh_trang_trang_bang,tay_ninh,experience,"Làng nghề bánh tráng phơi sương Trảng Bàng","price,hours,vm",https://vi.wikipedia.org/wiki/B%C3%A1nh_tr%C3%A1ng_ph%C6%A1i_s%C6%B0%C6%A1ng
+lang_noi_tan_lap_tay_ninh,tay_ninh,attraction,"Làng nổi Tân Lập","vm",https://vi.wikipedia.org/wiki/R%E1%BB%ABng_tr%C3%A0m_T%C3%A2n_L%E1%BA%ADp
+nha_tram_cot_tay_ninh,tay_ninh,attraction,"Nhà Trăm Cột","hours,vm",https://www.openstreetmap.org/way/1159206296
+khu_duoc_lieu_dong_thap_muoi,tay_ninh,attraction,"Cánh đồng Bất tận - Khu dược liệu Đồng Tháp Mười","price,hours,vm",https://www.openstreetmap.org/relation/17377962
+thap_binh_thanh_tay_ninh,tay_ninh,attraction,"Tháp cổ Bình Thạnh","hours,vm",https://vi.wikipedia.org/wiki/Th%C3%A1p_B%C3%ACnh_Th%E1%BA%A1nh
+thap_chot_mat_tay_ninh,tay_ninh,attraction,"Tháp cổ Chót Mạt","hours,vm",https://vi.wikipedia.org/wiki/Th%C3%A1p_Ch%C3%B3t_M%E1%BA%A1t
+khu_bao_ton_lang_sen_tn,tay_ninh,attraction,"Khu bảo tồn đất ngập nước Láng Sen","price,hours,vm",https://vi.wikipedia.org/wiki/Khu_b%E1%BA%A3o_t%E1%BB%93n_%C4%91%E1%BA%A5t_ng%E1%BA%ADp_n%C6%B0%E1%BB%9Bc_L%C3%A1ng_Sen
+thung_lung_ma_thien_lanh_tn,tay_ninh,attraction,"Thung lũng Ma Thiên Lãnh","hours,vm",https://www.openstreetmap.org/
+khu_du_lich_long_dien_son_tn,tay_ninh,attraction,"Khu du lịch Long Điền Sơn","price,hours,vm",https://www.openstreetmap.org/
+bao_tang_tinh_tay_ninh,tay_ninh,attraction,"Bảo tàng tỉnh Tây Ninh","hours,vm",https://www.openstreetmap.org/
+vuon_mang_cau_ba_den_tn,tay_ninh,experience,"Vườn mãng cầu Bà Đen","price,hours,vm",https://www.openstreetmap.org/
+pho_am_thuc_tay_ninh_exp,tay_ninh,experience,"Phố ẩm thực đêm Tây Ninh","price,hours,vm",https://www.openstreetmap.org/
+khu_nghi_duong_suoi_khoang_tay_ninh,tay_ninh,experience,"Khu sinh thái và Thảo dược Dầu Tiếng","price,hours,vm",https://www.openstreetmap.org/
+bo_to_nam_sanh_tay_ninh,tay_ninh,restaurant,"Bò Tơ Tây Ninh Năm Sánh","price,hours",https://www.openstreetmap.org/
+banh_canh_trang_bang_ut_hue,tay_ninh,restaurant,"Bánh Canh & Bánh Tráng Phơi Sương Út Huệ Trảng Bàng","price,hours",https://www.openstreetmap.org/
+nha_hang_chay_phuoc_lac_duyen,tay_ninh,restaurant,"Nhà hàng Chay Phước Lạc Duyên Tây Ninh","price,hours",https://www.openstreetmap.org/
+banh_canh_nam_dung_tay_ninh,tay_ninh,restaurant,"Bánh Canh Trảng Bàng Năm Dung Tây Ninh","price,hours",https://www.openstreetmap.org/
+quan_chay_thien_duyen_hoa_thanh,tay_ninh,restaurant,"Quán Chay Thiện Duyên Hòa Thành","price,hours",https://www.openstreetmap.org/
+melia_vinpearl_tay_ninh,tay_ninh,lodging,"Melia Vinpearl Tây Ninh","price",https://www.openstreetmap.org/
+nha_nghi_ba_den_tay_ninh,tay_ninh,lodging,"Nhà nghỉ Homestay Chân Núi Bà Đen","price",https://www.openstreetmap.org/
+khach_san_lang_noi_tan_lap_tn,tay_ninh,lodging,"Khách sạn Sinh thái Làng Nổi Tân Lập","price",https://www.openstreetmap.org/
+khach_san_trang_bang_tay_ninh,tay_ninh,lodging,"Khách sạn Thị xã Trảng Bàng","price",https://www.openstreetmap.org/
+nha_nghi_tan_bien_tay_ninh,tay_ninh,lodging,"Nhà nghỉ Tân Biên (Gần VQG Lò Gò - Xa Mát)","price",https://www.openstreetmap.org/
+bv_da_khoa_tinh_tay_ninh,tay_ninh,hospital,"Bệnh viện Đa khoa tỉnh Tây Ninh","price",https://www.openstreetmap.org/
+thac_ban_gioc_cao_bang,cao_bang,attraction,"Thác Bản Giốc","hours,vm",https://vi.wikipedia.org/wiki/Th%C3%A1c_B%E1%BA%A3n_Gi%E1%BB%91c
+khu_di_tich_pac_bo_suoi_lenin,cao_bang,attraction,"Khu di tích Pác Bó - Suối Lê-nin","hours,vm",https://vi.wikipedia.org/wiki/Khu_di_t%C3%ADch_P%C3%A1c_B%C3%B3
+nui_mat_than_cao_bang,cao_bang,attraction,"Núi Mắt Thần (Núi Thủng)","hours,vm",https://vi.wikipedia.org/wiki/N%C3%BAi_M%E1%BA%AFt_Th%E1%BA%A7n
+lang_da_khuoi_ky_cao_bang,cao_bang,attraction,"Làng đá cổ Khuổi Ky","hours,vm",https://vi.wikipedia.org/wiki/L%C3%A0ng_%C4%91%C3%A1_Khu%E1%BB%95i_Ky
+lang_ren_phuc_sen_cao_bang,cao_bang,experience,"Làng rèn Phúc Sen","hours,vm",https://vi.wikipedia.org/wiki/Qu%E1%BA%A3ng_Uy%C3%AAn_(x%C3%A3)
+vuon_quoc_gia_phia_oac_phia_den,cao_bang,attraction,"Vườn quốc gia Phja Oắc - Phja Đén","price,hours,vm",https://vi.wikipedia.org/wiki/V%C6%B0%E1%BB%9Dn_qu%E1%BB%91c_gia_Phja_O%E1%BA%AFc_%E2%80%93_Phja_%C4%90%C3%A9n
+den_ky_sam_cao_bang,cao_bang,attraction,"Đền Kỳ Sầm","hours,vm",https://www.openstreetmap.org/way/1415826946
+pho_di_bo_kim_dong_cao_bang,cao_bang,experience,"Phố đi bộ Kim Đồng","hours,vm",https://www.openstreetmap.org/
+deo_ma_phuc_cao_bang,cao_bang,attraction,"Đèo Mã Phục","hours,vm",https://vi.wikipedia.org/wiki/%C4%90%C3%A8o_M%C3%A3_Ph%E1%BB%A5c
+chua_pho_cu_cao_bang,cao_bang,attraction,"Chùa Phố Cũ Cao Bằng","hours,vm",https://www.openstreetmap.org/
+di_be_tre_thac_ban_gioc,cao_bang,experience,"Đi bè tre sông Quây Sơn ngắm Thác Bản Giốc","hours,vm",https://www.openstreetmap.org/
+lang_giay_ban_dia_tren_cb,cao_bang,experience,"Làng giấy bản Dìa Trên và ẩm thực Nùng An","price,hours,vm",https://www.openstreetmap.org/
+ho_ban_viet_trung_khanh,cao_bang,attraction,"Hồ Bản Viết Trùng Khánh","hours,vm",https://www.openstreetmap.org/
+cheo_kayak_ho_thang_hen_cb,cao_bang,experience,"Chèo thuyền Kayak Hồ Thăng Hen","price,hours,vm",https://www.openstreetmap.org/
+tam_thao_duoc_phia_den_cb,cao_bang,experience,"Trải nghiệm nghỉ dưỡng sinh thái và tắm lá thuốc người Dao Phja Đén","price,hours,vm",https://www.openstreetmap.org/
+khu_sinh_thai_kolia_phia_den,cao_bang,attraction,"Khu du lịch sinh thái và trà hữu cơ Kolia Phja Đén","price,hours,vm",https://www.openstreetmap.org/
+banh_cuon_co_lan_cao_bang,cao_bang,restaurant,"Bánh Cuốn Nóng Cô Lan Cao Bằng","price,hours",https://www.openstreetmap.org/
+pho_chua_quyen_cao_bang,cao_bang,restaurant,"Phở Chua Quyền Cao Bằng","price,hours",https://www.openstreetmap.org/
+nha_hang_hat_de_cao_bang,cao_bang,restaurant,"Nhà hàng Đặc sản Hạt Dẻ Cao Bằng","price,hours",https://www.openstreetmap.org/
+nha_hang_chay_tinh_tam_cb,cao_bang,restaurant,"Nhà hàng Chay Tịnh Tâm Cao Bằng","price,hours",https://www.openstreetmap.org/
+nha_hang_phuong_cuu_ban_gioc,cao_bang,restaurant,"Nhà hàng Phương Cựu Bản Giốc","price,hours",https://www.openstreetmap.org/
+pho_vit_quay_kim_dong_cb,cao_bang,restaurant,"Phở Vịt Quay 7 Vị Kim Đồng Cao Bằng","price,hours",https://www.openstreetmap.org/
+saigon_ban_gioc_resort_cb,cao_bang,lodging,"Sài Gòn - Bản Giốc Resort","price",https://www.openstreetmap.org/
+khuoi_ky_stone_homestay_cb,cao_bang,lodging,"Homestay Nhà Sàn Đá Khuổi Ky","price",https://www.openstreetmap.org/
+kolia_eco_lodge_phia_den_cb,cao_bang,lodging,"Kolia Organic Farm & Eco Lodge Phja Đén","price",https://www.openstreetmap.org/
+homestay_pac_bo_ha_quang_cb,cao_bang,lodging,"Homestay Suối Nguồn Pác Bó Hà Quảng","price",https://www.openstreetmap.org/
+bv_da_khoa_trung_khanh_cb,cao_bang,hospital,"Bệnh viện Đa khoa huyện Trùng Khánh","price",https://www.openstreetmap.org/
+nha_thuoc_long_chau_cao_bang,cao_bang,pharmacy,"Nhà thuốc Long Châu TP Cao Bằng","price,hours",https://www.openstreetmap.org/
+dac_san_hat_de_trung_khanh_cb,cao_bang,shop,"Cửa hàng Đặc sản Hạt dẻ Trùng Khánh và Miến dong","price,hours",https://www.openstreetmap.org/
+chua_phat_tich_bac_ninh,bac_ninh,attraction,"Chùa Phật Tích","hours,vm",https://vi.wikipedia.org/wiki/Ch%C3%B9a_Ph%E1%BA%ADt_T%C3%ADch
+chua_dau_bac_ninh,bac_ninh,attraction,"Chùa Dâu","hours,vm",https://www.openstreetmap.org/way/1365782460
+chua_but_thap_bac_ninh,bac_ninh,attraction,"Chùa Bút Tháp","hours,vm",https://vi.wikipedia.org/wiki/Ch%C3%B9a_B%C3%BAt_Th%C3%A1p
+den_do_bac_ninh,bac_ninh,attraction,"Đền Đô (Đền Lý Bát Đế)","hours,vm",https://vi.wikipedia.org/wiki/%C4%90%E1%BB%81n_%C4%90%C3%B4
+lang_tranh_dong_ho_bac_ninh,bac_ninh,experience,"Làng tranh dân gian Đông Hồ","price,hours,vm",https://vi.wikipedia.org/wiki/Tranh_%C4%90%C3%B4ng_H%E1%BB%93
+chua_vinh_nghiem_bac_ninh,bac_ninh,attraction,"Chùa Vĩnh Nghiêm","hours,vm",https://vi.wikipedia.org/wiki/Ch%C3%B9a_V%C4%A9nh_Nghi%C3%AAm_(B%E1%BA%AFc_Ninh)
+tay_yen_tu_bac_ninh,bac_ninh,attraction,"Khu du lịch tâm linh Tây Yên Tử","price,hours,vm",https://vi.wikipedia.org/wiki/Khu_b%E1%BA%A3o_t%E1%BB%93n_thi%C3%AAn_nhi%C3%AAn_T%C3%A2y_Y%C3%AAn_T%E1%BB%AD
+rung_nguyen_sinh_khe_ro_bn,bac_ninh,attraction,"Rừng nguyên sinh Khe Rỗ","price,hours,vm",https://vi.wikipedia.org/wiki/Khe_R%E1%BB%97
+vuon_vai_luc_ngan_ho_cam_son,bac_ninh,experience,"Vườn vải Lục Ngạn và Hồ Cấm Sơn","price,hours,vm",https://vi.wikipedia.org/wiki/H%E1%BB%93_C%E1%BA%A5m_S%C6%A1n
+lang_quan_ho_diem_bac_ninh,bac_ninh,experience,"Làng Quan họ cổ Viêm Xá (Làng Diềm)","price,hours,vm",https://vi.wikipedia.org/wiki/Quan_h%E1%BB%8D
+lang_co_tho_ha_bac_ninh,bac_ninh,experience,"Làng cổ Thổ Hà (Làng nghề bánh đa nem)","hours,vm",https://vi.wikipedia.org/wiki/Th%E1%BB%95_H%C3%A0
+khu_nghi_duong_sen_kinh_bac,bac_ninh,experience,"Không gian Trà đạo và Dưỡng sinh Kinh Bắc","price,hours,vm",https://www.openstreetmap.org/
+khu_sinh_thai_suoi_khoang_tay_yen_tu,bac_ninh,experience,"Khu sinh thái và Tắm thảo dược Tây Yên Tử","price,hours,vm",https://www.openstreetmap.org/
+banh_cuon_lang_diem_bn,bac_ninh,restaurant,"Bánh Cuốn Làng Diềm Kinh Bắc","price,hours",https://www.openstreetmap.org/
+banh_da_ke_bac_giang_bn,bac_ninh,restaurant,"Quán Bánh Đa Kế và Bún Chả Bắc Giang","price,hours",https://www.openstreetmap.org/
+nha_hang_chay_an_lac_bac_ninh,bac_ninh,restaurant,"Nhà hàng Chay An Lạc Bắc Ninh","price,hours",https://www.openstreetmap.org/
+nha_hang_am_thuc_kinh_bac_bn,bac_ninh,restaurant,"Nhà hàng Ẩm thực Kinh Bắc (Nem Làng Bùi & Gà Hồ)","price,hours",https://www.openstreetmap.org/
+kinh_bac_budget_homestay_bn,bac_ninh,lodging,"Kinh Bắc Homestay TP Bắc Ninh","price",https://www.openstreetmap.org/
+tay_yen_tu_homestay_son_dong,bac_ninh,lodging,"Homestay Sinh thái Tây Yên Tử - Lục Ngạn","price",https://www.openstreetmap.org/
+bv_da_khoa_tinh_bac_giang_bn,bac_ninh,hospital,"Bệnh viện Đa khoa Bắc Giang","price",https://www.openstreetmap.org/
+pho_co_dong_van_tq,tuyen_quang,attraction,"Phố cổ Đồng Văn","hours,vm",https://vi.wikipedia.org/wiki/Ph%E1%BB%91_c%E1%BB%95_%C4%90%E1%BB%93ng_V%C4%83n
+deo_ma_pi_leng_tq,tuyen_quang,attraction,"Đèo Mã Pí Lèng","hours,vm",https://vi.wikipedia.org/wiki/%C4%90%C3%A8o_M%C3%A3_P%C3%AD_L%C3%A8ng
+thuyen_song_nho_que_hem_tu_san,tuyen_quang,experience,"Thuyền sông Nho Quế - Hẻm Tu Sản","hours,vm",https://vi.wikipedia.org/wiki/S%C3%B4ng_Nho_Qu%E1%BA%BF
+cot_co_lung_cu_tq,tuyen_quang,attraction,"Cột cờ Lũng Cú","hours,vm",https://vi.wikipedia.org/wiki/C%E1%BB%99t_c%E1%BB%9D_L%C5%A9ng_C%C3%BA
+dinh_thu_ho_vuong_tq,tuyen_quang,attraction,"Dinh thự họ Vương (Dinh Vua Mèo)","hours,vm",https://vi.wikipedia.org/wiki/Dinh_th%E1%BB%B1_h%E1%BB%8D_V%C6%B0%C6%A1ng
+nui_doi_quan_ba_tq,tuyen_quang,attraction,"Núi Đôi Quản Bạ (Cổng Trời Quản Bạ)","hours,vm",https://www.openstreetmap.org/
+ruong_bac_thang_hoang_su_phi,tuyen_quang,attraction,"Ruộng bậc thang Hoàng Su Phì","hours,vm",https://www.openstreetmap.org/way/1223386848
+suoi_khoang_my_lam_tq,tuyen_quang,attraction,"Suối khoáng nóng Mỹ Lâm","price,hours,vm",https://www.openstreetmap.org/way/1219178679
+ho_thuy_dien_na_hang_tq,tuyen_quang,attraction,"Hồ sinh thái Na Hang - Lâm Bình","price,hours,vm",https://vi.wikipedia.org/wiki/Na_Hang
+den_ha_tuyen_quang,tuyen_quang,attraction,"Đền Hạ Tuyên Quang","hours,vm",https://vi.wikipedia.org/wiki/%C4%90%E1%BB%81n_H%E1%BA%A1_(Tuy%C3%AAn_Quang)
+den_thuong_tuyen_quang,tuyen_quang,attraction,"Đền Thượng Tuyên Quang","hours,vm",https://www.openstreetmap.org/
+den_mau_y_la_tuyen_quang,tuyen_quang,attraction,"Đền Mẫu Ỷ La Tuyên Quang","hours,vm",https://www.openstreetmap.org/
+lang_det_lanh_lung_tam_tq,tuyen_quang,experience,"Làng dệt lanh truyền thống Lùng Tám","price,hours,vm",https://vi.wikipedia.org/wiki/L%C3%B9ng_T%C3%A1m
+lang_van_hoa_lo_lo_chai_tq,tuyen_quang,experience,"Làng văn hóa ẩm thực Lô Lô Chải","hours,vm",https://vi.wikipedia.org/wiki/L%C3%B4_L%C3%B4_Ch%E1%BA%A3i
+tam_la_thuoc_dao_do_hoang_su_phi,tuyen_quang,experience,"Trải nghiệm tắm lá thuốc Dao đỏ Hoàng Su Phì","price,hours,vm",https://www.openstreetmap.org/
+dinh_tan_trao_cay_da_tq,tuyen_quang,attraction,"Khu di tích Quốc gia đặc biệt Tân Trào","price,hours,vm",https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_khu_T%C3%A2n_Tr%C3%A0o
+banh_cuon_ba_ha_dong_van,tuyen_quang,restaurant,"Bánh Cuốn Trứng Nóng Bà Hà Đồng Văn","price,hours",https://www.openstreetmap.org/
+pho_trang_kim_quan_ba,tuyen_quang,restaurant,"Phở Gà Tráng Kìm Quản Bạ","price,hours",https://www.openstreetmap.org/
+nha_hang_ga_den_dong_van,tuyen_quang,restaurant,"Nhà hàng Lẩu Gà Đen & Thắng Cố Phố Cổ Đồng Văn","price,hours",https://www.openstreetmap.org/
+nha_hang_chay_tinh_tam_tq,tuyen_quang,restaurant,"Nhà hàng Chay Tịnh Tâm TP Tuyên Quang","price,hours",https://www.openstreetmap.org/
+nha_hang_am_thuc_xu_tuyen,tuyen_quang,restaurant,"Nhà hàng Ẩm thực Xứ Tuyên","price,hours",https://www.openstreetmap.org/
+nha_nghi_song_lo_tuyen_quang,tuyen_quang,lodging,"Nhà nghỉ Sông Lô TP Tuyên Quang","price",https://www.openstreetmap.org/
+homestay_na_hang_tuyen_quang,tuyen_quang,lodging,"Homestay Sinh thái Hồ Na Hang","price",https://www.openstreetmap.org/
+hoang_su_phi_lodge_tq,tuyen_quang,lodging,"Hoàng Su Phì Lodge","price",https://www.openstreetmap.org/
+bv_da_khoa_tinh_ha_giang_tq,tuyen_quang,hospital,"Bệnh viện Đa khoa Hà Giang","price",https://www.openstreetmap.org/
+ben_xe_khach_tuyen_quang,tuyen_quang,transport_hub,"Bến xe khách Tuyên Quang","price,hours",https://www.openstreetmap.org/
+doi_che_trai_tim_moc_chau,son_la,attraction,"Đồi chè Trái Tim Mộc Châu","hours,vm",https://www.openstreetmap.org/node/6888754586
+rung_thong_ban_ang_moc_chau,son_la,attraction,"Rừng thông Bản Áng","price,hours,vm",https://www.openstreetmap.org/node/4872048221
+cau_kinh_bach_long_moc_chau,son_la,attraction,"Cầu kính Bạch Long Mộc Châu","hours,vm",https://www.openstreetmap.org/way/1497497881
+thung_lung_man_na_ka_mc,son_la,attraction,"Thung lũng mận Nà Ka","price,hours,vm",https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_m%E1%BA%ADn_N%C3%A0_Ka
+moc_chau_island_exp,son_la,experience,"Khu du lịch Mộc Châu Island","price,hours,vm",https://www.openstreetmap.org/
+du_thuyen_quynh_nhai_ho_son_la,son_la,experience,"Du thuyền Quỳnh Nhai - Hồ Sơn La","price,hours,vm",https://www.openstreetmap.org/way/470512232
+ban_vat_moc_chau_exp,son_la,experience,"Bản Vặt Mộc Châu - Văn hóa và Ẩm thực Thái","price,hours,vm",https://www.openstreetmap.org/
+dinh_pha_luong_son_la,son_la,attraction,"Đỉnh Pha Luông","hours,vm",https://vi.wikipedia.org/wiki/Pha_Lu%C3%B4ng
+den_linh_son_thuy_tu_quynh_nhai,son_la,attraction,"Đền Linh Sơn Thủy Từ Quỳnh Nhai","hours,vm",https://vi.wikipedia.org/wiki/%C4%90%E1%BB%81n_Linh_S%C6%A1n_Th%E1%BB%A7y_T%E1%BB%AB
+chua_chien_vien_moc_chau,son_la,attraction,"Chùa Chiền Viện (Chùa Vặt Hồng Mộc Châu)","hours,vm",https://www.openstreetmap.org/
+bao_tang_tinh_son_la,son_la,attraction,"Bảo tàng tỉnh Sơn La","hours,vm",https://vi.wikipedia.org/wiki/Nh%C3%A0_t%C3%B9_S%C6%A1n_La
+nong_trai_dau_tay_chimi_moc_chau,son_la,experience,"Nông trại dâu tây và đặc sản Chimi Farm Mộc Châu","price,hours,vm",https://www.openstreetmap.org/
+suoi_khoang_nong_ban_mong_sl,son_la,attraction,"Suối khoáng nóng Bản Mòng TP Sơn La","price,hours,vm",https://www.openstreetmap.org/
+khu_suoi_khoang_ngoc_chien_mc,son_la,experience,"Trải nghiệm tắm khoáng nóng thảo dược Bản Lướt - Mộc Châu","price,hours,vm",https://www.openstreetmap.org/
+nha_hang_be_chao_64_moc_chau,son_la,restaurant,"Nhà hàng Bê Chao 64 Mộc Châu","price,hours",https://www.openstreetmap.org/
+nha_hang_ca_hoi_vuon_dao_mc,son_la,restaurant,"Nhà hàng Cá Hồi Vườn Đào Mộc Châu","price,hours",https://www.openstreetmap.org/
+nha_hang_chay_an_lac_moc_chau,son_la,restaurant,"Nhà hàng Chay An Lạc Mộc Châu","price,hours",https://www.openstreetmap.org/
+pho_bo_tay_bac_tp_son_la,son_la,restaurant,"Phở Bò Gia Truyền TP Sơn La","price,hours",https://www.openstreetmap.org/
+nha_hang_am_thuc_thai_son_la,son_la,restaurant,"Nhà hàng Ẩm thực Dân tộc Thái Sơn La","price,hours",https://www.openstreetmap.org/
+bun_ca_pho_sang_moc_chau,son_la,restaurant,"Quán Phở Sáng Thảo Nguyên Mộc Châu","price,hours",https://www.openstreetmap.org/
+bo_house_homestay_moc_chau,son_la,lodging,"Bơ House Homestay Mộc Châu","price",https://www.openstreetmap.org/
+muong_thanh_luxury_son_la,son_la,lodging,"Mường Thanh Luxury Sơn La","price",https://www.openstreetmap.org/
+nha_nghi_quynh_nhai_son_la,son_la,lodging,"Khách sạn Quỳnh Nhai Hồ Sơn La","price",https://www.openstreetmap.org/
+ta_xua_clouds_homestay_sl,son_la,lodging,"Tà Xùa Clouds Homestay Bắc Yên","price",https://www.openstreetmap.org/
+bv_da_khoa_moc_chau_sl,son_la,hospital,"Bệnh viện Đa khoa Mộc Châu","price",https://www.openstreetmap.org/
+nha_thuoc_long_chau_son_la,son_la,pharmacy,"Nhà thuốc Long Châu TP Sơn La","price,hours",https://www.openstreetmap.org/
+dac_san_sua_moc_chau_sl,son_la,shop,"Cửa hàng Đặc sản Sữa Mộc Châu và Chè Ô Long","price,hours",https://www.openstreetmap.org/
+ho_ba_be_thai_nguyen,thai_nguyen,attraction,"Hồ Ba Bể - Vườn quốc gia Ba Bể","hours,vm",https://vi.wikipedia.org/wiki/H%E1%BB%93_Ba_B%E1%BB%83
+dong_puong_ba_be_tn,thai_nguyen,attraction,"Động Puông Ba Bể","price,hours,vm",https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99ng_Pu%C3%B4ng
+thac_dau_dang_ba_be_tn,thai_nguyen,attraction,"Thác Đầu Đẳng","hours,vm",https://vi.wikipedia.org/wiki/Th%C3%A1c_%C4%90%E1%BA%A7u_%C4%90%E1%BA%B3ng
+ban_pac_ngoi_ba_be_exp,thai_nguyen,experience,"Bản Pác Ngòi Ba Bể - Văn hóa Tày & Ẩm thực","price,hours,vm",https://www.openstreetmap.org/
+atk_dinh_hoa_thai_nguyen,thai_nguyen,attraction,"Khu di tích ATK Định Hóa","hours,vm",https://www.openstreetmap.org/node/5630671423
+den_duom_thai_nguyen,thai_nguyen,attraction,"Đền Đuổm","hours,vm",https://www.openstreetmap.org/node/5614527823
+hang_phuong_hoang_suoi_mo_ga,thai_nguyen,attraction,"Hang Phượng Hoàng - Suối Mỏ Gà","price,hours,vm",https://www.openstreetmap.org/node/5630671921
+chua_hang_thai_nguyen,thai_nguyen,attraction,"Chùa Hang (Kim Sơn Tự) Thái Nguyên","hours,vm",https://www.openstreetmap.org/way/886412906
+trai_nghiem_hai_che_tan_cuong,thai_nguyen,experience,"Trải nghiệm hái và thưởng trà Tân Cương","price,hours,vm",https://vi.wikipedia.org/wiki/Tr%C3%A0_T%C3%A2n_C%C6%B0%C6%A1ng
+dong_hua_ma_ba_be_tn,thai_nguyen,attraction,"Động Hua Mạ Ba Bể","price,hours,vm",https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99ng_Hua_M%E1%BA%A1
+lang_nha_san_thai_hai_tn,thai_nguyen,attraction,"Khu bảo tồn Làng nhà sàn dân tộc sinh thái Thái Hải","price,hours,vm",https://www.openstreetmap.org/
+ho_ghenh_che_thai_nguyen,thai_nguyen,attraction,"Hồ Ghềnh Chè Sông Công","price,hours,vm",https://www.openstreetmap.org/
+banh_cuon_nong_minh_cau_tn,thai_nguyen,restaurant,"Bánh Cuốn Nóng & Phở Bò Minh Cầu Thái Nguyên","price,hours",https://www.openstreetmap.org/
+nha_hang_chay_sen_viet_tn,thai_nguyen,restaurant,"Nhà hàng Chay Sen Việt TP Thái Nguyên","price,hours",https://www.openstreetmap.org/
+bun_cha_pho_luong_ngoc_quyen_tn,thai_nguyen,restaurant,"Bún Chả & Phở Sáng Lương Ngọc Quyến Thái Nguyên","price,hours",https://www.openstreetmap.org/
+com_chay_tam_an_thai_nguyen,thai_nguyen,restaurant,"Quán Cơm Chay Tâm An Thái Nguyên","price,hours",https://www.openstreetmap.org/
+nha_hang_am_thuc_tay_thai_hai,thai_nguyen,restaurant,"Nhà hàng Ẩm thực Dân tộc Tày Thái Hải","price,hours",https://www.openstreetmap.org/
+nha_hang_ho_ba_be_pac_ngoi,thai_nguyen,restaurant,"Nhà hàng Ẩm thực Bản Pác Ngòi - Ba Bể","price,hours",https://www.openstreetmap.org/
+com_lam_ga_doi_bac_kan_tn,thai_nguyen,restaurant,"Nhà hàng Đặc sản Gà Đồi Cơm Lam Bắc Kạn","price,hours",https://www.openstreetmap.org/
+ba_be_lake_view_homestay_tn,thai_nguyen,lodging,"Ba Bể Lake View Homestay Bản Pác Ngòi","price",https://www.openstreetmap.org/
+khach_san_bac_kan_center_tn,thai_nguyen,lodging,"Khách sạn Bắc Kạn Center","price",https://www.openstreetmap.org/
+nha_nghi_atk_dinh_hoa_tn,thai_nguyen,lodging,"Nhà nghỉ Homestay Chợ Chu - ATK Định Hóa","price",https://www.openstreetmap.org/
+bv_da_khoa_bac_kan_tn,thai_nguyen,hospital,"Bệnh viện Đa khoa Bắc Kạn","price",https://www.openstreetmap.org/
+nha_thuoc_long_chau_thai_nguyen,thai_nguyen,pharmacy,"Nhà thuốc Long Châu TP Thái Nguyên","price,hours",https://www.openstreetmap.org/
+nha_thuoc_ba_be_bac_kan_tn,thai_nguyen,pharmacy,"Nhà thuốc Minh Tâm TP Bắc Kạn","price,hours",https://www.openstreetmap.org/
+tuong_dai_chien_thang_dbp,dien_bien,attraction,"Tượng đài Chiến thắng Điện Biên Phủ","hours,vm",https://www.openstreetmap.org/node/4275610390
+ho_pa_khoang_dien_bien,dien_bien,attraction,"Hồ Pá Khoang","price,hours,vm",https://vi.wikipedia.org/wiki/H%E1%BB%93_P%C3%A1_Khoang
+so_chi_huy_muong_phang_db,dien_bien,attraction,"Sở chỉ huy chiến dịch Mường Phăng","hours,vm",https://vi.wikipedia.org/wiki/M%C6%B0%E1%BB%9Dng_Ph%C4%83ng
+suoi_khoang_nong_u_va_db,dien_bien,attraction,"Suối khoáng nóng U Va","price,hours,vm",https://vi.wikipedia.org/wiki/Su%E1%BB%91i_kho%C3%A1ng_n%C3%B3ng_U_Va
+thanh_ban_phu_den_hoang_cong_chat,dien_bien,attraction,"Đền Hoàng Công Chất - Thành Bản Phủ","hours,vm",https://vi.wikipedia.org/wiki/Th%C3%A0nh_B%E1%BA%A3n_Ph%E1%BB%A7_(%C4%90i%E1%BB%87n_Bi%C3%AAn)
+ban_van_hoa_him_lam_2_db,dien_bien,experience,"Bản văn hóa Him Lam 2 - Ẩm thực và Múa Xòe Thái","price,hours,vm",https://www.openstreetmap.org/
+dong_pa_thom_dien_bien,dien_bien,attraction,"Động Pa Thơm","price,hours,vm",https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99ng_Pa_Th%C6%A1m
+cuc_tay_a_pa_chai_db,dien_bien,attraction,"Cực Tây A Pa Chải","hours,vm",https://www.openstreetmap.org/way/785085808
+deo_pha_din_dien_bien,dien_bien,attraction,"Đèo Pha Đin","hours,vm",https://vi.wikipedia.org/wiki/%C4%90%C3%A8o_Pha_%C4%90in
+chua_linh_quang_dien_bien,dien_bien,attraction,"Chùa Linh Quang TP Điện Biên Phủ","hours,vm",https://www.openstreetmap.org/
+den_tho_liet_si_chien_truong_dbp,dien_bien,attraction,"Đền thờ Liệt sĩ tại Chiến trường Điện Biên Phủ","hours,vm",https://www.openstreetmap.org/
+canh_dong_muong_thanh_db,dien_bien,attraction,"Cánh đồng Mường Thanh","hours,vm",https://vi.wikipedia.org/wiki/%C4%90%E1%BB%93ng_b%E1%BA%B1ng_M%C6%B0%E1%BB%9Dng_Thanh
+suoi_khoang_nong_hua_pe_db,dien_bien,attraction,"Khu du lịch Suối khoáng nóng Hua Pe","price,hours,vm",https://www.openstreetmap.org/
+trai_nghiem_thuyen_ho_pa_khoang,dien_bien,experience,"Đi thuyền khám phá Đảo Hoa Anh Đào Hồ Pá Khoang","price,hours,vm",https://www.openstreetmap.org/
+pho_bo_muong_thanh_db,dien_bien,restaurant,"Phở Bò và Bánh Cuốn Nóng Mường Thanh","price,hours",https://www.openstreetmap.org/
+nha_hang_chay_lien_hoa_db,dien_bien,restaurant,"Nhà hàng Chay Liên Hoa Điện Biên Phủ","price,hours",https://www.openstreetmap.org/
+bun_cha_dien_bien_phu,dien_bien,restaurant,"Quán Bún Chả & Bún Bò Sáng Điện Biên Phủ","price,hours",https://www.openstreetmap.org/
+com_chay_an_nhien_db,dien_bien,restaurant,"Quán Cơm Chay An Nhiên Mường Thanh","price,hours",https://www.openstreetmap.org/
+nha_hang_am_thuc_thai_ban_men,dien_bien,restaurant,"Nhà hàng Ẩm thực Thái Bản Mển","price,hours",https://www.openstreetmap.org/
+nha_hang_pa_khoang_muong_phang,dien_bien,restaurant,"Nhà hàng Gà Đồi Cơm Lam Mường Phăng","price,hours",https://www.openstreetmap.org/
+homestay_muong_thanh_db,dien_bien,lodging,"Homestay Hoa Ban TP Điện Biên Phủ","price",https://www.openstreetmap.org/
+nha_nghi_muong_nhe_db,dien_bien,lodging,"Nhà nghỉ Mường Nhé (Cửa ngõ A Pa Chải)","price",https://www.openstreetmap.org/
+dac_san_gao_dien_bien_shop,dien_bien,shop,"Cửa hàng Đặc sản Gạo Điện Biên và Thịt Trâu Gác Bếp","price,hours",https://www.openstreetmap.org/
+dong_nhi_thanh_lang_son,lang_son,attraction,"Động Nhị Thanh","hours,vm",https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99ng_Nh%E1%BB%8B_Thanh
+thanh_nha_mac_lang_son,lang_son,attraction,"Thành nhà Mạc Lạng Sơn","hours,vm",https://vi.wikipedia.org/wiki/Th%C3%A0nh_nh%C3%A0_M%E1%BA%A1c_(L%E1%BA%A1ng_S%C6%A1n)
+ai_chi_lang_lang_son,lang_son,attraction,"Khu di tích Ải Chi Lăng","price,hours,vm",https://www.openstreetmap.org/node/4753933781
+thao_nguyen_dong_lam_huu_lien,lang_son,attraction,"Thảo nguyên Đồng Lâm - Hữu Liên","hours,vm",https://vi.wikipedia.org/wiki/H%E1%BB%AFu_Li%C3%AAn
+lang_du_lich_quynh_son_bac_son,lang_son,experience,"Làng du lịch văn hóa Quỳnh Sơn Bắc Sơn","hours,vm",https://www.openstreetmap.org/node/4727121947
+dinh_na_lay_bac_son_ls,lang_son,attraction,"Đỉnh Nà Lay - Thung lũng Bắc Sơn","hours,vm",https://vi.wikipedia.org/wiki/Thung_l%C5%A9ng_B%E1%BA%AFc_S%C6%A1n
+den_ky_cung_lang_son,lang_son,attraction,"Đền Kỳ Cùng","hours,vm",https://vi.wikipedia.org/wiki/%C4%90%E1%BB%81n_K%E1%BB%B3_C%C3%B9ng
+pho_di_bo_ky_lua_lang_son,lang_son,experience,"Phố đi bộ Kỳ Lừa","hours,vm",https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_K%E1%BB%B3_L%E1%BB%ABa
+chua_thanh_lang_son,lang_son,attraction,"Chùa Thành (Diên Khánh Tự)","hours,vm",https://vi.wikipedia.org/wiki/Ch%C3%B9a_Th%C3%A0nh
+bao_tang_tinh_lang_son,lang_son,attraction,"Bảo tàng tỉnh Lạng Sơn","hours,vm",https://www.openstreetmap.org/
+cheo_kayak_ho_nong_dung_huu_lien,lang_son,experience,"Chèo Kayak Hồ Nông Dùng Hữu Liên","price,hours,vm",https://www.openstreetmap.org/
+khu_nghi_duong_tam_thao_duoc_mau_son,lang_son,experience,"Khu nghỉ dưỡng và Tắm lá thuốc người Dao Mẫu Sơn","price,hours,vm",https://vi.wikipedia.org/wiki/M%E1%BA%ABu_S%C6%A1n
+khu_sinh_thai_thac_khe_dau_hl,lang_son,attraction,"Khu sinh thái Suối khoáng và Thác Khe Dầu Hữu Liên","price,hours,vm",https://www.openstreetmap.org/
+dong_tam_thanh_lang_son,lang_son,attraction,"Động Tam Thanh","hours,vm",https://vi.wikipedia.org/wiki/Ch%C3%B9a_Tam_Thanh
+pho_chua_ba_hien_lang_son,lang_son,restaurant,"Phở Chua Bà Hiền Lạng Sơn","price,hours",https://www.openstreetmap.org/
+banh_cuon_trung_ky_lua_ls,lang_son,restaurant,"Bánh Cuốn Trứng Nóng Kỳ Lừa","price,hours",https://www.openstreetmap.org/
+nha_hang_chay_an_lac_lang_son,lang_son,restaurant,"Nhà hàng Chay An Lạc Lạng Sơn","price,hours",https://www.openstreetmap.org/
+pho_vit_quay_lang_son_ls,lang_son,restaurant,"Phở Vịt Quay Lá Mắc Mật TP Lạng Sơn","price,hours",https://www.openstreetmap.org/
+nha_hang_vit_quay_huong_nga_ls,lang_son,restaurant,"Nhà hàng Vịt Quay Hương Nga Lạng Sơn","price,hours",https://www.openstreetmap.org/
+nha_hang_thao_vien_khau_nhuc_ls,lang_son,restaurant,"Nhà hàng Thảo Viên - Khâu Nhục Xứ Lạng","price,hours",https://www.openstreetmap.org/
+am_thuc_tay_huu_lien_ls,lang_son,restaurant,"Nhà hàng Ẩm thực Dân tộc Tày Hữu Liên","price,hours",https://www.openstreetmap.org/
+rung_xanh_homestay_huu_lien,lang_son,lodging,"Rừng Xanh Homestay Hữu Liên","price",https://www.openstreetmap.org/
+homestay_quynh_son_bac_son_ls,lang_son,lodging,"Homestay Nhà Sàn Quỳnh Sơn Bắc Sơn","price",https://www.openstreetmap.org/
+bv_da_khoa_tinh_lang_son,lang_son,hospital,"Bệnh viện Đa khoa tỉnh Lạng Sơn","price",https://www.openstreetmap.org/
+nha_thuoc_long_chau_lang_son,lang_son,pharmacy,"Nhà thuốc Long Châu TP Lạng Sơn","price,hours",https://www.openstreetmap.org/
+nha_thuoc_huu_lien_huu_lung_ls,lang_son,pharmacy,"Nhà thuốc Minh Tâm Hữu Lũng - Hữu Liên","price,hours",https://www.openstreetmap.org/
