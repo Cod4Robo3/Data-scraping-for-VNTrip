@@ -1,0 +1,411 @@
+# tỉnh | loại (a = attraction, e = experience) | sở thích Q5 mà điểm này phục vụ | tên | cụm (hub)
+# Đây là TÊN GỢI Ý do Claude liệt kê từ hiểu biết chung, CHƯA có toạ độ, CHƯA xác minh. Agent phải tra ra toạ độ, giờ, giá và nguồn thật.
+# Tra không ra hoặc rơi ngoài ranh giới tỉnh thì bỏ dòng đó, không tự đặt toạ độ.
+lam_dong|a|nature,photography|Hồ Xuân Hương|Đà Lạt
+lam_dong|a|nature,adventure|Hồ Tuyền Lâm|Đà Lạt
+lam_dong|a|spiritual,nature|Thiền viện Trúc Lâm Đà Lạt|Đà Lạt
+lam_dong|a|spiritual,culture|Chùa Linh Phước|Đà Lạt
+lam_dong|a|culture,photography|Ga Đà Lạt|Đà Lạt
+lam_dong|a|nature,photography|Đồi chè Cầu Đất|Đà Lạt
+lam_dong|a|nature,adventure|Thác Pongour|Đà Lạt
+lam_dong|a|nightlife,food|Chợ đêm Đà Lạt|Đà Lạt
+lam_dong|a|beach,wellness|Bãi biển Mũi Né|Phan Thiết - Mũi Né
+lam_dong|a|nature,adventure|Bàu Trắng|Phan Thiết - Mũi Né
+lam_dong|a|nature,photography|Suối Tiên Mũi Né|Phan Thiết - Mũi Né
+lam_dong|a|beach,photography|Hải đăng Kê Gà|Phan Thiết - Mũi Né
+lam_dong|a|culture,spiritual|Tháp Chăm Po Sah Inư|Phan Thiết - Mũi Né
+lam_dong|a|beach|Đảo Phú Quý|Phú Quý
+lam_dong|a|nature,adventure|Hồ Tà Đùng|Gia Nghĩa
+tuyen_quang|a|culture,photography|Phố cổ Đồng Văn|Đồng Văn
+tuyen_quang|a|nature,adventure,photography|Đèo Mã Pì Lèng|Đồng Văn
+tuyen_quang|e|adventure,nature|Thuyền sông Nho Quế, hẻm Tu Sản|Đồng Văn
+tuyen_quang|a|culture,photography|Cột cờ Lũng Cú|Đồng Văn
+tuyen_quang|a|culture|Dinh thự họ Vương|Đồng Văn
+tuyen_quang|a|nature,photography|Núi đôi Quản Bạ|Hà Giang
+tuyen_quang|a|nature,photography|Ruộng bậc thang Hoàng Su Phì|Hoàng Su Phì
+tuyen_quang|a|wellness|Suối khoáng Mỹ Lâm|Tuyên Quang
+tuyen_quang|a|nature,adventure|Hồ thủy điện Na Hang|Na Hang
+tuyen_quang|a|spiritual|Đền Hạ Tuyên Quang|Tuyên Quang
+cao_bang|a|nature,photography|Thác Bản Giốc|Trùng Khánh
+cao_bang|a|culture,nature|Khu di tích Pác Bó, suối Lê Nin|Hà Quảng
+cao_bang|a|nature,photography|Núi Mắt Thần|Trùng Khánh
+cao_bang|a|culture|Làng đá Khuổi Ky|Trùng Khánh
+cao_bang|e|culture,shopping|Làng rèn Phúc Sen|Quảng Uyên
+cao_bang|a|nature,adventure|Phja Oắc - Phja Đén|Nguyên Bình
+cao_bang|a|spiritual,culture|Đền Kỳ Sầm|Cao Bằng
+cao_bang|e|culture,food|Phố đi bộ Kim Đồng|Cao Bằng
+lai_chau|a|nature,photography|Đèo Ô Quy Hồ|Tam Đường
+lai_chau|a|nature,adventure|Cầu kính Rồng Mây|Tam Đường
+lai_chau|a|nature,adventure|Thác Tác Tình|Tam Đường
+lai_chau|e|culture,food|Bản Sì Thâu Chải|Tam Đường
+lai_chau|a|nature,photography|Đồi chè Tân Uyên|Tân Uyên
+lai_chau|e|adventure,nature|Đỉnh Pu Ta Leng|Tam Đường
+lai_chau|a|wellness|Suối nước nóng Vàng Pó|Phong Thổ
+lai_chau|a|nature,photography|Cao nguyên Sìn Hồ|Sìn Hồ
+lao_cai|a|nature,adventure,photography|Fansipan (Sun World)|Sa Pa
+lao_cai|a|culture,photography|Bản Cát Cát|Sa Pa
+lao_cai|e|adventure,culture|Trekking Tả Van - Lao Chải|Sa Pa
+lao_cai|a|nature,photography|Núi Hàm Rồng|Sa Pa
+lao_cai|a|nature|Thác Bạc Sa Pa|Sa Pa
+lao_cai|e|wellness,culture|Tắm lá thuốc người Dao đỏ, Tả Phìn|Sa Pa
+lao_cai|e|culture,shopping,food|Chợ phiên Bắc Hà|Bắc Hà
+lao_cai|a|spiritual,culture|Đền Bảo Hà|Bảo Yên
+lao_cai|a|spiritual|Đền Thượng Lào Cai|Lào Cai
+lao_cai|a|nature,photography|Ruộng bậc thang La Pán Tẩn|Mù Cang Chải
+lao_cai|a|nature,photography|Đèo Khau Phạ|Mù Cang Chải
+lao_cai|e|adventure,nature|Du thuyền hồ Thác Bà|Yên Bình
+lao_cai|a|wellness|Suối nước nóng Trạm Tấu|Trạm Tấu
+thai_nguyen|a|nature,adventure,photography|Hồ Ba Bể|Ba Bể
+thai_nguyen|a|nature,adventure|Động Puông|Ba Bể
+thai_nguyen|a|nature|Thác Đầu Đẳng|Ba Bể
+thai_nguyen|e|culture,food|Homestay bản Pác Ngòi|Ba Bể
+thai_nguyen|a|culture|ATK Định Hóa|Định Hóa
+thai_nguyen|a|spiritual|Đền Đuổm|Phú Lương
+thai_nguyen|a|nature,adventure|Hang Phượng Hoàng, suối Mỏ Gà|Võ Nhai
+thai_nguyen|a|spiritual,culture|Chùa Hang Thái Nguyên|Thái Nguyên
+thai_nguyen|e|food,wellness|Trải nghiệm hái chè Tân Cương|Thái Nguyên
+dien_bien|a|culture,photography|Tượng đài Chiến thắng Điện Biên Phủ|Điện Biên Phủ
+dien_bien|a|nature,adventure|Hồ Pá Khoang|Điện Biên Phủ
+dien_bien|a|culture|Sở chỉ huy chiến dịch Mường Phăng|Điện Biên Phủ
+dien_bien|a|wellness|Suối khoáng nóng U Va|Điện Biên Phủ
+dien_bien|a|spiritual,culture|Đền Hoàng Công Chất, thành Bản Phủ|Điện Biên Phủ
+dien_bien|e|culture,food|Bản văn hoá Him Lam 2|Điện Biên Phủ
+dien_bien|a|adventure,nature|Động Pa Thơm|Điện Biên Phủ
+dien_bien|a|adventure,photography|Cực Tây A Pa Chải|Mường Nhé
+lang_son|a|nature,culture|Động Nhị Thanh|Lạng Sơn
+lang_son|a|culture|Thành nhà Mạc|Lạng Sơn
+lang_son|a|culture|Ải Chi Lăng|Chi Lăng
+lang_son|a|nature,adventure|Thảo nguyên Đồng Lâm, Hữu Liên|Hữu Lũng
+lang_son|e|culture,food|Làng du lịch Quỳnh Sơn, Bắc Sơn|Bắc Sơn
+lang_son|a|nature,photography|Đỉnh Nà Lay|Bắc Sơn
+lang_son|a|spiritual|Đền Kỳ Cùng|Lạng Sơn
+lang_son|e|nightlife,food,shopping|Phố đi bộ Kỳ Lừa|Lạng Sơn
+son_la|a|nature,photography|Đồi chè trái tim Mộc Châu|Mộc Châu
+son_la|a|nature|Rừng thông Bản Áng|Mộc Châu
+son_la|a|adventure,photography|Cầu kính Bạch Long|Mộc Châu
+son_la|a|nature,photography|Thung lũng mận Nà Ka|Mộc Châu
+son_la|e|adventure|Mộc Châu Island|Mộc Châu
+son_la|e|adventure,nature|Du thuyền Quỳnh Nhai, hồ Sơn La|Quỳnh Nhai
+son_la|e|culture,food|Bản Vặt|Mộc Châu
+son_la|a|adventure,nature|Pha Luông|Mộc Châu
+son_la|a|spiritual|Đền Linh Sơn Thủy Từ|Quỳnh Nhai
+phu_tho|a|nature,photography|Tam Đảo|Tam Đảo
+phu_tho|a|spiritual,culture|Thiền viện Trúc Lâm Tây Thiên|Tam Đảo
+phu_tho|a|nature|Hồ Đại Lải|Phúc Yên
+phu_tho|e|culture,food|Bản Lác Mai Châu|Mai Châu
+phu_tho|a|nature,photography|Đèo Thung Khe|Mai Châu
+phu_tho|a|adventure,nature|Hang Kia - Pà Cò|Mai Châu
+phu_tho|e|adventure,nature|Du thuyền hồ Hòa Bình, đảo Dừa|Hòa Bình
+phu_tho|a|wellness|Suối khoáng Kim Bôi|Kim Bôi
+phu_tho|a|wellness|Khoáng nóng Thanh Thủy|Thanh Thủy
+phu_tho|a|nature,adventure|Vườn quốc gia Xuân Sơn|Tân Sơn
+phu_tho|a|nature|Đồi chè Long Cốc|Tân Sơn
+bac_ninh|a|spiritual,culture|Chùa Phật Tích|Tiên Du
+bac_ninh|a|spiritual,culture|Chùa Dâu|Thuận Thành
+bac_ninh|a|spiritual,culture|Chùa Bút Tháp|Thuận Thành
+bac_ninh|a|spiritual,culture|Đền Đô|Từ Sơn
+bac_ninh|e|culture,shopping|Làng tranh Đông Hồ|Thuận Thành
+bac_ninh|a|spiritual,culture|Chùa Vĩnh Nghiêm|Yên Dũng
+bac_ninh|a|spiritual,nature,adventure|Tây Yên Tử|Sơn Động
+bac_ninh|a|nature,adventure|Khe Rỗ|Sơn Động
+bac_ninh|e|nature,food|Vườn vải Lục Ngạn, hồ Cấm Sơn|Lục Ngạn
+bac_ninh|e|culture,food|Làng quan họ Diềm|Bắc Ninh
+quang_ninh|a|beach|Bãi Cháy|Hạ Long
+quang_ninh|a|nature,adventure|Hang Sửng Sốt|Hạ Long
+quang_ninh|a|beach,photography|Đảo Ti Tốp|Hạ Long
+quang_ninh|a|spiritual,nature,adventure|Yên Tử|Uông Bí
+quang_ninh|a|wellness|Yoko Onsen Quang Hanh|Cẩm Phả
+quang_ninh|a|beach|Bãi biển Trà Cổ|Móng Cái
+quang_ninh|a|nature,adventure,photography|Bình Liêu, sống lưng khủng long|Bình Liêu
+quang_ninh|a|beach|Bãi Dài Vân Đồn|Vân Đồn
+quang_ninh|a|beach|Đảo Quan Lạn|Vân Đồn
+quang_ninh|a|nature,photography|Núi Bài Thơ|Hạ Long
+quang_ninh|a|spiritual|Đền Cửa Ông|Cẩm Phả
+ha_noi|a|photography,nature|Hồ Hoàn Kiếm|Hoàn Kiếm
+ha_noi|a|culture|Văn Miếu - Quốc Tử Giám|Ba Đình
+ha_noi|a|culture|Hoàng thành Thăng Long|Ba Đình
+ha_noi|a|culture|Lăng Chủ tịch Hồ Chí Minh|Ba Đình
+ha_noi|a|culture|Nhà tù Hỏa Lò|Hoàn Kiếm
+ha_noi|a|culture|Bảo tàng Dân tộc học Việt Nam|Cầu Giấy
+ha_noi|a|spiritual|Chùa Trấn Quốc|Tây Hồ
+ha_noi|a|nature,photography|Hồ Tây|Tây Hồ
+ha_noi|e|culture|Nhà hát múa rối nước Thăng Long|Hoàn Kiếm
+ha_noi|e|nightlife,food,shopping|Phố cổ và phố Tạ Hiện|Hoàn Kiếm
+ha_noi|e|culture,shopping|Làng gốm Bát Tràng|Gia Lâm
+ha_noi|a|nature,adventure|Vườn quốc gia Ba Vì|Ba Vì
+ha_noi|a|spiritual,nature|Chùa Hương|Mỹ Đức
+ha_noi|a|culture|Làng cổ Đường Lâm|Sơn Tây
+ha_noi|a|adventure|Công viên nước Hồ Tây|Tây Hồ
+hai_phong|a|beach|Bãi tắm Cát Cò|Cát Bà
+hai_phong|a|nature,adventure|Vườn quốc gia Cát Bà|Cát Bà
+hai_phong|e|adventure,nature,beach|Kayak vịnh Lan Hạ|Cát Bà
+hai_phong|a|culture,photography|Pháo đài Thần Công|Cát Bà
+hai_phong|a|nature|Động Trung Trang|Cát Bà
+hai_phong|a|beach|Bãi biển Đồ Sơn|Đồ Sơn
+hai_phong|a|beach,nature|Đảo Hòn Dấu|Đồ Sơn
+hai_phong|a|culture|Nhà hát lớn Hải Phòng|Hải Phòng
+hai_phong|a|spiritual,culture|Chùa Dư Hàng|Hải Phòng
+hai_phong|a|spiritual,culture|Côn Sơn - Kiếp Bạc|Chí Linh
+hai_phong|a|nature|Đảo Cò Chi Lăng Nam|Thanh Miện
+hai_phong|e|food|Food tour phố Cát Dài|Hải Phòng
+hung_yen|a|culture,spiritual|Phố Hiến, đền Mẫu|Hưng Yên
+hung_yen|a|culture,spiritual|Văn miếu Xích Đằng|Hưng Yên
+hung_yen|a|spiritual,culture|Chùa Keo Thái Bình|Vũ Thư
+hung_yen|a|spiritual,culture|Đền Trần Thái Bình|Hưng Hà
+hung_yen|a|spiritual|Đền Chử Đồng Tử|Khoái Châu
+hung_yen|e|culture,shopping|Làng nghề hương Cao Thôn|Hưng Yên
+hung_yen|a|beach,nature|Cồn Vành|Tiền Hải
+hung_yen|a|beach,nature|Cồn Đen|Thái Thụy
+hung_yen|e|food,nature|Vườn nhãn lồng Hưng Yên|Hưng Yên
+ninh_binh|a|nature,adventure|Đầm Vân Long|Gia Viễn
+ninh_binh|a|culture,spiritual|Nhà thờ đá Phát Diệm|Kim Sơn
+ninh_binh|e|adventure,nature|Vườn chim Thung Nham|Hoa Lư
+ninh_binh|a|spiritual,nature|Chùa Tam Chúc|Kim Bảng
+ninh_binh|a|spiritual,culture|Đền Trần Nam Định|Nam Định
+ninh_binh|a|nature,adventure|Vườn quốc gia Xuân Thủy|Giao Thủy
+ninh_binh|a|beach|Bãi biển Thịnh Long|Hải Hậu
+ninh_binh|a|wellness|Suối khoáng Kênh Gà|Gia Viễn
+ninh_binh|e|nightlife,photography|Phố đi bộ hồ Kỳ Lân|Ninh Bình
+ninh_binh|a|spiritual,photography|Nhà thờ đổ Hải Lý|Hải Hậu
+thanh_hoa|a|beach|Bãi biển Sầm Sơn|Sầm Sơn
+thanh_hoa|a|spiritual,photography|Đền Độc Cước, hòn Trống Mái|Sầm Sơn
+thanh_hoa|a|beach|Bãi biển Hải Tiến|Hoằng Hóa
+thanh_hoa|a|beach|Bãi Đông, Nghi Sơn|Nghi Sơn
+thanh_hoa|a|culture|Thành nhà Hồ|Vĩnh Lộc
+thanh_hoa|a|culture|Khu di tích Lam Kinh|Thọ Xuân
+thanh_hoa|a|nature,adventure|Khu bảo tồn Pù Luông|Bá Thước
+thanh_hoa|e|adventure,nature|Bè tre suối Chàm, guồng nước Pù Luông|Bá Thước
+thanh_hoa|a|nature|Thác Hiêu|Bá Thước
+thanh_hoa|a|nature|Suối cá thần Cẩm Lương|Cẩm Thủy
+thanh_hoa|a|culture,photography|Cầu Hàm Rồng|Thanh Hóa
+thanh_hoa|a|nature|Vườn quốc gia Bến En|Như Thanh
+nghe_an|a|beach|Bãi biển Cửa Lò|Cửa Lò
+nghe_an|a|beach,nature|Đảo Lan Châu|Cửa Lò
+nghe_an|a|culture|Làng Sen quê Bác|Nam Đàn
+nghe_an|a|culture|Khu mộ bà Hoàng Thị Loan|Nam Đàn
+nghe_an|a|spiritual|Đền Cờn|Quỳnh Lưu
+nghe_an|a|spiritual,nature|Đền thờ vua Quang Trung, núi Dũng Quyết|Vinh
+nghe_an|a|nature,adventure|Vườn quốc gia Pù Mát|Con Cuông
+nghe_an|a|nature,adventure|Thác Khe Kèm|Con Cuông
+nghe_an|e|adventure,nature|Thuyền sông Giăng|Con Cuông
+nghe_an|a|nature,photography|Đồi chè Thanh Chương|Thanh Chương
+nghe_an|a|beach|Bãi biển Quỳnh|Quỳnh Lưu
+nghe_an|a|nature,photography|Cánh đồng hoa hướng dương Nghĩa Đàn|Nghĩa Đàn
+ha_tinh|a|beach|Bãi biển Thiên Cầm|Cẩm Xuyên
+ha_tinh|a|beach|Bãi biển Xuân Thành|Nghi Xuân
+ha_tinh|a|beach|Bãi biển Lộc Hà|Lộc Hà
+ha_tinh|a|culture|Khu lưu niệm Nguyễn Du|Nghi Xuân
+ha_tinh|a|culture|Ngã ba Đồng Lộc|Can Lộc
+ha_tinh|a|spiritual,nature|Chùa Hương Tích|Can Lộc
+ha_tinh|a|nature,adventure|Vườn quốc gia Vũ Quang|Vũ Quang
+ha_tinh|a|nature|Hồ Kẻ Gỗ|Cẩm Xuyên
+ha_tinh|a|wellness|Suối nước nóng Sơn Kim|Hương Sơn
+ha_tinh|a|spiritual|Đền Chợ Củi|Nghi Xuân
+ha_tinh|a|beach,photography|Đèo Ngang, bãi Đá Nhảy|Kỳ Anh
+quang_tri|a|nature,adventure|Động Phong Nha|Phong Nha
+quang_tri|a|nature,adventure|Động Thiên Đường|Phong Nha
+quang_tri|e|adventure,nature|Sông Chày - Hang Tối|Phong Nha
+quang_tri|a|wellness,nature|Suối Nước Moọc|Phong Nha
+quang_tri|a|beach|Bãi biển Nhật Lệ|Đồng Hới
+quang_tri|a|adventure,nature,photography|Cồn cát Quang Phú|Đồng Hới
+quang_tri|a|beach,photography|Bãi Đá Nhảy|Bố Trạch
+quang_tri|a|culture|Địa đạo Vịnh Mốc|Vĩnh Linh
+quang_tri|a|beach|Bãi biển Cửa Tùng|Vĩnh Linh
+quang_tri|a|culture|Thành cổ Quảng Trị|Quảng Trị
+quang_tri|a|culture|Cầu Hiền Lương - sông Bến Hải|Vĩnh Linh
+quang_tri|a|spiritual,culture|Nhà thờ La Vang|Hải Lăng
+quang_tri|a|spiritual,culture|Vũng Chùa - Đảo Yến|Quảng Trạch
+quang_tri|a|beach|Đảo Cồn Cỏ|Cồn Cỏ
+hue|a|culture,photography|Đại Nội Huế|Huế
+hue|a|spiritual,culture|Chùa Thiên Mụ|Huế
+hue|a|culture|Lăng Khải Định|Huế
+hue|a|culture,nature|Lăng Tự Đức|Huế
+hue|a|culture|Lăng Minh Mạng|Huế
+hue|a|beach|Bãi biển Thuận An|Phú Vang
+hue|a|beach|Bãi biển Lăng Cô|Phú Lộc
+hue|a|nature,adventure|Vườn quốc gia Bạch Mã|Phú Lộc
+hue|e|nature,photography|Đầm Chuồn, phá Tam Giang|Phú Vang
+hue|e|culture,adventure|Thuyền rồng nghe ca Huế sông Hương|Huế
+hue|e|culture,shopping|Làng hương Thủy Xuân|Huế
+hue|e|nightlife,food|Phố đi bộ Phạm Ngũ Lão - Chu Văn An|Huế
+hue|a|wellness|Suối khoáng Mỹ An|Phú Vang
+hue|a|wellness,adventure|Alba Thanh Tân|Phong Điền
+da_nang|a|beach|Bãi biển Mỹ Khê|Đà Nẵng
+da_nang|a|beach|Bãi biển Non Nước|Ngũ Hành Sơn
+da_nang|a|beach|Bãi biển An Bàng|Hội An
+da_nang|a|beach|Bãi biển Cửa Đại|Hội An
+da_nang|a|beach,adventure|Cù Lao Chàm|Hội An
+da_nang|a|nature,photography|Bán đảo Sơn Trà|Đà Nẵng
+da_nang|a|spiritual|Chùa Linh Ứng Sơn Trà|Đà Nẵng
+da_nang|a|adventure,photography|Bà Nà Hills|Hòa Vang
+da_nang|a|spiritual,nature|Ngũ Hành Sơn|Ngũ Hành Sơn
+da_nang|a|photography,nightlife|Cầu Rồng|Đà Nẵng
+da_nang|a|culture,photography|Phố cổ Hội An, Chùa Cầu|Hội An
+da_nang|a|culture|Thánh địa Mỹ Sơn|Duy Xuyên
+da_nang|a|culture|Bảo tàng Điêu khắc Chăm|Đà Nẵng
+da_nang|e|adventure,nature|Rừng dừa Bảy Mẫu, thuyền thúng|Hội An
+da_nang|e|culture,food|Làng rau Trà Quế|Hội An
+da_nang|e|culture,shopping|Làng gốm Thanh Hà|Hội An
+da_nang|a|wellness|Suối khoáng nóng Núi Thần Tài|Hòa Vang
+da_nang|a|nature,photography|Đèo Hải Vân|Liên Chiểu
+quang_ngai|a|beach|Bãi biển Mỹ Khê Quảng Ngãi|Quảng Ngãi
+quang_ngai|a|beach|Bãi biển Sa Huỳnh|Đức Phổ
+quang_ngai|a|beach,nature|Đảo Lý Sơn, cổng Tò Vò|Lý Sơn
+quang_ngai|a|beach|Đảo Bé Lý Sơn|Lý Sơn
+quang_ngai|a|spiritual|Chùa Hang Lý Sơn|Lý Sơn
+quang_ngai|a|spiritual,nature|Chùa Thiên Ấn|Quảng Ngãi
+quang_ngai|a|beach,photography|Gành Yến, bãi Ba Làng An|Bình Sơn
+quang_ngai|a|spiritual,culture|Nhà thờ gỗ Kon Tum|Kon Tum
+quang_ngai|a|nature,adventure|Thác Pa Sỹ|Măng Đen
+quang_ngai|a|nature|Hồ Đắk Ke|Măng Đen
+quang_ngai|a|spiritual|Tượng Đức Mẹ Măng Đen|Măng Đen
+quang_ngai|a|adventure,culture|Cột mốc ba biên Bờ Y|Ngọc Hồi
+quang_ngai|e|culture,food|Làng Kon K'tu|Kon Tum
+quang_ngai|a|wellness|Suối khoáng Thạch Bích|Trà Bồng
+gia_lai|a|beach|Bãi biển Quy Nhơn|Quy Nhơn
+gia_lai|a|beach,photography|Kỳ Co|Nhơn Lý
+gia_lai|a|beach,photography|Eo Gió|Nhơn Lý
+gia_lai|a|beach|Hòn Khô|Nhơn Hải
+gia_lai|a|culture|Tháp Đôi|Quy Nhơn
+gia_lai|a|culture|Tháp Bánh Ít|Tuy Phước
+gia_lai|a|culture|Bảo tàng Quang Trung|Tây Sơn
+gia_lai|a|spiritual|Tịnh xá Ngọc Hòa, tượng Phật đôi|Nhơn Lý
+gia_lai|a|nature,photography|Biển Hồ Pleiku|Pleiku
+gia_lai|a|nature,adventure|Núi lửa Chư Đăng Ya|Chư Păh
+gia_lai|a|spiritual|Chùa Minh Thành|Pleiku
+gia_lai|a|nature,adventure|Vườn quốc gia Kon Ka Kinh|Mang Yang
+gia_lai|a|nature|Thác Phú Cường|Chư Sê
+gia_lai|a|wellness|Suối khoáng Hội Vân|Phù Cát
+dak_lak|a|nature,adventure|Thác Dray Nur|Buôn Ma Thuột
+dak_lak|a|nature,culture|Hồ Lắk|Lắk
+dak_lak|a|nature,adventure|Vườn quốc gia Yok Đôn|Buôn Đôn
+dak_lak|e|culture,adventure|Buôn Đôn, cầu treo|Buôn Đôn
+dak_lak|e|culture|Buôn Ako Dhong|Buôn Ma Thuột
+dak_lak|a|spiritual|Chùa Sắc Tứ Khải Đoan|Buôn Ma Thuột
+dak_lak|a|beach,photography|Gành Đá Đĩa|Tuy An
+dak_lak|a|beach,photography|Bãi Xép|Tuy An
+dak_lak|a|beach,photography|Mũi Điện|Đông Hòa
+dak_lak|a|beach|Bãi biển Tuy Hòa|Tuy Hòa
+dak_lak|a|culture|Tháp Nhạn|Tuy Hòa
+dak_lak|a|nature,food|Đầm Ô Loan|Tuy An
+dak_lak|a|beach|Vịnh Xuân Đài|Sông Cầu
+dak_lak|a|spiritual,culture|Nhà thờ Mằng Lăng|Tuy An
+khanh_hoa|a|beach|Bãi biển Trần Phú Nha Trang|Nha Trang
+khanh_hoa|a|beach|Bãi Dài Cam Ranh|Cam Lâm
+khanh_hoa|e|beach,adventure|Lặn ngắm san hô Hòn Mun|Nha Trang
+khanh_hoa|a|beach|Đảo Bình Ba|Cam Ranh
+khanh_hoa|a|beach|Dốc Lết|Ninh Hòa
+khanh_hoa|a|adventure,beach|VinWonders Nha Trang|Nha Trang
+khanh_hoa|a|spiritual,culture|Tháp Bà Ponagar|Nha Trang
+khanh_hoa|a|spiritual|Chùa Long Sơn|Nha Trang
+khanh_hoa|a|culture|Viện Hải dương học|Nha Trang
+khanh_hoa|a|photography,nature|Hòn Chồng|Nha Trang
+khanh_hoa|a|wellness|Suối khoáng nóng I-Resort|Nha Trang
+khanh_hoa|a|wellness|Tắm bùn Tháp Bà|Nha Trang
+khanh_hoa|a|beach,photography|Vịnh Vĩnh Hy|Ninh Hải
+khanh_hoa|a|nature,adventure|Vườn quốc gia Núi Chúa|Ninh Hải
+khanh_hoa|a|culture|Tháp Po Klong Garai|Phan Rang
+khanh_hoa|a|nature,adventure,photography|Đồi cát Nam Cương|Phan Rang
+khanh_hoa|a|beach|Bãi biển Ninh Chữ|Phan Rang
+dong_nai|a|nature,adventure|Hồ Trị An|Vĩnh Cửu
+dong_nai|a|nature,adventure|Thác Giang Điền|Trảng Bom
+dong_nai|a|nature,adventure|Núi Chứa Chan|Xuân Lộc
+dong_nai|a|adventure|Khu du lịch Bửu Long|Biên Hòa
+dong_nai|a|adventure|Công viên Suối Mơ|Tân Phú
+dong_nai|a|culture|Chiến khu Đ|Vĩnh Cửu
+dong_nai|a|nature,adventure|Vườn quốc gia Bù Gia Mập|Bù Gia Mập
+dong_nai|a|culture|Căn cứ Tà Thiết|Lộc Ninh
+dong_nai|e|culture|Sóc Bom Bo|Bù Đăng
+dong_nai|e|food,nature|Vườn trái cây Long Khánh|Long Khánh
+dong_nai|a|wellness,nature|Khu sinh thái Bò Cạp Vàng|Nhơn Trạch
+tay_ninh|a|spiritual,culture|Tòa Thánh Tây Ninh|Tây Ninh
+tay_ninh|a|adventure,nature,photography|Núi Bà Đen|Tây Ninh
+tay_ninh|a|spiritual|Chùa Bà Đen|Tây Ninh
+tay_ninh|a|nature,photography|Hồ Dầu Tiếng|Dương Minh Châu
+tay_ninh|a|nature,adventure|Vườn quốc gia Lò Gò - Xa Mát|Tân Biên
+tay_ninh|a|culture|Căn cứ Trung ương Cục miền Nam|Tân Biên
+tay_ninh|e|food,culture|Làng nghề bánh tráng phơi sương Trảng Bàng|Trảng Bàng
+tay_ninh|a|nature,adventure|Làng nổi Tân Lập|Mộc Hóa
+tay_ninh|a|culture|Nhà Trăm Cột|Cần Đước
+tay_ninh|a|nature,wellness|Cánh đồng bất tận, khu dược liệu Đồng Tháp Mười|Mộc Hóa
+ho_chi_minh_city|a|culture,photography|Bưu điện Trung tâm Sài Gòn|Quận 1
+ho_chi_minh_city|a|culture|Địa đạo Củ Chi|Củ Chi
+ho_chi_minh_city|a|spiritual,culture|Chùa Bà Thiên Hậu|Chợ Lớn
+ho_chi_minh_city|a|spiritual|Chùa Ngọc Hoàng|Quận 1
+ho_chi_minh_city|a|photography|Landmark 81 SkyView|Bình Thạnh
+ho_chi_minh_city|e|nightlife,food|Phố đi bộ Bùi Viện|Quận 1
+ho_chi_minh_city|a|nature,adventure|Rừng ngập mặn Cần Giờ|Cần Giờ
+ho_chi_minh_city|a|nature|Thảo Cầm Viên|Quận 1
+ho_chi_minh_city|a|adventure|Công viên Đầm Sen|Quận 11
+ho_chi_minh_city|a|adventure|Suối Tiên|Thủ Đức
+ho_chi_minh_city|a|beach|Bãi Sau Vũng Tàu|Vũng Tàu
+ho_chi_minh_city|a|beach|Bãi Trước Vũng Tàu|Vũng Tàu
+ho_chi_minh_city|a|spiritual,photography|Tượng Chúa Kitô Vua|Vũng Tàu
+ho_chi_minh_city|a|photography,nature|Hải đăng Vũng Tàu|Vũng Tàu
+ho_chi_minh_city|a|beach|Bãi biển Hồ Tràm|Xuyên Mộc
+ho_chi_minh_city|a|wellness|Suối khoáng Bình Châu|Xuyên Mộc
+ho_chi_minh_city|a|beach|Bãi Đầm Trầu, Côn Đảo|Côn Đảo
+ho_chi_minh_city|a|culture|Nhà tù Côn Đảo|Côn Đảo
+ho_chi_minh_city|a|adventure|Khu du lịch Đại Nam|Thủ Dầu Một
+dong_thap|a|nature,photography|Vườn quốc gia Tràm Chim|Tam Nông
+dong_thap|a|nature,photography|Làng hoa Sa Đéc|Sa Đéc
+dong_thap|a|culture|Khu di tích Nguyễn Sinh Sắc|Cao Lãnh
+dong_thap|a|culture,nature|Khu di tích Gò Tháp|Tháp Mười
+dong_thap|a|spiritual|Chùa Lá Sen (Phước Kiển)|Châu Thành
+dong_thap|a|spiritual,culture|Chùa Vĩnh Tràng|Mỹ Tho
+dong_thap|a|nature,adventure|Đồng Sen Tháp Mười|Tháp Mười
+dong_thap|a|culture|Làng cổ Đông Hòa Hiệp|Cái Bè
+dong_thap|e|food,nature|Vườn trái cây Cái Bè|Cái Bè
+dong_thap|a|nature|Trại rắn Đồng Tâm|Châu Thành
+dong_thap|a|beach|Bãi biển Tân Thành|Gò Công
+an_giang|a|beach|Bãi Sao|Phú Quốc
+an_giang|a|beach|Bãi Dài Phú Quốc|Phú Quốc
+an_giang|a|beach|Bãi Trường|Phú Quốc
+an_giang|a|adventure,beach|Cáp treo Hòn Thơm|Phú Quốc
+an_giang|a|adventure|VinWonders Phú Quốc|Phú Quốc
+an_giang|e|nightlife,food,shopping|Chợ đêm Phú Quốc|Phú Quốc
+an_giang|a|nature,adventure|Suối Tranh|Phú Quốc
+an_giang|a|spiritual,photography|Chùa Hộ Quốc|Phú Quốc
+an_giang|a|spiritual,culture|Miếu Bà Chúa Xứ Núi Sam|Châu Đốc
+an_giang|a|nature,adventure,photography|Rừng tràm Trà Sư|Tịnh Biên
+an_giang|a|spiritual,nature|Núi Cấm|Tịnh Biên
+an_giang|a|culture|Khu di tích Óc Eo - Ba Thê|Thoại Sơn
+an_giang|a|beach,photography|Hòn Phụ Tử|Kiên Lương
+an_giang|a|beach|Mũi Nai|Hà Tiên
+an_giang|a|beach,adventure|Quần đảo Nam Du|Nam Du
+an_giang|a|culture|Khu lưu niệm Tôn Đức Thắng|Long Xuyên
+vinh_long|a|spiritual,culture|Chùa Tiên Châu|Vĩnh Long
+vinh_long|a|spiritual,culture|Văn Thánh Miếu Vĩnh Long|Vĩnh Long
+vinh_long|e|food,nature,adventure|Vườn trái cây cù lao An Bình|Vĩnh Long
+vinh_long|e|culture,shopping|Làng gạch gốm Mang Thít|Mang Thít
+vinh_long|a|adventure,nature|Cồn Phụng|Bến Tre
+vinh_long|e|culture,food,shopping|Làng nghề kẹo dừa Bến Tre|Bến Tre
+vinh_long|a|nature|Sân chim Vàm Hồ|Ba Tri
+vinh_long|a|spiritual,nature|Ao Bà Om, chùa Âng|Trà Vinh
+vinh_long|a|spiritual,culture|Chùa Hang Trà Vinh|Trà Vinh
+vinh_long|a|beach|Bãi biển Ba Động|Duyên Hải
+vinh_long|e|culture,adventure|Cồn Chim|Trà Vinh
+can_tho|a|nature,adventure|Vườn cò Bằng Lăng|Thốt Nốt
+can_tho|a|adventure,nature|Làng du lịch Mỹ Khánh|Phong Điền
+can_tho|e|food,nature|Vườn trái cây Phong Điền|Phong Điền
+can_tho|e|food,culture|Lò hủ tiếu Cái Răng|Cái Răng
+can_tho|e|nightlife,food,shopping|Chợ đêm Ninh Kiều|Ninh Kiều
+can_tho|a|spiritual,culture|Chùa Ông Cần Thơ|Ninh Kiều
+can_tho|a|spiritual,culture|Chùa Dơi|Sóc Trăng
+can_tho|a|spiritual,culture|Chùa Đất Sét|Sóc Trăng
+can_tho|a|spiritual,culture|Chùa Som Rong|Sóc Trăng
+can_tho|a|nature,adventure|Khu bảo tồn Lung Ngọc Hoàng|Phụng Hiệp
+can_tho|e|culture,shopping|Chợ nổi Ngã Năm|Ngã Năm
+can_tho|a|beach,nature|Khu du lịch Hồ Bể|Vĩnh Châu
+ca_mau|a|nature,photography|Mũi Cà Mau|Ngọc Hiển
+ca_mau|a|nature,adventure|Rừng U Minh Hạ|U Minh
+ca_mau|a|beach|Bãi Khai Long|Ngọc Hiển
+ca_mau|a|beach,nature|Hòn Đá Bạc|Trần Văn Thời
+ca_mau|a|culture|Nhà Công tử Bạc Liêu|Bạc Liêu
+ca_mau|a|photography,nature|Điện gió Bạc Liêu|Bạc Liêu
+ca_mau|a|spiritual|Quan Âm Phật Đài|Bạc Liêu
+ca_mau|a|culture|Khu lưu niệm Đờn ca tài tử Cao Văn Lầu|Bạc Liêu
+ca_mau|a|nature|Vườn chim Bạc Liêu|Bạc Liêu
+ca_mau|a|spiritual,culture|Nhà thờ Tắc Sậy|Giá Rai
+ca_mau|e|nature,adventure|Xuồng máy rừng đước Năm Căn|Năm Căn
+ca_mau|e|food|Vuông tôm sinh thái Rạch Gốc|Ngọc Hiển

@@ -1,0 +1,180 @@
+{
+ "_note": "Dựng từ data/pois.json trên main 75593d0. Không có mục nào nằm trong danh sách id mà test đang dùng.",
+ "bo": {
+  "_ly_do": "Không phải điểm du lịch, tên vô nghĩa, hoặc đã đóng cửa",
+  "ids": [
+   "cau_nong_tien",
+   "cau_tinh_huc",
+   "cau_binh_ca",
+   "new_river_bridge",
+   "day_street_market",
+   "deo_but_thai_binh",
+   "gardens_by_the_locals",
+   "orchid_house",
+   "khong_gian_sinh_hoat_cong_cong_vuon_hoa_cay_xanh_noi_luyen_tap_the_thao_va_khong_gian_van_hoa_ho_chi_minh",
+   "cau_treo_keng_mo",
+   "cau_treo_ta_leng",
+   "cau_pho_moi",
+   "cau_coc_leu",
+   "cau_ben_tuong",
+   "thuy_dien_thac_gieng",
+   "french_tank",
+   "french_105_mm_cannon",
+   "french_artillery_pieces",
+   "cong_vien_vu_a_dinh",
+   "stunning_mountain_road",
+   "old_rusty_tank_wreck",
+   "football_field",
+   "boat_pass",
+   "beginning_of_road_to_dinosaur_backbone",
+   "hot_spring",
+   "viet_tri_city_pop_280_000",
+   "san_van_dong_viet_tri",
+   "cau_hac_tri",
+   "tire_slide",
+   "khuon_vien_vinh_ninh_1",
+   "dolphinarium_closed",
+   "vuon_hoa",
+   "cong_vien_phan_khu_monaco",
+   "cung_thanh_nien",
+   "cau_la_tien",
+   "cong_vien_hoa_vang",
+   "turkiye_park",
+   "nguyen_thi_minh_khai",
+   "nha_tho_luong_toc_dai_ton",
+   "market",
+   "san_van_dong_ha_tinh",
+   "banh_my_da_nang",
+   "dong_phu_ward_s_place_of_worship",
+   "trung_tam_thanh_thieu_nhi_hue",
+   "highland_eco_tours",
+   "bung_binh_chinh_dak_bla",
+   "cong_vien_23_3_nghia_hanh",
+   "market_2_produce_and_fish",
+   "showroom",
+   "cong_vien_my_gia_2_khu_a",
+   "temple",
+   "an_tuong",
+   "san_van_dong_dong_nai",
+   "cau_hiep_hoa",
+   "cau_buu_hoa",
+   "cau_an_hao",
+   "thanh_pho_tan_an",
+   "quang_truong_trung_tam_trang_bang",
+   "cau_go_dau",
+   "cau_phu_long",
+   "thuan_an_thanh_pho_ho_chi_minh",
+   "binh_my_thanh_pho_ho_chi_minh",
+   "cau_quay_my_tho",
+   "cau_rach_mieu_2",
+   "tan_long",
+   "orchard",
+   "truong_dai_hoc_an_giang_dai_hoc_quoc_gia_thanh_pho_ho_chi_minh",
+   "san_van_dong_an_giang",
+   "nha_co_ben_kia_cau",
+   "cong_vien_bon_nuoc",
+   "xk_club"
+  ]
+ },
+ "trung": {
+  "_ly_do": "Cùng một nơi với POI ở cột 'giu'. Bỏ bản này, giữ bản kia",
+  "cap": [
+   {
+    "bo": "to_thi_mountain",
+    "giu": "nui_to_thi"
+   },
+   {
+    "bo": "ca_hoi_mau_son",
+    "giu": "khu_du_lich_mau_son"
+   },
+   {
+    "bo": "pu_pha_din_viewing_tower",
+    "giu": "pha_din_long_gio"
+   },
+   {
+    "bo": "entrance_to_beatrice_hill",
+    "giu": "doi_him_lam"
+   },
+   {
+    "bo": "suoi_mo",
+    "giu": "khu_du_lich_sinh_thai_suoi_mo"
+   },
+   {
+    "bo": "phi_long_than_toc",
+    "giu": "sun_world_ha_long"
+   },
+   {
+    "bo": "diem_phung_thi",
+    "giu": "trung_tam_nghe_thuat_diem_phung_thi"
+   },
+   {
+    "bo": "temple_dinh_lac_giao",
+    "giu": "dinh_lac_giao"
+   }
+  ]
+ },
+ "bo_khi_da_co_thay_the": {
+  "_ly_do": "Quán ăn, chỗ ngủ, cửa hàng có tên rác. Bỏ sau khi tỉnh đó đã có đủ định mức mới, vì thiếu quán hoặc thiếu phòng thì tám bước từ chối cả chuyến",
+  "ids": [
+   "omg",
+   "xing",
+   "sinh_to",
+   "cong_ty_inmobi",
+   "local_convenience_store",
+   "ls_mart",
+   "bin",
+   "ngan",
+   "mixue",
+   "mixue_quang_ngai",
+   "nabo_juice_shop",
+   "vibes",
+   "restaurant_with_vegetarian_options",
+   "local_noodle_shop",
+   "good_street_food",
+   "great_food_in_old_building",
+   "ca_phe",
+   "khoi_coffee_bida",
+   "nha_cong_vu_tinh_uy_tinh_ninh_thuan",
+   "homestay",
+   "mini",
+   "nha_nghi",
+   "guesthouse",
+   "container",
+   "nobipet_sieu_thi_thu_cung",
+   "commercial_ttcplazagialai_stories_4",
+   "pho",
+   "pho_nghe_an",
+   "pho_hu_tieu_chay_name_tbc",
+   "cau_me_transport_service_cooperative",
+   "thanh_pho_hue"
+  ]
+ },
+ "doi_loai": [
+  {
+   "id": "che_co_huong",
+   "tu": "attraction",
+   "thanh": "restaurant"
+  }
+ ],
+ "kiem_lai": {
+  "_ly_do": "Có thể đúng nhưng tên hoặc toạ độ đáng ngờ. Tra nguồn: đúng thì sửa tên cho tử tế và giữ, không tra ra thì bỏ",
+  "ids": [
+   "cang_bac_me",
+   "thien_truong_bao_dien",
+   "cong_vien_thuy_vy",
+   "hang_phia_diem",
+   "khu_trung_bay_may_bay",
+   "dinh_an_ha",
+   "nha_truyen_thong_huyen_quang_xuong",
+   "ngoc_dich_lake",
+   "yen_phu_park",
+   "hai_cay_long_nao_biet_dien_bao_dai",
+   "thac_rang",
+   "den_ba_chua_kho_hung_yen",
+   "honey_bee_farm",
+   "bac_ninh_museum",
+   "khach_san_hoang_gia_correct_location",
+   "tom_coffee"
+  ]
+ }
+}

@@ -1,32 +1,33 @@
 // ============================================================
-//  RUN.JS - Main orchestrator for VietNamTrip 34-Province Bot
+//  RUN.JS v4.0 - Plan v4 Orchestrator for VietNamTrip 34 Provinces
 //
 //  Usage:
-//    node run.js --step=all
-//    node run.js --step=pois [--province=lam_dong] [--resume]
-//    node run.js --step=edges
-//    node run.js --step=context
-//    node run.js --step=validate
+//    node run.js --step=clean-baseline
+//    node run.js --step=pois [--province=da_nang] [--no-final-merge] [--offline] [--skip-wiki]
+//    node run.js --step=merge [--skip-wiki]
+//    node run.js --step=edges [--province=da_nang]
+//    node run.js --step=validate [--province=da_nang] [--skip-edges]
 // ============================================================
 
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
-import { PATHS, DELAY } from './config.js';
+import { PATHS, DELAY, getProvinceTarget } from './config.js';
 import { log, sleep } from './utils.js';
 import { loadSeedData } from './sources/seed-loader.js';
-import { fetchNominatimPoisForProvince } from './sources/nominatim.js';
 import { fetchOsmGapFill } from './sources/overpass.js';
 import { fetchWikidataLandmarks } from './sources/wikidata.js';
+import { applyWikiPopularity } from './sources/wiki-popularity.js';
 import {
   enrichSeedPoi,
   convertOsmToPoi,
   convertWikidataToPoi,
   selectBalancedProvincePois,
+  writeEstimatedFieldsCsv,
 } from './pipeline/enricher.js';
 import { deduplicateProvincePois, finalizeIdsAndStripMeta } from './pipeline/deduplicator.js';
-import { buildProvinceEdges } from './sources/osrm.js';
-import { buildContextForProvince } from './sources/openmeteo.js';
+import { buildProvinceEdges, writeEstimatedEdgesCsv } from './sources/osrm.js';
 import { validateAll } from './pipeline/validator.js';
+import { isPureBeverage } from './pipeline/hygiene.js';
 
 function parseArgs() {
   const out = {};
@@ -42,6 +43,73 @@ function parseArgs() {
 function readJsonSafe(filePath, fallback = null) {
   if (!existsSync(filePath)) return fallback;
   return JSON.parse(readFileSync(filePath, 'utf8'));
+}
+
+function meetsV4Quota(candidates, provinceId) {
+  const target = getProvinceTarget(provinceId);
+  const visits = candidates.filter((p) => p.type === 'attraction' || p.type === 'experience').length;
+  const realMeals = candidates.filter((p) => p.type === 'restaurant' && !isPureBeverage(p)).length;
+  const lod = candidates.filter((p) => p.type === 'lodging').length;
+  const hos = candidates.filter((p) => p.type === 'hospital').length;
+  const pha = candidates.filter((p) => p.type === 'pharmacy').length;
+  const shp = candidates.filter((p) => p.type === 'shop').length;
+  const hub = candidates.filter((p) => p.type === 'transport_hub').length;
+  return (
+    visits >= target.min_visits &&
+    realMeals >= target.by_type.restaurant.min &&
+    lod >= target.by_type.lodging.min &&
+    hos >= 2 && pha >= 2 && shp >= 2 && hub >= 2
+  );
+}
+
+function mergeCachedProvinces(provinces) {
+  const allPois = [];
+  const globalIds = new Map();
+  let renamedCount = 0;
+
+  for (const prov of provinces) {
+    const cacheFile = path.join(PATHS.provinceCacheDir, `${prov.id}.json`);
+    const list = readJsonSafe(cacheFile, []);
+    for (const item of list) {
+      let id = item.id;
+      const owner = globalIds.get(id);
+      if (owner && owner !== prov.id) {
+        const candidate = `${id}_${prov.id}`;
+        let finalId = candidate;
+        let k = 2;
+        while (globalIds.has(finalId)) finalId = `${candidate}_${k++}`;
+        id = finalId;
+        renamedCount++;
+      }
+      globalIds.set(id, prov.id);
+      allPois.push(id === item.id ? item : { ...item, id });
+    }
+  }
+
+  const finalPoisPath = path.join(PATHS.finalDir, 'pois.json');
+  writeFileSync(finalPoisPath, JSON.stringify(allPois, null, 2), 'utf8');
+  log('INFO', `Merged ${allPois.length} POIs across ${provinces.length} provinces -> ${finalPoisPath}${renamedCount ? ` (${renamedCount} ID clashes disambiguated)` : ''}`);
+  return allPois;
+}
+
+async function runCleanBaselineStep(seed) {
+  const { provinces, baselinePois } = seed;
+  const byProv = new Map();
+  for (const p of baselinePois) {
+    if (!byProv.has(p.province_id)) byProv.set(p.province_id, []);
+    byProv.get(p.province_id).push(p);
+  }
+  const globalIdRegistry = new Map();
+  for (const p of baselinePois) {
+    if (!globalIdRegistry.has(p.id)) globalIdRegistry.set(p.id, p.province_id);
+  }
+
+  for (const prov of provinces) {
+    const list = (byProv.get(prov.id) || []).map((p) => enrichSeedPoi(p));
+    const finalized = finalizeIdsAndStripMeta(list, globalIdRegistry);
+    writeFileSync(path.join(PATHS.provinceCacheDir, `${prov.id}.json`), JSON.stringify(finalized, null, 2), 'utf8');
+  }
+  return mergeCachedProvinces(provinces);
 }
 
 async function runPoisStep(seed, opts) {
@@ -60,187 +128,207 @@ async function runPoisStep(seed, opts) {
     throw new Error(`Province "${opts.province}" not found in seed/provinces.json`);
   }
 
-  const globalUsedIds = new Set();
-  // Reserve all seed IDs first
-  for (const s of seedPois) globalUsedIds.add(s.id);
-
-  // If filtering to specific province(s), load existing cached provinces so IDs stay globally unique
+  const globalIdRegistry = new Map();
+  for (const s of seedPois) {
+    if (!globalIdRegistry.has(s.id)) globalIdRegistry.set(s.id, s.province_id);
+  }
   const targetIdSet = new Set(targetProvs.map((p) => p.id));
-  if (opts.province) {
-    for (const p of provinces) {
-      if (targetIdSet.has(p.id)) continue;
-      const cached = readJsonSafe(path.join(PATHS.provinceCacheDir, `${p.id}.json`), []);
-      for (const item of cached) globalUsedIds.add(item.id);
+  for (const p of provinces) {
+    if (targetIdSet.has(p.id)) continue;
+    const cached = readJsonSafe(path.join(PATHS.provinceCacheDir, `${p.id}.json`), []);
+    for (const item of cached) {
+      if (!globalIdRegistry.has(item.id)) globalIdRegistry.set(item.id, p.id);
     }
   }
 
+  const estimatedRows = [];
+
   for (let idx = 0; idx < targetProvs.length; idx++) {
     const prov = targetProvs[idx];
+    const target = getProvinceTarget(prov.id);
     const cacheFile = path.join(PATHS.provinceCacheDir, `${prov.id}.json`);
 
-    if (opts.resume && existsSync(cacheFile)) {
-      const cached = readJsonSafe(cacheFile, []);
-      if (cached.length >= 25) {
-        for (const c of cached) globalUsedIds.add(c.id);
-        log('SKIP', `[${idx + 1}/${targetProvs.length}] ${prov.name} (${prov.id}) loaded from cache (${cached.length} POIs)`);
-        continue;
-      }
-    }
-
-    log('STEP', `[${idx + 1}/${targetProvs.length}] Scraping ${prov.name} (${prov.id})...`);
-    const seeds = (seedByProv.get(prov.id) || []).map((s) => enrichSeedPoi(s, prov));
-    const wikiItems = await fetchWikidataLandmarks(prov, featureById);
-    const nomItems = await fetchNominatimPoisForProvince(prov, featureById);
+    const seeds = (seedByProv.get(prov.id) || []).map((s) => enrichSeedPoi(s));
+    const preDedup = deduplicateProvincePois(seeds);
+    const skipLive = Boolean(opts.offline) || (!opts['force-scrape'] && meetsV4Quota(preDedup, prov.id));
 
     const osmPois = [];
-    for (let k = 0; k < nomItems.length; k++) {
-      const converted = convertOsmToPoi(nomItems[k], prov, k, wikiItems);
-      if (converted) osmPois.push(converted);
-    }
-    const wikiPois = wikiItems.map((w) => convertWikidataToPoi(w, prov));
+    let wikiPois = [];
 
-    // Gap-fill missing critical types via lightweight Overpass only when needed
-    const preTypes = new Set([...seeds, ...osmPois, ...wikiPois].map((p) => p.type));
-    const all8 = ['attraction', 'experience', 'restaurant', 'lodging', 'hospital', 'pharmacy', 'shop', 'transport_hub'];
-    const missingTypes = new Set(all8.filter((t) => !preTypes.has(t)));
-    if (missingTypes.size > 0) {
-      const gapItems = await fetchOsmGapFill(prov, featureById, missingTypes);
-      for (let k = 0; k < gapItems.length; k++) {
-        const converted = convertOsmToPoi(gapItems[k], prov, k + 200, wikiItems);
-        if (converted) osmPois.push(converted);
+    if (skipLive) {
+      const reason = opts.offline ? 'offline' : 'curated+baseline meets v4 quota';
+      log('STEP', `[${idx + 1}/${targetProvs.length}] Processing ${prov.name} (${prov.id}) [${target.tier}] (${reason}, candidates=${preDedup.length})...`);
+    } else {
+      log('STEP', `[${idx + 1}/${targetProvs.length}] Overpass+Wikidata gap-fill for ${prov.name} (${prov.id}) [${target.tier}]...`);
+      const wikiItems = await fetchWikidataLandmarks(prov, featureById);
+      wikiPois = wikiItems.map((w) => convertWikidataToPoi(w, prov, estimatedRows)).filter(Boolean);
+
+      const preCounts = {};
+      for (const p of preDedup) {
+        if (p.type === 'restaurant' && isPureBeverage(p)) continue;
+        preCounts[p.type] = (preCounts[p.type] || 0) + 1;
+      }
+      const missingTypes = new Set(
+        Object.entries(target.by_type)
+          .filter(([t, q]) => (preCounts[t] || 0) < q.min)
+          .map(([t]) => t)
+      );
+      if (missingTypes.size > 0) {
+        const gapItems = await fetchOsmGapFill(prov, featureById, missingTypes);
+        for (let k = 0; k < gapItems.length; k++) {
+          const converted = convertOsmToPoi(gapItems[k], prov, k, estimatedRows);
+          if (converted) osmPois.push(converted);
+        }
       }
     }
 
-    // Combine: seeds -> nominatim -> wikidata fallback, dedup -> balance quota -> finalize clean IDs
     const combined = [...seeds, ...osmPois, ...wikiPois];
     const deduped = deduplicateProvincePois(combined);
-    const balanced = selectBalancedProvincePois(deduped);
-    const selected = finalizeIdsAndStripMeta(balanced, globalUsedIds);
+    const balanced = selectBalancedProvincePois(deduped, prov);
 
+    if (!opts['skip-wiki']) {
+      await applyWikiPopularity(balanced, { offline: Boolean(opts.offline) });
+    }
+
+    const selected = finalizeIdsAndStripMeta(balanced, globalIdRegistry);
     writeFileSync(cacheFile, JSON.stringify(selected, null, 2), 'utf8');
+
     const counts = {};
     for (const item of selected) counts[item.type] = (counts[item.type] || 0) + 1;
-    log('INFO', `  Saved ${prov.id}: ${selected.length} POIs (${JSON.stringify(counts)}) [Nominatim=${nomItems.length}, Wiki=${wikiItems.length}]`);
+    log('INFO', `  Saved ${prov.id} [${target.tier}]: ${selected.length} POIs (${JSON.stringify(counts)})`);
 
-    if (idx < targetProvs.length - 1) {
+    if (!skipLive && idx < targetProvs.length - 1) {
       await sleep(DELAY.between_provinces_ms);
     }
   }
 
-  // Merge all 34 cached province files into output/final/pois.json
-  const allPois = [];
-  for (const prov of provinces) {
-    const cacheFile = path.join(PATHS.provinceCacheDir, `${prov.id}.json`);
-    const list = readJsonSafe(cacheFile, []);
-    allPois.push(...list);
+  if (estimatedRows.length > 0 && !opts['no-final-merge']) {
+    writeEstimatedFieldsCsv(estimatedRows, PATHS.uocLuongCsv);
   }
-  const finalPoisPath = path.join(PATHS.finalDir, 'pois.json');
-  writeFileSync(finalPoisPath, JSON.stringify(allPois, null, 2), 'utf8');
-  log('INFO', `Merged ${allPois.length} POIs -> ${finalPoisPath}`);
-  return allPois;
+
+  if (opts['no-final-merge']) {
+    log('INFO', 'Skipping final merge (--no-final-merge enabled).');
+    return null;
+  }
+  return mergeCachedProvinces(provinces);
 }
 
-async function runEdgesStep(seed, pois) {
-  const seedEdgeIndex = new Map();
-  for (const e of seed.seedEdges) {
-    const k = e.from < e.to ? `${e.from}|${e.to}` : `${e.to}|${e.from}`;
-    seedEdgeIndex.set(k, e);
-  }
-
+async function runEdgesStep(seed, pois, opts = {}) {
   const byProv = new Map();
   for (const p of pois) {
     if (!byProv.has(p.province_id)) byProv.set(p.province_id, []);
     byProv.get(p.province_id).push(p);
   }
 
-  const allEdges = [];
-  for (let i = 0; i < seed.provinces.length; i++) {
-    const prov = seed.provinces[i];
-    const provPois = byProv.get(prov.id) || [];
-    if (provPois.length < 2) continue;
-    log('STEP', `[${i + 1}/${seed.provinces.length}] Building edges for ${prov.id} (${provPois.length} POIs)...`);
-    const edges = await buildProvinceEdges(prov.id, provPois, seedEdgeIndex);
-    allEdges.push(...edges);
-  }
+  const targetProvs = opts.province
+    ? seed.provinces.filter((p) => opts.province.split(',').includes(p.id))
+    : seed.provinces;
 
   const finalEdgesPath = path.join(PATHS.finalDir, 'edges.json');
-  writeFileSync(finalEdgesPath, JSON.stringify(allEdges, null, 2), 'utf8');
-  log('INFO', `Built ${allEdges.length} intra-province edges -> ${finalEdgesPath}`);
-  return allEdges;
-}
+  const existingEdges = opts.province ? readJsonSafe(finalEdgesPath, []) : [];
+  const targetIdSet = new Set(targetProvs.map((p) => p.id));
 
-async function runContextStep(seed) {
-  const seedContextMap = new Map();
-  for (const c of seed.seedContext) {
-    if (!seedContextMap.has(c.province_id)) seedContextMap.set(c.province_id, []);
-    seedContextMap.get(c.province_id).push(c);
+  // If updating only a subset of provinces, keep other provinces' existing edges cleanly
+  const poiProvOf = new Map(pois.map((p) => [p.id, p.province_id]));
+  const keptOtherEdges = opts.province
+    ? existingEdges.filter((e) => {
+        const pf = poiProvOf.get(e.from);
+        const pt = poiProvOf.get(e.to);
+        return pf && pt && pf === pt && !targetIdSet.has(pf);
+      })
+    : [];
+
+  const newEdges = [];
+  const allEstimatedLogs = [];
+
+  for (let i = 0; i < targetProvs.length; i++) {
+    const prov = targetProvs[i];
+    const provPois = byProv.get(prov.id) || [];
+    if (provPois.length < 2) continue;
+    log('STEP', `[${i + 1}/${targetProvs.length}] Building FULL OSRM matrix for ${prov.id} (${provPois.length} POIs -> ${(provPois.length * (provPois.length - 1)) / 2} edges)...`);
+    const { edges, estimatedLogs } = await buildProvinceEdges(prov.id, provPois, null, {
+      skipOsrm: Boolean(opts['skip-osrm']),
+      returnMeta: true,
+      noSleep: i === targetProvs.length - 1,
+    });
+    newEdges.push(...edges);
+    allEstimatedLogs.push(...estimatedLogs);
   }
 
-  const allContext = [];
-  for (let i = 0; i < seed.provinces.length; i++) {
-    const prov = seed.provinces[i];
-    log('STEP', `[${i + 1}/${seed.provinces.length}] Building 12-month context for ${prov.id}...`);
-    const records = await buildContextForProvince(prov, seedContextMap);
-    allContext.push(...records);
-  }
-
-  const finalCtxPath = path.join(PATHS.finalDir, 'context.json');
-  writeFileSync(finalCtxPath, JSON.stringify(allContext, null, 2), 'utf8');
-  log('INFO', `Built ${allContext.length} context records -> ${finalCtxPath}`);
-  return allContext;
+  const mergedEdges = [...keptOtherEdges, ...newEdges];
+  writeFileSync(finalEdgesPath, JSON.stringify(mergedEdges, null, 2), 'utf8');
+  writeEstimatedEdgesCsv(allEstimatedLogs, PATHS.canhUocLuongCsv);
+  log('INFO', `Built ${newEdges.length} new edges (total=${mergedEdges.length}, estimated=${allEstimatedLogs.length}) -> ${finalEdgesPath}`);
+  return mergedEdges;
 }
 
-function runValidateStep(seed, pois, edges, context) {
+function runValidateStep(seed, pois, edges, opts = {}) {
+  const targetProvinceIds = opts.province ? opts.province.split(',').filter(Boolean) : null;
+  let validatePois = pois;
+  if (targetProvinceIds) {
+    const fromCache = [];
+    for (const pid of targetProvinceIds) {
+      fromCache.push(...readJsonSafe(path.join(PATHS.provinceCacheDir, `${pid}.json`), []));
+    }
+    if (fromCache.length > 0) validatePois = fromCache;
+  }
+
   const report = validateAll({
     provinces: seed.provinces,
-    pois,
-    edges,
-    context,
+    pois: validatePois,
+    edges: opts['skip-edges'] ? [] : edges,
     featureById: seed.featureById,
+    targetProvinceIds,
   });
 
-  const reportPath = path.join(PATHS.finalDir, 'report.json');
-  writeFileSync(reportPath, JSON.stringify(report, null, 2), 'utf8');
-  log(report.ok ? 'INFO' : 'ERROR', `Validation complete: ${report.summary.poisTotal} POIs, ${report.summary.edgesTotal} edges, ${report.summary.contextTotal} context | Errors=${report.summary.errorsCount}, Warnings=${report.summary.warningsCount}`);
-  if (report.errors.length > 0) {
-    report.errors.slice(0, 15).forEach((e) => log('ERROR', `  ${e}`));
+  if (!targetProvinceIds) {
+    writeFileSync(path.join(PATHS.finalDir, 'report.json'), JSON.stringify(report, null, 2), 'utf8');
   }
-  if (report.warnings.length > 0) {
-    report.warnings.slice(0, 15).forEach((w) => log('WARN', `  ${w}`));
-  }
+  log(
+    report.ok ? 'INFO' : 'ERROR',
+    `Validation v4 complete: ${report.summary.poisTotal} POIs (${report.summary.provincesChecked} provs), ${report.summary.edgesTotal} edges, allergyRatio=${report.summary.allergyTaggedRatio} | Errors=${report.summary.errorsCount}, Warnings=${report.summary.warningsCount}`
+  );
+  if (report.errors.length > 0) report.errors.slice(0, 25).forEach((e) => log('ERROR', `  ${e}`));
+  if (report.warnings.length > 0) report.warnings.slice(0, 25).forEach((w) => log('WARN', `  ${w}`));
   return report;
 }
 
 async function main() {
   mkdirSync(PATHS.provinceCacheDir, { recursive: true });
   mkdirSync(PATHS.finalDir, { recursive: true });
+  mkdirSync(PATHS.cacheDir, { recursive: true });
+  mkdirSync(PATHS.osrmCacheDir, { recursive: true });
   mkdirSync(PATHS.logsDir, { recursive: true });
 
   const args = parseArgs();
   const step = args.step || 'all';
   const seed = loadSeedData();
 
-  log('INFO', `VietNamTrip 34-Province Bot | step=${step} | resume=${Boolean(args.resume)}`);
+  log('INFO', `VietNamTrip 34-Province Bot v4.0 | step=${step} | offline=${Boolean(args.offline)} | noFinalMerge=${Boolean(args['no-final-merge'])}`);
 
   let pois = readJsonSafe(path.join(PATHS.finalDir, 'pois.json'), []);
   let edges = readJsonSafe(path.join(PATHS.finalDir, 'edges.json'), []);
-  let context = readJsonSafe(path.join(PATHS.finalDir, 'context.json'), []);
 
+  if (step === 'clean-baseline') {
+    await runCleanBaselineStep(seed);
+    return;
+  }
+  if (step === 'merge') {
+    pois = mergeCachedProvinces(seed.provinces);
+    return;
+  }
   if (step === 'all' || step === 'pois') {
-    pois = await runPoisStep(seed, args);
+    const res = await runPoisStep(seed, args);
+    if (Array.isArray(res)) pois = res;
   }
   if (step === 'all' || step === 'edges') {
     if (pois.length === 0) pois = readJsonSafe(path.join(PATHS.finalDir, 'pois.json'), []);
-    edges = await runEdgesStep(seed, pois);
-  }
-  if (step === 'all' || step === 'context') {
-    context = await runContextStep(seed);
+    edges = await runEdgesStep(seed, pois, args);
   }
   if (step === 'all' || step === 'validate') {
     if (pois.length === 0) pois = readJsonSafe(path.join(PATHS.finalDir, 'pois.json'), []);
     if (edges.length === 0) edges = readJsonSafe(path.join(PATHS.finalDir, 'edges.json'), []);
-    if (context.length === 0) context = readJsonSafe(path.join(PATHS.finalDir, 'context.json'), []);
-    const report = runValidateStep(seed, pois, edges, context);
+    const report = runValidateStep(seed, pois, edges, args);
     if (!report.ok) process.exitCode = 1;
   }
 }

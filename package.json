@@ -1,14 +1,16 @@
 {
   "name": "caodatadsa-vietnamtrip",
-  "version": "2.0.0",
-  "description": "Multi-source data scraper & validator (OSM Overpass + Wikidata/Wikipedia + OSRM + Open-Meteo) for VietNamTrip DSA",
+  "version": "3.2.0",
+  "description": "Multi-source data scraper, curator & validator v3.2 (Base-Clean + Curated Waves + OSM Sub-Hub + Wikidata + OSRM + Open-Meteo) for VietNamTrip DSA",
   "type": "module",
   "scripts": {
     "start": "node run.js --step=all",
     "scrape:pois": "node run.js --step=pois",
+    "merge": "node run.js --step=merge",
     "scrape:edges": "node run.js --step=edges",
     "scrape:context": "node run.js --step=context",
     "validate": "node run.js --step=validate",
+    "bench": "node scripts/bench-shortest-paths.js",
     "all": "node run.js --step=all"
   }
 }

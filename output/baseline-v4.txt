@@ -1,0 +1,603 @@
+﻿903 POI, 326 điểm chơi, 34 tỉnh, 11648 cạnh
+
+Sở thích      số điểm   tỉnh thiếu   tỉ lệ điểm đúng ý trong lịch   lịch trật hoàn toàn
+nature             70           29                  22%                       7/33
+culture           180           16                  57%                       0/33
+food               99           31                  32%                       0/33
+beach               5           21                   1%                      20/21
+adventure          23           30                   7%                      23/33
+spiritual          48           28                  16%                       9/33
+photography       121           17                  38%                       2/33
+wellness            4           33                   1%                      31/33
+nightlife           8            6                   5%                       7/11
+shopping           96            5                  31%                       0/33
+
+CHƯA  Cặp điểm cùng tỉnh thiếu cạnh: 29 (đích: 0)
+        bac_ninh: bv_da_khoa_bac_ninh_so_2 - bac_ninh_museum
+        bac_ninh: bv_quan_y_110 - bac_ninh_museum
+        bac_ninh: cong_vien_ho_dieu_hoa_van_mieu - bac_ninh_museum
+        bac_ninh: bac_ninh_museum - thu_thuy_ecolodge
+        bac_ninh: bac_ninh_museum - khu_du_lich_sinh_thai_suoi_mo
+        bac_ninh: bac_ninh_museum - vinpearl_hotel_bac_ninh
+        bac_ninh: bac_ninh_museum - muong_thanh_luxury_bac_ninh
+        bac_ninh: bac_ninh_museum - joythai_bac_ninh
+        bac_ninh: bac_ninh_museum - nuong_vu_gia_kinh_bac_1
+        bac_ninh: bac_ninh_museum - bao_tang_bac_ninh
+        bac_ninh: bac_ninh_museum - bao_tang_bac_ninh_so_1
+        bac_ninh: bac_ninh_museum - den_ba_chua_kho_hung_yen
+        bac_ninh: bac_ninh_museum - pho_gan_chay_dac_biet_dap_cau
+        bac_ninh: bac_ninh_museum - bun_dau_mam_tom_tien_dat
+        bac_ninh: bac_ninh_museum - homestay_21_cinema_bn
+        bac_ninh: bac_ninh_museum - cong_vien_nguyen_phi_y_lan
+        bac_ninh: bac_ninh_museum - cong_vien_hoang_hoa_tham
+        bac_ninh: bac_ninh_museum - cho_trung_tam_suoi_hoa
+        bac_ninh: bac_ninh_museum - khu_trai_nghiem_lang_nghe_gom_phu_lang
+        bac_ninh: bac_ninh_museum - cho_dong_dong
+        bac_ninh: bac_ninh_museum - bau_pizza_bac_ninh_bac_ninh
+        bac_ninh: bac_ninh_museum - nha_hang_m_m_bac_ninh
+        bac_ninh: bac_ninh_museum - quan_ji_business_hotel
+        bac_ninh: bac_ninh_museum - pharmacity
+        bac_ninh: bac_ninh_museum - duong_di
+        bac_ninh: bac_ninh_museum - cho_lim
+        bac_ninh: bac_ninh_museum - vincom_plaza_ly_thai_to
+        bac_ninh: bac_ninh_museum - lan_mau
+        bac_ninh: bac_ninh_museum - san_bay_kep
+ĐẠT   Cạnh bị lưu hai lần: 0 (đích: 0)
+CHƯA  Ô (tỉnh x sở thích) dưới định mức: 216 (đích: 0)
+        lam_dong: nature 4/5
+        lam_dong: food 3/4
+        lam_dong: beach 0/4
+        lam_dong: adventure 1/4
+        lam_dong: spiritual 2/3
+        lam_dong: wellness 0/2
+        lam_dong: nightlife 0/1
+        tuyen_quang: nature 0/5
+        tuyen_quang: food 3/4
+        tuyen_quang: adventure 0/4
+        tuyen_quang: spiritual 0/3
+        tuyen_quang: photography 2/4
+        tuyen_quang: wellness 0/2
+        cao_bang: nature 2/5
+        cao_bang: culture 4/5
+        cao_bang: food 3/4
+        cao_bang: adventure 1/4
+        cao_bang: spiritual 2/3
+        cao_bang: photography 2/4
+        cao_bang: wellness 0/2
+        lai_chau: nature 4/5
+        lai_chau: food 3/4
+        lai_chau: adventure 1/4
+        lai_chau: spiritual 2/3
+        lai_chau: wellness 0/2
+        lao_cai: nature 1/5
+        lao_cai: food 3/4
+        lao_cai: adventure 0/4
+        lao_cai: photography 1/4
+        lao_cai: wellness 0/2
+        lao_cai: nightlife 0/1
+        thai_nguyen: culture 4/5
+        thai_nguyen: food 3/4
+        thai_nguyen: spiritual 1/3
+        thai_nguyen: wellness 1/2
+        dien_bien: nature 3/5
+        dien_bien: culture 4/5
+        dien_bien: food 3/4
+        dien_bien: adventure 0/4
+        dien_bien: spiritual 0/3
+        dien_bien: wellness 0/2
+        lang_son: nature 3/5
+        lang_son: food 3/4
+        lang_son: adventure 2/4
+        lang_son: spiritual 2/3
+        lang_son: wellness 0/2
+        son_la: nature 4/5
+        son_la: food 2/4
+        son_la: adventure 1/4
+        son_la: spiritual 1/3
+        son_la: wellness 0/2
+        son_la: shopping 2/3
+        phu_tho: nature 0/5
+        phu_tho: food 3/4
+        phu_tho: adventure 0/4
+        phu_tho: photography 2/4
+        phu_tho: wellness 0/2
+        bac_ninh: food 3/4
+        bac_ninh: spiritual 1/3
+        bac_ninh: photography 3/4
+        quang_ninh: nature 3/5
+        quang_ninh: culture 4/5
+        quang_ninh: food 3/4
+        quang_ninh: beach 3/4
+        quang_ninh: adventure 2/4
+        quang_ninh: spiritual 1/3
+        quang_ninh: wellness 0/2
+        ha_noi: nature 0/3
+        ha_noi: food 3/4
+        ha_noi: adventure 0/2
+        ha_noi: spiritual 2/3
+        ha_noi: wellness 0/2
+        hai_phong: nature 1/5
+        hai_phong: culture 4/5
+        hai_phong: food 3/4
+        hai_phong: beach 0/4
+        hai_phong: adventure 0/4
+        hai_phong: spiritual 1/3
+        hai_phong: photography 1/4
+        hai_phong: wellness 0/2
+        hung_yen: nature 0/3
+        hung_yen: culture 4/5
+        hung_yen: food 3/4
+        hung_yen: beach 0/1
+        hung_yen: adventure 0/2
+        hung_yen: spiritual 1/3
+        hung_yen: photography 0/4
+        hung_yen: wellness 0/2
+        ninh_binh: nature 4/5
+        ninh_binh: beach 0/1
+        ninh_binh: wellness 0/2
+        thanh_hoa: nature 1/5
+        thanh_hoa: culture 4/5
+        thanh_hoa: food 3/4
+        thanh_hoa: beach 0/4
+        thanh_hoa: adventure 0/4
+        thanh_hoa: spiritual 1/3
+        thanh_hoa: photography 2/4
+        thanh_hoa: wellness 0/2
+        nghe_an: nature 1/5
+        nghe_an: culture 4/5
+        nghe_an: food 2/4
+        nghe_an: beach 0/4
+        nghe_an: adventure 0/4
+        nghe_an: spiritual 0/3
+        nghe_an: photography 2/4
+        nghe_an: wellness 0/2
+        nghe_an: shopping 2/3
+        ha_tinh: nature 1/5
+        ha_tinh: culture 3/5
+        ha_tinh: food 3/4
+        ha_tinh: beach 0/4
+        ha_tinh: adventure 0/4
+        ha_tinh: photography 1/4
+        ha_tinh: wellness 0/2
+        quang_tri: nature 0/5
+        quang_tri: culture 2/5
+        quang_tri: food 3/4
+        quang_tri: beach 0/4
+        quang_tri: adventure 0/4
+        quang_tri: spiritual 0/3
+        quang_tri: photography 1/4
+        quang_tri: wellness 0/2
+        hue: nature 2/5
+        hue: food 3/4
+        hue: beach 0/4
+        hue: adventure 0/4
+        hue: spiritual 1/3
+        hue: wellness 0/2
+        hue: nightlife 0/1
+        da_nang: nature 1/5
+        da_nang: culture 4/5
+        da_nang: food 3/4
+        da_nang: beach 0/4
+        da_nang: adventure 0/4
+        da_nang: spiritual 0/3
+        da_nang: photography 3/4
+        da_nang: wellness 0/2
+        da_nang: nightlife 0/1
+        quang_ngai: nature 1/5
+        quang_ngai: food 3/4
+        quang_ngai: beach 0/4
+        quang_ngai: adventure 0/4
+        quang_ngai: spiritual 0/3
+        quang_ngai: photography 3/4
+        quang_ngai: wellness 0/2
+        gia_lai: nature 1/5
+        gia_lai: culture 4/5
+        gia_lai: food 2/4
+        gia_lai: beach 0/4
+        gia_lai: adventure 0/4
+        gia_lai: spiritual 1/3
+        gia_lai: photography 2/4
+        gia_lai: wellness 0/2
+        gia_lai: shopping 2/3
+        dak_lak: nature 2/5
+        dak_lak: food 3/4
+        dak_lak: beach 0/4
+        dak_lak: adventure 1/4
+        dak_lak: spiritual 0/3
+        dak_lak: wellness 0/2
+        khanh_hoa: nature 1/5
+        khanh_hoa: food 3/4
+        khanh_hoa: beach 0/4
+        khanh_hoa: adventure 0/4
+        khanh_hoa: spiritual 1/3
+        khanh_hoa: wellness 0/2
+        khanh_hoa: nightlife 0/1
+        dong_nai: nature 3/5
+        dong_nai: food 1/4
+        dong_nai: adventure 1/4
+        dong_nai: wellness 0/2
+        dong_nai: shopping 1/3
+        tay_ninh: nature 0/5
+        tay_ninh: culture 4/5
+        tay_ninh: food 3/4
+        tay_ninh: adventure 0/4
+        tay_ninh: spiritual 2/3
+        tay_ninh: photography 1/4
+        tay_ninh: wellness 0/2
+        ho_chi_minh_city: nature 2/5
+        ho_chi_minh_city: food 2/4
+        ho_chi_minh_city: beach 0/4
+        ho_chi_minh_city: adventure 0/4
+        ho_chi_minh_city: spiritual 1/3
+        ho_chi_minh_city: wellness 0/2
+        ho_chi_minh_city: shopping 2/3
+        dong_thap: nature 2/3
+        dong_thap: beach 0/1
+        dong_thap: adventure 0/2
+        dong_thap: spiritual 0/3
+        dong_thap: wellness 0/2
+        an_giang: nature 0/5
+        an_giang: culture 3/5
+        an_giang: food 3/4
+        an_giang: beach 0/4
+        an_giang: adventure 0/4
+        an_giang: spiritual 1/3
+        an_giang: photography 0/4
+        an_giang: wellness 0/2
+        an_giang: nightlife 0/1
+        vinh_long: culture 4/5
+        vinh_long: food 3/4
+        vinh_long: beach 0/1
+        vinh_long: adventure 0/2
+        vinh_long: spiritual 2/3
+        vinh_long: wellness 0/2
+        can_tho: beach 0/1
+        can_tho: spiritual 1/3
+        can_tho: wellness 0/2
+        ca_mau: culture 3/5
+        ca_mau: food 3/4
+        ca_mau: beach 0/1
+        ca_mau: adventure 0/2
+        ca_mau: photography 3/4
+        ca_mau: wellness 0/2
+CHƯA  Tỉnh thiếu điểm chơi (thường 24, trọng điểm 34): 34 (đích: 0)
+        lam_dong 15
+        tuyen_quang 9
+        cao_bang 9
+        lai_chau 14
+        lao_cai 9
+        thai_nguyen 13
+        dien_bien 11
+        lang_son 11
+        son_la 11
+        phu_tho 12
+        bac_ninh 12
+        quang_ninh 11
+        ha_noi 9
+        hai_phong 7
+        hung_yen 6
+        ninh_binh 15
+        thanh_hoa 6
+        nghe_an 6
+        ha_tinh 7
+        quang_tri 5
+        hue 14
+        da_nang 9
+        quang_ngai 9
+        gia_lai 7
+        dak_lak 10
+        khanh_hoa 10
+        dong_nai 10
+        tay_ninh 6
+        ho_chi_minh_city 9
+        dong_thap 11
+        an_giang 6
+        vinh_long 8
+        can_tho 10
+        ca_mau 9
+ĐẠT   Tỉnh có quá 3 chợ trong nhóm điểm chơi: 0 (đích: 0)
+CHƯA  Tỉnh có số 'kiểu' điểm khác nhau dưới 60%: 16 (đích: 0)
+        tuyen_quang 4/9
+        cao_bang 5/9
+        lai_chau 7/14
+        dien_bien 5/11
+        lang_son 6/11
+        phu_tho 4/12
+        ha_noi 5/9
+        hai_phong 4/7
+        ha_tinh 3/7
+        hue 7/14
+        da_nang 5/9
+        quang_ngai 4/9
+        khanh_hoa 5/10
+        dong_thap 5/11
+        an_giang 3/6
+        ca_mau 3/9
+CHƯA  popularity: một giá trị chiếm quá 25% (đang là 0.72: 45%): 1 (đích: 0)
+        0.72
+CHƯA  visit_minutes.short: một giá trị chiếm quá 45% (đang là 60: 87%): 1 (đích: 0)
+        60
+CHƯA  price_vnd: một giá trị chiếm quá 25% (đang là 30000: 32%): 1 (đích: 0)
+        30000
+CHƯA  POI trong don-dep.json vẫn còn: 31 (đích: 0)
+        pho
+        cau_me_transport_service_cooperative
+        ngan
+        restaurant_with_vegetarian_options
+        mixue
+        nabo_juice_shop
+        vibes
+        homestay
+        local_noodle_shop
+        mini
+        nha_nghi
+        xing
+        ca_phe
+        ls_mart
+        local_convenience_store
+        pho_nghe_an
+        cong_ty_inmobi
+        thanh_pho_hue
+        bin
+        nobipet_sieu_thi_thu_cung
+        mixue_quang_ngai
+        commercial_ttcplazagialai_stories_4
+        sinh_to
+        nha_cong_vu_tinh_uy_tinh_ninh_thuan
+        container
+        guesthouse
+        omg
+        good_street_food
+        pho_hu_tieu_chay_name_tbc
+        great_food_in_old_building
+        khoi_coffee_bida
+CHƯA  Tên rác: 11 (đích: 0)
+        pho (Pho)
+        homestay (Homestay)
+        mini (Mini)
+        pho_nghe_an (Pho)
+        cong_ty_inmobi (Công ty Inmobi)
+        thanh_pho_hue (Thanh Pho Hue)
+        bin (Bin)
+        container (Container)
+        guesthouse (Guesthouse)
+        omg (OMG)
+        pho_hu_tieu_chay_name_tbc (Pho Hu Tieu Chay (name TBC))
+ĐẠT   Quán hải sản mà ghi an toàn hải sản: 0 (đích: 0)
+ĐẠT   Nhãn allergy-safe gắn hàng loạt (0/192 quán): 0 (đích: tối đa 30%)
+XEM   Cặp điểm chơi cách nhau dưới 150 m (xem bằng mắt): 5 (đích: đã xem hết)
+        hoi_an_museum_of_traditional_medicine ~ diep_dong_nguyen
+        diep_dong_nguyen ~ nha_co_duc_an
+        bao_tang_dak_lak ~ hai_cay_long_nao_biet_dien_bao_dai
+        ben_ninh_kieu ~ boats_to_cai_rang_floating_market
+        bao_tang_thanh_pho_can_tho ~ bao_tang_ho_chi_minh_can_tho
+CHƯA  Điểm chơi cách mọi chỗ ngủ hơn 60 phút: 52 (đích: tối đa 5%)
+        bao_tang_luc_luong_vu_trang 125 phút
+        bao_tang_lich_su_phan_thiet 125 phút
+        bao_tang_ho_chi_minh 126 phút
+        cho_hoa_ninh 74 phút
+        bao_tang_tan_trao_atk 147 phút
+        bao_tang_tinh_tuyen_quang 113 phút
+        dong_nguom_ngao 65 phút
+        truc_lam_phat_tich_pagoda 63 phút
+        bao_tang_dan_toc_tinh_lai_chau tỉnh không có chỗ ngủ
+        den_nang_han tỉnh không có chỗ ngủ
+        den_tho_le_loi tỉnh không có chỗ ngủ
+        deo_lang_mo tỉnh không có chỗ ngủ
+        sin_suoi_ho tỉnh không có chỗ ngủ
+        deo_giang_ma tỉnh không có chỗ ngủ
+        khun_ha_village tỉnh không có chỗ ngủ
+        ho_so_flower_hmong_village tỉnh không có chỗ ngủ
+        dong_tien_son_shrine tỉnh không có chỗ ngủ
+        lao_chai_hmong_village tỉnh không có chỗ ngủ
+        hang_dong_pusamcap tỉnh không có chỗ ngủ
+        cho_than_uyen tỉnh không có chỗ ngủ
+        cho_tam_duong tỉnh không có chỗ ngủ
+        cho_san_thang tỉnh không có chỗ ngủ
+        bao_tang_yen_bai 120 phút
+        cho_moi 66 phút
+        cho_trung_tam_thi_xa_muong_lay 63 phút
+        cho_muong_nhe 173 phút
+        cho_doi_cao 69 phút
+        suoi_mon_nam 78 phút
+        ta_xua 96 phút
+        ta_xua_dragon_spine_back_bone 114 phút
+        bao_tang_hung_vuong 99 phút
+        den_hung 97 phút
+        thanh_mieu 92 phút
+        dam_vac 86 phút
+        bao_tang_vinh_phuc 86 phút
+        nha_tho_dao_duc 96 phút
+        cho_me 95 phút
+        pho_cho_lam 80 phút
+        dao_co_to 201 phút
+        cho_tho_xuan 105 phút
+        vuon_quoc_gia_cuc_phuong 74 phút
+        thac_thuy_tien 74 phút
+        cang_ca_vung_chao 63 phút
+        khu_bao_ton_thien_nhien_hon_ba 70 phút
+        thac_ta_gu 91 phút
+        cho_to_hap 74 phút
+        nui_ba_ra 126 phút
+        thac_rang 61 phút
+        vuon_quoc_gia_cat_tien 123 phút
+        cho_thuong_phuoc 69 phút
+        cho_binh_an 90 phút
+        cho_bac_son 94 phút
+CHƯA  Bữa có dưới 4 quán ăn thật đang mở: 44 (đích: 0)
+        lam_dong: bữa sáng 1/4
+        lam_dong: bữa trưa 3/4
+        tuyen_quang: bữa sáng 2/4
+        cao_bang: bữa sáng 2/4
+        lai_chau: bữa sáng 1/4
+        lai_chau: bữa trưa 2/4
+        lai_chau: bữa tối 2/4
+        lao_cai: bữa sáng 2/4
+        thai_nguyen: bữa sáng 0/4
+        dien_bien: bữa sáng 0/4
+        lang_son: bữa sáng 0/4
+        son_la: bữa sáng 1/4
+        phu_tho: bữa sáng 1/4
+        phu_tho: bữa trưa 2/4
+        phu_tho: bữa tối 2/4
+        bac_ninh: bữa sáng 2/4
+        quang_ninh: bữa sáng 2/4
+        ha_noi: bữa sáng 1/4
+        hai_phong: bữa sáng 3/4
+        hung_yen: bữa sáng 2/4
+        ninh_binh: bữa sáng 0/4
+        ninh_binh: bữa tối 3/4
+        nghe_an: bữa sáng 1/4
+        ha_tinh: bữa sáng 1/4
+        quang_tri: bữa sáng 1/4
+        hue: bữa sáng 2/4
+        da_nang: bữa sáng 0/4
+        quang_ngai: bữa sáng 0/4
+        dak_lak: bữa sáng 0/4
+        dak_lak: bữa trưa 3/4
+        dak_lak: bữa tối 3/4
+        khanh_hoa: bữa sáng 0/4
+        khanh_hoa: bữa trưa 3/4
+        khanh_hoa: bữa tối 3/4
+        dong_nai: bữa sáng 0/4
+        dong_nai: bữa trưa 0/4
+        dong_nai: bữa tối 0/4
+        tay_ninh: bữa sáng 1/4
+        ho_chi_minh_city: bữa sáng 1/4
+        dong_thap: bữa sáng 1/4
+        an_giang: bữa sáng 0/4
+        vinh_long: bữa sáng 1/4
+        can_tho: bữa sáng 0/4
+        ca_mau: bữa sáng 2/4
+XEM   Tỉnh không có chỗ ngủ nào từ 300.000 đ trở xuống: 34 (đích: 0)
+        lam_dong
+        tuyen_quang
+        cao_bang
+        lai_chau
+        lao_cai
+        thai_nguyen
+        dien_bien
+        lang_son
+        son_la
+        phu_tho
+        bac_ninh
+        quang_ninh
+        ha_noi
+        hai_phong
+        hung_yen
+        ninh_binh
+        thanh_hoa
+        nghe_an
+        ha_tinh
+        quang_tri
+        hue
+        da_nang
+        quang_ngai
+        gia_lai
+        dak_lak
+        khanh_hoa
+        dong_nai
+        tay_ninh
+        ho_chi_minh_city
+        dong_thap
+        an_giang
+        vinh_long
+        can_tho
+        ca_mau
+CHƯA  Chuyến 3 ngày bị từ chối: 1 (đích: 0)
+        lai_chau
+CHƯA  Lịch không có nổi một điểm đúng sở thích: 92 (đích: 0)
+        tuyen_quang: nature
+        phu_tho: nature
+        ha_noi: nature
+        hung_yen: nature
+        quang_tri: nature
+        tay_ninh: nature
+        an_giang: nature
+        lam_dong: beach
+        hai_phong: beach
+        hung_yen: beach
+        ninh_binh: beach
+        thanh_hoa: beach
+        nghe_an: beach
+        ha_tinh: beach
+        quang_tri: beach
+        hue: beach
+        da_nang: beach
+        quang_ngai: beach
+        gia_lai: beach
+        dak_lak: beach
+        khanh_hoa: beach
+        ho_chi_minh_city: beach
+        dong_thap: beach
+        an_giang: beach
+        vinh_long: beach
+        can_tho: beach
+        ca_mau: beach
+        tuyen_quang: adventure
+        lao_cai: adventure
+        dien_bien: adventure
+        phu_tho: adventure
+        ha_noi: adventure
+        hai_phong: adventure
+        hung_yen: adventure
+        thanh_hoa: adventure
+        nghe_an: adventure
+        ha_tinh: adventure
+        quang_tri: adventure
+        hue: adventure
+        da_nang: adventure
+        quang_ngai: adventure
+        gia_lai: adventure
+        khanh_hoa: adventure
+        dong_nai: adventure
+        tay_ninh: adventure
+        ho_chi_minh_city: adventure
+        dong_thap: adventure
+        an_giang: adventure
+        vinh_long: adventure
+        ca_mau: adventure
+        tuyen_quang: spiritual
+        dien_bien: spiritual
+        phu_tho: spiritual
+        nghe_an: spiritual
+        quang_tri: spiritual
+        da_nang: spiritual
+        quang_ngai: spiritual
+        dak_lak: spiritual
+        dong_thap: spiritual
+        hung_yen: photography
+        an_giang: photography
+        lam_dong: wellness
+        tuyen_quang: wellness
+        cao_bang: wellness
+        lao_cai: wellness
+        dien_bien: wellness
+        lang_son: wellness
+        son_la: wellness
+        phu_tho: wellness
+        quang_ninh: wellness
+        ha_noi: wellness
+        hai_phong: wellness
+        hung_yen: wellness
+        ninh_binh: wellness
+        thanh_hoa: wellness
+        nghe_an: wellness
+        ha_tinh: wellness
+        quang_tri: wellness
+        hue: wellness
+        da_nang: wellness
+        quang_ngai: wellness
+        gia_lai: wellness
+        dak_lak: wellness
+        khanh_hoa: wellness
+        dong_nai: wellness
+        tay_ninh: wellness
+        ho_chi_minh_city: wellness
+        dong_thap: wellness
+        an_giang: wellness
+        vinh_long: wellness
+        can_tho: wellness
+        ca_mau: wellness
+
+Còn 13 chỉ tiêu bắt buộc chưa đạt
