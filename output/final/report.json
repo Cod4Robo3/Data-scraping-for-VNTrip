@@ -1,596 +1,867 @@
 {
   "ok": true,
   "summary": {
-    "provincesTotal": 34,
-    "poisTotal": 982,
-    "edgesTotal": 13842,
-    "contextTotal": 408,
+    "provincesChecked": 34,
+    "poisTotal": 1773,
+    "edgesTotal": 46157,
+    "allergyTaggedRatio": 0,
     "errorsCount": 0,
-    "warningsCount": 6
+    "warningsCount": 35
   },
   "provinceStats": {
     "lam_dong": {
-      "total": 33,
-      "byType": {
-        "attraction": 11,
-        "restaurant": 6,
-        "lodging": 4,
-        "hospital": 3,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "flagship",
+      "total": 65,
+      "visits": 36,
+      "markets": 3,
+      "realRestaurants": 13,
+      "mealsSat": {
+        "b": 6,
+        "l": 12,
+        "d": 13
       },
-      "indoorSelectable": 6,
-      "breakfastRestaurants": 3,
-      "hospitals24h": 1,
-      "budgetLodging": 1
+      "interestCounts": {
+        "nature": 15,
+        "culture": 14,
+        "food": 6,
+        "beach": 4,
+        "adventure": 11,
+        "spiritual": 5,
+        "photography": 16,
+        "wellness": 3,
+        "nightlife": 1,
+        "shopping": 4
+      }
     },
     "tuyen_quang": {
-      "total": 34,
-      "byType": {
-        "hospital": 2,
-        "attraction": 13,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 46,
+      "visits": 22,
+      "markets": 1,
+      "realRestaurants": 10,
+      "mealsSat": {
+        "b": 5,
+        "l": 10,
+        "d": 10
       },
-      "indoorSelectable": 5,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 3
+      "interestCounts": {
+        "nature": 8,
+        "culture": 16,
+        "food": 2,
+        "beach": 0,
+        "adventure": 4,
+        "spiritual": 3,
+        "photography": 8,
+        "wellness": 1,
+        "nightlife": 1,
+        "shopping": 2
+      }
     },
     "cao_bang": {
-      "total": 27,
-      "byType": {
-        "hospital": 2,
-        "attraction": 8,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 1,
-        "shop": 1,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 43,
+      "visits": 21,
+      "markets": 2,
+      "realRestaurants": 10,
+      "mealsSat": {
+        "b": 5,
+        "l": 9,
+        "d": 8
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 3,
-      "hospitals24h": 2,
-      "budgetLodging": 3
+      "interestCounts": {
+        "nature": 10,
+        "culture": 8,
+        "food": 5,
+        "beach": 0,
+        "adventure": 5,
+        "spiritual": 3,
+        "photography": 5,
+        "wellness": 2,
+        "nightlife": 1,
+        "shopping": 5
+      }
     },
     "lai_chau": {
-      "total": 25,
-      "byType": {
-        "hospital": 2,
-        "attraction": 13,
-        "restaurant": 3,
-        "experience": 3,
-        "pharmacy": 1,
-        "shop": 1,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 43,
+      "visits": 25,
+      "markets": 3,
+      "realRestaurants": 4,
+      "mealsSat": {
+        "b": 2,
+        "l": 4,
+        "d": 4
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 0
+      "interestCounts": {
+        "nature": 13,
+        "culture": 10,
+        "food": 5,
+        "beach": 0,
+        "adventure": 4,
+        "spiritual": 3,
+        "photography": 13,
+        "wellness": 1,
+        "nightlife": 0,
+        "shopping": 4
+      }
     },
     "lao_cai": {
-      "total": 29,
-      "byType": {
-        "hospital": 2,
-        "attraction": 8,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "flagship",
+      "total": 60,
+      "visits": 32,
+      "markets": 3,
+      "realRestaurants": 13,
+      "mealsSat": {
+        "b": 6,
+        "l": 12,
+        "d": 13
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 3
+      "interestCounts": {
+        "nature": 16,
+        "culture": 15,
+        "food": 6,
+        "beach": 0,
+        "adventure": 5,
+        "spiritual": 5,
+        "photography": 10,
+        "wellness": 3,
+        "nightlife": 1,
+        "shopping": 5
+      }
     },
     "thai_nguyen": {
-      "total": 32,
-      "byType": {
-        "hospital": 2,
-        "attraction": 13,
-        "lodging": 4,
-        "restaurant": 6,
-        "experience": 3,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 48,
+      "visits": 25,
+      "markets": 3,
+      "realRestaurants": 10,
+      "mealsSat": {
+        "b": 4,
+        "l": 10,
+        "d": 10
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 15,
+        "culture": 9,
+        "food": 6,
+        "beach": 2,
+        "adventure": 11,
+        "spiritual": 3,
+        "photography": 9,
+        "wellness": 3,
+        "nightlife": 0,
+        "shopping": 4
+      }
     },
     "dien_bien": {
-      "total": 33,
-      "byType": {
-        "hospital": 2,
-        "attraction": 13,
-        "experience": 3,
-        "restaurant": 6,
-        "lodging": 4,
-        "pharmacy": 2,
-        "shop": 1,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 42,
+      "visits": 24,
+      "markets": 3,
+      "realRestaurants": 6,
+      "mealsSat": {
+        "b": 1,
+        "l": 6,
+        "d": 6
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 11,
+        "culture": 9,
+        "food": 4,
+        "beach": 0,
+        "adventure": 4,
+        "spiritual": 2,
+        "photography": 11,
+        "wellness": 2,
+        "nightlife": 0,
+        "shopping": 3
+      }
     },
     "lang_son": {
-      "total": 32,
-      "byType": {
-        "hospital": 2,
-        "attraction": 13,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 49,
+      "visits": 24,
+      "markets": 2,
+      "realRestaurants": 11,
+      "mealsSat": {
+        "b": 2,
+        "l": 11,
+        "d": 11
       },
-      "indoorSelectable": 2,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 11,
+        "culture": 14,
+        "food": 5,
+        "beach": 0,
+        "adventure": 6,
+        "spiritual": 4,
+        "photography": 10,
+        "wellness": 2,
+        "nightlife": 2,
+        "shopping": 4
+      }
     },
     "son_la": {
-      "total": 31,
-      "byType": {
-        "hospital": 2,
-        "attraction": 13,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 2,
-        "pharmacy": 1,
-        "shop": 1,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 48,
+      "visits": 23,
+      "markets": 2,
+      "realRestaurants": 11,
+      "mealsSat": {
+        "b": 4,
+        "l": 11,
+        "d": 11
       },
-      "indoorSelectable": 2,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 3
+      "interestCounts": {
+        "nature": 11,
+        "culture": 9,
+        "food": 5,
+        "beach": 0,
+        "adventure": 4,
+        "spiritual": 3,
+        "photography": 10,
+        "wellness": 2,
+        "nightlife": 1,
+        "shopping": 4
+      }
     },
     "phu_tho": {
-      "total": 27,
-      "byType": {
-        "hospital": 2,
-        "attraction": 13,
-        "restaurant": 2,
-        "lodging": 3,
-        "experience": 3,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 50,
+      "visits": 25,
+      "markets": 3,
+      "realRestaurants": 11,
+      "mealsSat": {
+        "b": 4,
+        "l": 11,
+        "d": 11
       },
-      "indoorSelectable": 7,
-      "breakfastRestaurants": 1,
-      "hospitals24h": 2,
-      "budgetLodging": 3
+      "interestCounts": {
+        "nature": 9,
+        "culture": 13,
+        "food": 5,
+        "beach": 0,
+        "adventure": 6,
+        "spiritual": 4,
+        "photography": 7,
+        "wellness": 3,
+        "nightlife": 0,
+        "shopping": 4
+      }
     },
     "bac_ninh": {
-      "total": 31,
-      "byType": {
-        "hospital": 2,
-        "attraction": 10,
-        "lodging": 4,
-        "restaurant": 6,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 46,
+      "visits": 22,
+      "markets": 1,
+      "realRestaurants": 10,
+      "mealsSat": {
+        "b": 6,
+        "l": 10,
+        "d": 10
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 1
+      "interestCounts": {
+        "nature": 10,
+        "culture": 13,
+        "food": 5,
+        "beach": 1,
+        "adventure": 5,
+        "spiritual": 7,
+        "photography": 5,
+        "wellness": 3,
+        "nightlife": 0,
+        "shopping": 4
+      }
     },
     "quang_ninh": {
-      "total": 31,
-      "byType": {
-        "attraction": 11,
-        "hospital": 2,
-        "lodging": 4,
-        "restaurant": 6,
-        "experience": 3,
-        "pharmacy": 1,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "flagship",
+      "total": 60,
+      "visits": 34,
+      "markets": 3,
+      "realRestaurants": 12,
+      "mealsSat": {
+        "b": 4,
+        "l": 12,
+        "d": 12
       },
-      "indoorSelectable": 4,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 1,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 20,
+        "culture": 14,
+        "food": 4,
+        "beach": 14,
+        "adventure": 12,
+        "spiritual": 7,
+        "photography": 10,
+        "wellness": 3,
+        "nightlife": 1,
+        "shopping": 4
+      }
     },
     "ha_noi": {
-      "total": 27,
-      "byType": {
-        "hospital": 2,
-        "attraction": 6,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "flagship",
+      "total": 62,
+      "visits": 35,
+      "markets": 3,
+      "realRestaurants": 12,
+      "mealsSat": {
+        "b": 5,
+        "l": 11,
+        "d": 12
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 9,
+        "culture": 25,
+        "food": 4,
+        "beach": 1,
+        "adventure": 3,
+        "spiritual": 7,
+        "photography": 10,
+        "wellness": 2,
+        "nightlife": 2,
+        "shopping": 6
+      }
     },
     "hai_phong": {
-      "total": 28,
-      "byType": {
-        "hospital": 2,
-        "attraction": 7,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 48,
+      "visits": 24,
+      "markets": 3,
+      "realRestaurants": 11,
+      "mealsSat": {
+        "b": 5,
+        "l": 11,
+        "d": 10
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 3,
-      "hospitals24h": 2,
-      "budgetLodging": 3
+      "interestCounts": {
+        "nature": 9,
+        "culture": 11,
+        "food": 4,
+        "beach": 8,
+        "adventure": 7,
+        "spiritual": 4,
+        "photography": 6,
+        "wellness": 2,
+        "nightlife": 0,
+        "shopping": 3
+      }
     },
     "hung_yen": {
-      "total": 25,
-      "byType": {
-        "hospital": 2,
-        "attraction": 4,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 43,
+      "visits": 23,
+      "markets": 2,
+      "realRestaurants": 6,
+      "mealsSat": {
+        "b": 3,
+        "l": 6,
+        "d": 6
       },
-      "indoorSelectable": 4,
-      "breakfastRestaurants": 3,
-      "hospitals24h": 2,
-      "budgetLodging": 4
+      "interestCounts": {
+        "nature": 8,
+        "culture": 16,
+        "food": 4,
+        "beach": 3,
+        "adventure": 0,
+        "spiritual": 9,
+        "photography": 4,
+        "wellness": 1,
+        "nightlife": 0,
+        "shopping": 5
+      }
     },
     "ninh_binh": {
-      "total": 34,
-      "byType": {
-        "lodging": 4,
-        "restaurant": 6,
-        "attraction": 13,
-        "hospital": 2,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "flagship",
+      "total": 59,
+      "visits": 33,
+      "markets": 1,
+      "realRestaurants": 12,
+      "mealsSat": {
+        "b": 5,
+        "l": 12,
+        "d": 10
       },
-      "indoorSelectable": 6,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 1,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 14,
+        "culture": 21,
+        "food": 4,
+        "beach": 1,
+        "adventure": 11,
+        "spiritual": 11,
+        "photography": 9,
+        "wellness": 2,
+        "nightlife": 2,
+        "shopping": 4
+      }
     },
     "thanh_hoa": {
-      "total": 25,
-      "byType": {
-        "hospital": 2,
-        "attraction": 4,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 48,
+      "visits": 22,
+      "markets": 2,
+      "realRestaurants": 11,
+      "mealsSat": {
+        "b": 2,
+        "l": 11,
+        "d": 11
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 5,
-      "hospitals24h": 2,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 11,
+        "culture": 13,
+        "food": 4,
+        "beach": 3,
+        "adventure": 8,
+        "spiritual": 4,
+        "photography": 8,
+        "wellness": 1,
+        "nightlife": 0,
+        "shopping": 3
+      }
     },
     "nghe_an": {
-      "total": 27,
-      "byType": {
-        "hospital": 2,
-        "attraction": 7,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 1,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 49,
+      "visits": 24,
+      "markets": 2,
+      "realRestaurants": 11,
+      "mealsSat": {
+        "b": 4,
+        "l": 11,
+        "d": 11
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 3
+      "interestCounts": {
+        "nature": 11,
+        "culture": 10,
+        "food": 4,
+        "beach": 5,
+        "adventure": 7,
+        "spiritual": 4,
+        "photography": 7,
+        "wellness": 1,
+        "nightlife": 0,
+        "shopping": 4
+      }
     },
     "ha_tinh": {
-      "total": 25,
-      "byType": {
-        "hospital": 2,
-        "attraction": 5,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 1,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 47,
+      "visits": 23,
+      "markets": 3,
+      "realRestaurants": 10,
+      "mealsSat": {
+        "b": 4,
+        "l": 10,
+        "d": 10
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 3
+      "interestCounts": {
+        "nature": 9,
+        "culture": 9,
+        "food": 4,
+        "beach": 5,
+        "adventure": 5,
+        "spiritual": 5,
+        "photography": 5,
+        "wellness": 3,
+        "nightlife": 0,
+        "shopping": 3
+      }
     },
     "quang_tri": {
-      "total": 25,
-      "byType": {
-        "hospital": 2,
-        "attraction": 4,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 49,
+      "visits": 26,
+      "markets": 3,
+      "realRestaurants": 10,
+      "mealsSat": {
+        "b": 4,
+        "l": 10,
+        "d": 10
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 3,
-      "hospitals24h": 2,
-      "budgetLodging": 4
+      "interestCounts": {
+        "nature": 10,
+        "culture": 11,
+        "food": 5,
+        "beach": 5,
+        "adventure": 9,
+        "spiritual": 3,
+        "photography": 6,
+        "wellness": 3,
+        "nightlife": 1,
+        "shopping": 4
+      }
     },
     "hue": {
-      "total": 34,
-      "byType": {
-        "hospital": 2,
-        "attraction": 13,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "flagship",
+      "total": 62,
+      "visits": 35,
+      "markets": 3,
+      "realRestaurants": 13,
+      "mealsSat": {
+        "b": 6,
+        "l": 13,
+        "d": 13
       },
-      "indoorSelectable": 6,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 3
+      "interestCounts": {
+        "nature": 13,
+        "culture": 20,
+        "food": 5,
+        "beach": 5,
+        "adventure": 7,
+        "spiritual": 3,
+        "photography": 16,
+        "wellness": 2,
+        "nightlife": 2,
+        "shopping": 4
+      }
     },
     "da_nang": {
-      "total": 27,
-      "byType": {
-        "hospital": 2,
-        "attraction": 6,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "flagship",
+      "total": 61,
+      "visits": 34,
+      "markets": 3,
+      "realRestaurants": 12,
+      "mealsSat": {
+        "b": 5,
+        "l": 12,
+        "d": 12
       },
-      "indoorSelectable": 4,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 13,
+        "culture": 14,
+        "food": 6,
+        "beach": 6,
+        "adventure": 12,
+        "spiritual": 4,
+        "photography": 12,
+        "wellness": 3,
+        "nightlife": 4,
+        "shopping": 5
+      }
     },
     "quang_ngai": {
-      "total": 30,
-      "byType": {
-        "hospital": 2,
-        "attraction": 9,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 51,
+      "visits": 25,
+      "markets": 3,
+      "realRestaurants": 11,
+      "mealsSat": {
+        "b": 5,
+        "l": 11,
+        "d": 11
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 9,
+        "culture": 12,
+        "food": 6,
+        "beach": 7,
+        "adventure": 7,
+        "spiritual": 4,
+        "photography": 7,
+        "wellness": 1,
+        "nightlife": 0,
+        "shopping": 4
+      }
     },
     "gia_lai": {
-      "total": 26,
-      "byType": {
-        "hospital": 2,
-        "attraction": 5,
-        "experience": 3,
-        "restaurant": 6,
-        "lodging": 4,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 50,
+      "visits": 25,
+      "markets": 2,
+      "realRestaurants": 11,
+      "mealsSat": {
+        "b": 7,
+        "l": 11,
+        "d": 11
       },
-      "indoorSelectable": 4,
-      "breakfastRestaurants": 4,
-      "hospitals24h": 2,
-      "budgetLodging": 3
+      "interestCounts": {
+        "nature": 9,
+        "culture": 11,
+        "food": 4,
+        "beach": 5,
+        "adventure": 6,
+        "spiritual": 4,
+        "photography": 8,
+        "wellness": 2,
+        "nightlife": 1,
+        "shopping": 3
+      }
     },
     "dak_lak": {
-      "total": 29,
-      "byType": {
-        "hospital": 2,
-        "attraction": 8,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 50,
+      "visits": 24,
+      "markets": 2,
+      "realRestaurants": 11,
+      "mealsSat": {
+        "b": 5,
+        "l": 10,
+        "d": 10
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 3,
-      "hospitals24h": 2,
-      "budgetLodging": 3
+      "interestCounts": {
+        "nature": 10,
+        "culture": 11,
+        "food": 7,
+        "beach": 5,
+        "adventure": 9,
+        "spiritual": 3,
+        "photography": 7,
+        "wellness": 2,
+        "nightlife": 0,
+        "shopping": 4
+      }
     },
     "khanh_hoa": {
-      "total": 32,
-      "byType": {
-        "hospital": 2,
-        "attraction": 11,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "flagship",
+      "total": 63,
+      "visits": 35,
+      "markets": 3,
+      "realRestaurants": 13,
+      "mealsSat": {
+        "b": 7,
+        "l": 12,
+        "d": 12
       },
-      "indoorSelectable": 5,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 1,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 12,
+        "culture": 13,
+        "food": 7,
+        "beach": 10,
+        "adventure": 12,
+        "spiritual": 5,
+        "photography": 11,
+        "wellness": 3,
+        "nightlife": 1,
+        "shopping": 6
+      }
     },
     "dong_nai": {
-      "total": 26,
-      "byType": {
-        "hospital": 2,
-        "attraction": 13,
-        "restaurant": 1,
-        "lodging": 3,
-        "experience": 1,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 48,
+      "visits": 23,
+      "markets": 0,
+      "realRestaurants": 10,
+      "mealsSat": {
+        "b": 5,
+        "l": 9,
+        "d": 8
       },
-      "indoorSelectable": 4,
-      "breakfastRestaurants": 1,
-      "hospitals24h": 2,
-      "budgetLodging": 3
+      "interestCounts": {
+        "nature": 14,
+        "culture": 9,
+        "food": 3,
+        "beach": 0,
+        "adventure": 8,
+        "spiritual": 6,
+        "photography": 7,
+        "wellness": 1,
+        "nightlife": 1,
+        "shopping": 2
+      }
     },
     "tay_ninh": {
-      "total": 26,
-      "byType": {
-        "hospital": 2,
-        "attraction": 6,
-        "restaurant": 6,
-        "lodging": 3,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 48,
+      "visits": 23,
+      "markets": 3,
+      "realRestaurants": 11,
+      "mealsSat": {
+        "b": 5,
+        "l": 9,
+        "d": 10
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 10,
+        "culture": 12,
+        "food": 5,
+        "beach": 0,
+        "adventure": 6,
+        "spiritual": 4,
+        "photography": 5,
+        "wellness": 1,
+        "nightlife": 0,
+        "shopping": 4
+      }
     },
     "ho_chi_minh_city": {
-      "total": 30,
-      "byType": {
-        "attraction": 9,
-        "experience": 3,
-        "restaurant": 6,
-        "lodging": 4,
-        "hospital": 2,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "flagship",
+      "total": 64,
+      "visits": 36,
+      "markets": 2,
+      "realRestaurants": 13,
+      "mealsSat": {
+        "b": 7,
+        "l": 13,
+        "d": 13
       },
-      "indoorSelectable": 4,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 13,
+        "culture": 17,
+        "food": 5,
+        "beach": 5,
+        "adventure": 9,
+        "spiritual": 5,
+        "photography": 12,
+        "wellness": 4,
+        "nightlife": 2,
+        "shopping": 3
+      }
     },
     "dong_thap": {
-      "total": 32,
-      "byType": {
-        "hospital": 2,
-        "attraction": 12,
-        "restaurant": 5,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 51,
+      "visits": 25,
+      "markets": 3,
+      "realRestaurants": 11,
+      "mealsSat": {
+        "b": 5,
+        "l": 10,
+        "d": 10
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 1,
-      "hospitals24h": 2,
-      "budgetLodging": 3
+      "interestCounts": {
+        "nature": 10,
+        "culture": 14,
+        "food": 6,
+        "beach": 1,
+        "adventure": 5,
+        "spiritual": 4,
+        "photography": 8,
+        "wellness": 2,
+        "nightlife": 0,
+        "shopping": 4
+      }
     },
     "an_giang": {
-      "total": 26,
-      "byType": {
-        "hospital": 2,
-        "attraction": 5,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "flagship",
+      "total": 62,
+      "visits": 34,
+      "markets": 3,
+      "realRestaurants": 13,
+      "mealsSat": {
+        "b": 5,
+        "l": 13,
+        "d": 13
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 4
+      "interestCounts": {
+        "nature": 13,
+        "culture": 17,
+        "food": 7,
+        "beach": 8,
+        "adventure": 11,
+        "spiritual": 8,
+        "photography": 6,
+        "wellness": 2,
+        "nightlife": 2,
+        "shopping": 6
+      }
     },
     "vinh_long": {
-      "total": 28,
-      "byType": {
-        "hospital": 2,
-        "attraction": 7,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 49,
+      "visits": 23,
+      "markets": 3,
+      "realRestaurants": 11,
+      "mealsSat": {
+        "b": 6,
+        "l": 11,
+        "d": 11
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 10,
+        "culture": 11,
+        "food": 6,
+        "beach": 2,
+        "adventure": 5,
+        "spiritual": 6,
+        "photography": 6,
+        "wellness": 1,
+        "nightlife": 0,
+        "shopping": 5
+      }
     },
     "can_tho": {
-      "total": 29,
-      "byType": {
-        "experience": 3,
-        "attraction": 8,
-        "restaurant": 6,
-        "hospital": 2,
-        "lodging": 4,
-        "pharmacy": 2,
-        "shop": 2,
-        "transport_hub": 2
+      "tier": "flagship",
+      "total": 59,
+      "visits": 30,
+      "markets": 2,
+      "realRestaurants": 13,
+      "mealsSat": {
+        "b": 6,
+        "l": 13,
+        "d": 13
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 2,
-      "hospitals24h": 2,
-      "budgetLodging": 2
+      "interestCounts": {
+        "nature": 11,
+        "culture": 15,
+        "food": 9,
+        "beach": 2,
+        "adventure": 6,
+        "spiritual": 9,
+        "photography": 8,
+        "wellness": 2,
+        "nightlife": 3,
+        "shopping": 4
+      }
     },
     "ca_mau": {
-      "total": 26,
-      "byType": {
-        "hospital": 2,
-        "attraction": 6,
-        "restaurant": 6,
-        "lodging": 4,
-        "experience": 3,
-        "pharmacy": 2,
-        "shop": 1,
-        "transport_hub": 2
+      "tier": "standard",
+      "total": 50,
+      "visits": 25,
+      "markets": 3,
+      "realRestaurants": 11,
+      "mealsSat": {
+        "b": 5,
+        "l": 11,
+        "d": 10
       },
-      "indoorSelectable": 3,
-      "breakfastRestaurants": 4,
-      "hospitals24h": 2,
-      "budgetLodging": 1
+      "interestCounts": {
+        "nature": 11,
+        "culture": 10,
+        "food": 5,
+        "beach": 2,
+        "adventure": 4,
+        "spiritual": 6,
+        "photography": 5,
+        "wellness": 2,
+        "nightlife": 0,
+        "shopping": 3
+      }
     }
   },
   "errors": [],
   "warnings": [
-    "pois[931] (con_son_can_tho): (10.0872, 105.7524) outside polygon of can_tho",
-    "MISSING_BUDGET_LODGING (lai_chau)",
-    "MISSING_TYPE_LODGING (lai_chau)",
-    "MISSING_TYPE_PHARMACY (thai_nguyen)",
-    "MISSING_TYPE_PHARMACY (lang_son)",
-    "MISSING_TYPE_PHARMACY (phu_tho)"
+    "pois[1704] (con_son_can_tho): outside polygon of can_tho",
+    "INTEREST_SHORT (tuyen_quang): food 2/4",
+    "INTEREST_SHORT (tuyen_quang): wellness 1/2",
+    "INTEREST_SHORT (tuyen_quang): shopping 2/3",
+    "LOW_VISITS (tuyen_quang): 22/24",
+    "LOW_VISITS (cao_bang): 21/24",
+    "INTEREST_SHORT (lai_chau): wellness 1/2",
+    "MEAL_BREAKFAST_LOW (lai_chau): 2/4",
+    "LOW_VISITS (lao_cai): 32/34",
+    "INTEREST_SHORT (dien_bien): spiritual 2/3",
+    "MEAL_BREAKFAST_LOW (dien_bien): 1/4",
+    "MEAL_BREAKFAST_LOW (lang_son): 2/4",
+    "LOW_VISITS (son_la): 23/24",
+    "LOW_VISITS (bac_ninh): 22/24",
+    "INTEREST_SHORT (hung_yen): adventure 0/2",
+    "INTEREST_SHORT (hung_yen): wellness 1/2",
+    "LOW_VISITS (hung_yen): 23/24",
+    "MEAL_BREAKFAST_LOW (hung_yen): 3/4",
+    "LOW_VISITS (ninh_binh): 33/34",
+    "INTEREST_SHORT (thanh_hoa): beach 3/4",
+    "INTEREST_SHORT (thanh_hoa): wellness 1/2",
+    "LOW_VISITS (thanh_hoa): 22/24",
+    "MEAL_BREAKFAST_LOW (thanh_hoa): 2/4",
+    "INTEREST_SHORT (nghe_an): wellness 1/2",
+    "LOW_VISITS (ha_tinh): 23/24",
+    "INTEREST_SHORT (quang_ngai): wellness 1/2",
+    "INTEREST_SHORT (dong_nai): food 3/4",
+    "INTEREST_SHORT (dong_nai): wellness 1/2",
+    "INTEREST_SHORT (dong_nai): shopping 2/3",
+    "LOW_VISITS (dong_nai): 23/24",
+    "INTEREST_SHORT (tay_ninh): wellness 1/2",
+    "LOW_VISITS (tay_ninh): 23/24",
+    "INTEREST_SHORT (vinh_long): wellness 1/2",
+    "LOW_VISITS (vinh_long): 23/24",
+    "LOW_VISITS (can_tho): 30/34"
   ]
 }
