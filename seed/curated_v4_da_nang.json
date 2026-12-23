@@ -385,8 +385,8 @@
     "name": "Suối khoáng nóng Núi Thần Tài",
     "province_id": "da_nang",
     "type": "attraction",
-    "lat": 15.9692,
-    "lon": 108.0217,
+    "lat": 15.968126,
+    "lon": 108.01963,
     "opening_hours": {
       "mon": "08:30-17:30",
       "tue": "08:30-17:30",
@@ -400,7 +400,7 @@
     "price_vnd": 450000,
     "tags": ["wellness", "spa", "water-park", "relaxation", "nature", "family-friendly", "outdoor"],
     "difficulty": "easy",
-    "source": "https://nuithantai.vn/",
+    "source": "https://www.openstreetmap.org/node/5286977425",
     "last_verified": "2026-12-22"
   },
   {
@@ -432,8 +432,8 @@
     "name": "Công viên nước nóng Mikazuki 365",
     "province_id": "da_nang",
     "type": "experience",
-    "lat": 16.0915,
-    "lon": 108.1447,
+    "lat": 16.092628,
+    "lon": 108.143664,
     "opening_hours": {
       "mon": "09:00-19:00",
       "tue": "09:00-19:00",
@@ -447,7 +447,7 @@
     "price_vnd": 350000,
     "tags": ["wellness", "spa", "water-park", "swimming", "relaxation", "indoor"],
     "difficulty": "easy",
-    "source": "https://mikazuki.com.vn/",
+    "source": "https://www.openstreetmap.org/way/1098017450",
     "last_verified": "2026-12-22"
   },
   {
@@ -618,8 +618,8 @@
     "name": "Bảo tàng Đà Nẵng",
     "province_id": "da_nang",
     "type": "attraction",
-    "lat": 16.0764,
-    "lon": 108.2225,
+    "lat": 16.075013,
+    "lon": 108.223935,
     "opening_hours": {
       "mon": "08:00-17:00",
       "tue": "08:00-17:00",
@@ -633,7 +633,7 @@
     "price_vnd": 20000,
     "tags": ["museum", "history", "culture", "exhibition", "step-free", "indoor"],
     "difficulty": "easy",
-    "source": "https://baotangdanang.vn/",
+    "source": "https://www.openstreetmap.org/way/1368599361",
     "last_verified": "2026-12-22"
   },
   {
@@ -756,8 +756,8 @@
     "name": "Đặc sản Trần - Bánh Tráng Cuốn Thịt Heo",
     "province_id": "da_nang",
     "type": "restaurant",
-    "lat": 16.0689,
-    "lon": 108.2194,
+    "lat": 16.070563,
+    "lon": 108.241379,
     "opening_hours": {
       "mon": "09:00-21:30",
       "tue": "09:00-21:30",
@@ -771,7 +771,7 @@
     "price_vnd": 140000,
     "tags": ["indoor", "local-food", "specialty", "fresh-rolls", "vietnamese-food", "dining", "family-dining"],
     "difficulty": null,
-    "source": "https://dacsantran.com.vn/",
+    "source": "https://www.openstreetmap.org/node/14064309337",
     "last_verified": "2026-12-22"
   },
   {
@@ -871,8 +871,8 @@
     "name": "Sala Danang Beach Hotel",
     "province_id": "da_nang",
     "type": "lodging",
-    "lat": 16.0596,
-    "lon": 108.2452,
+    "lat": 16.062111,
+    "lon": 108.245166,
     "opening_hours": {
       "mon": "00:00-23:59",
       "tue": "00:00-23:59",
@@ -886,7 +886,7 @@
     "price_vnd": 1450000,
     "tags": ["indoor", "accommodation", "beachfront", "family-friendly", "step-free"],
     "difficulty": null,
-    "source": "https://salahotelgroup.com/",
+    "source": "https://www.openstreetmap.org/way/1050159061",
     "last_verified": "2026-12-22"
   },
   {
@@ -917,8 +917,8 @@
     "name": "Vincom Plaza Ngô Quyền Đà Nẵng",
     "province_id": "da_nang",
     "type": "shop",
-    "lat": 16.0719,
-    "lon": 108.2297,
+    "lat": 16.071359,
+    "lon": 108.230259,
     "opening_hours": {
       "mon": "09:30-22:00",
       "tue": "09:30-22:00",
@@ -932,7 +932,7 @@
     "price_vnd": 100000,
     "tags": ["indoor", "shopping", "shopping-mall", "family-friendly", "step-free"],
     "difficulty": null,
-    "source": "https://vincom.com.vn/",
+    "source": "https://www.openstreetmap.org/way/693393717",
     "last_verified": "2026-12-22"
   }
 ]
