@@ -3,7 +3,7 @@
 //  Applies happyNoelA/don-dep.json & Plan v4 Section 4 rules:
 //    1. Drop 71 `bo` + 8 `trung.bo`
 //    2. Apply `doi_loai` (che_co_huong -> restaurant)
-//    3. Flag 31 `bo_khi_da_co_thay_the` to drop once province hits quota
+//    3. Drop the 31 `bo_khi_da_co_thay_the` ids too (junk names, no quota condition)
 //    4. Clean/fix 16 `kiem_lai`
 //    5. Strip ALL old allergy-safe:* tags from baseline restaurants
 //    6. Strip `culture` from generic markets/parks/bridges
@@ -29,8 +29,9 @@ function loadDonDep() {
   const dropImmediate = new Set([
     ...(raw.bo?.ids || []),
     ...(raw.trung?.cap || []).map((c) => c.bo),
+    ...(raw.bo_khi_da_co_thay_the?.ids || []), // bỏ hẳn, không chờ đủ định mức nữa
   ]);
-  const dropWhenReplaced = new Set(raw.bo_khi_da_co_thay_the?.ids || []);
+  const dropWhenReplaced = new Set();
   const doiLoai = new Map((raw.doi_loai || []).map((d) => [d.id, d]));
   const kiemLai = new Set(raw.kiem_lai?.ids || []);
   return { dropImmediate, dropWhenReplaced, doiLoai, kiemLai };

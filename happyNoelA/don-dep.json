@@ -73,7 +73,12 @@
    "san_van_dong_an_giang",
    "nha_co_ben_kia_cau",
    "cong_vien_bon_nuoc",
-   "xk_club"
+   "xk_club",
+   "km98",
+   "km96",
+   "1001",
+   "tan_anh_bus_company",
+   "san_bay_kon_tum"
   ]
  },
  "trung": {
@@ -114,7 +119,7 @@
   ]
  },
  "bo_khi_da_co_thay_the": {
-  "_ly_do": "Quán ăn, chỗ ngủ, cửa hàng có tên rác. Bỏ sau khi tỉnh đó đã có đủ định mức mới, vì thiếu quán hoặc thiếu phòng thì tám bước từ chối cả chuyến",
+  "_ly_do": "Quán ăn, chỗ ngủ, cửa hàng có tên rác, không phải nơi có thật. Bỏ hẳn, chỗ thật thay vào nằm trong seed",
   "ids": [
    "omg",
    "xing",
